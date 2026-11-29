@@ -1,0 +1,7 @@
+sound_name,channel,time_s,sample_id,split,label
+S-0211.wav,0,9.854875283446711,2102,train,Sirens and alarms
+S-0233.wav,0,17.48095238095238,2081,val,Sirens and alarms
+S-0717.wav,0,59.36238095238095,4734,train,Wind turbine
+S-0717.wav,0,87.33231292517007,4735,train,Wind turbine
+S-0717.wav,0,119.46954648526076,4736,val,Wind turbine
+S-0717.wav,0,7.699637188208617,4733,test,Wind turbine

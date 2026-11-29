@@ -30,3 +30,5 @@ Two machines were used.
   was not identified; per-sample predictions are in `results/predictions/predictions_undersample_seed42.csv`.
 - RQ2/RQ4 (`04_rq2_rq4.ipynb`, `src/train_seeds.py --local 42` and `--specaug 42 43 44`) ran on the same RTX 3050 laptop with the same software.
   SpecAugment mask generator seed: `10000 + training seed`. Training times and peak memory per run: `results/tables/train_log_*.csv`.
+- RQ3 (`train_seeds.py --hier 42 43 44`, notebook 05) and RQ5 (`src/check_datased_overlap.py`, notebook 06) ran on the same laptop with the same
+  software. RQ5 involves no random numbers; DataSED zip MD5 `44e093f675fc44cfb8a11b68456b72d7`.

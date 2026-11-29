@@ -1,0 +1,7 @@
+variant,model,clean_gain,clean_gain_sd,seeds_clean_up,corrupted_gain,corrupted_gain_sd,seeds_corrupted_up
+multitask,crnn,-0.0083,0.0397,1,-0.0087,0.0238,1
+multitask,mobilenetv3_small,-0.0087,0.0147,1,-0.0051,0.0093,1
+multitask,small_cnn,-0.0048,0.0255,1,-0.003,0.0149,1
+multitask-leafsum,crnn,-0.0052,0.0431,1,-0.0023,0.0274,1
+multitask-leafsum,mobilenetv3_small,-0.0154,0.0138,1,-0.0023,0.0058,1
+multitask-leafsum,small_cnn,0.0034,0.0172,2,-0.0034,0.013,1

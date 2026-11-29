@@ -2,7 +2,7 @@
 
 22-class Sound Event Classification (SEC) from log-Mel spectrograms with three models (small CNN, MobileNetV3-Small,
 CRNN). **Midterm**: baseline. **Final (RQ1)**: robustness of the three Midterm models to six test-time corruptions,
-three severity levels each. **Extensions**: RQ2 (SpecAugment) and RQ4 (accuracy-efficiency Pareto analysis).
+three severity levels each. **Extensions**: RQ2 (SpecAugment), RQ3 (hierarchical multi-task), RQ4 (Pareto analysis) and RQ5 (transfer to DataSED).
 
 GitHub repository: https://github.com/nguyenxuanhoa998/datasec-sound-robustness
 
@@ -28,12 +28,14 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
   Music class (1,001 files here vs 245 in the paper's Table 2: +756); the other 21 classes match the paper exactly.
   All 5,048 files are used. Unzip so that the class folders are in `<DATA>/DATASEC/<class>/`.
 - Set the location with `DATASEC_ROOT` (folder that holds the 22 class folders), e.g. `export DATASEC_ROOT=/content/DataSEC/DATASEC`.
-- Model checkpoints (22 files, about 90 MB) are not in the zip:
+- RQ5 only: DataSED, DOI `10.5281/zenodo.15346092` (https://zenodo.org/records/15346092, 4.5 GB zip, CC BY-NC-SA 4.0). Unzip and set
+  `DATASED_ROOT` to the folder that contains `SED_wav/` and `SED_ground_truth/`. This version has 717 recordings (the paper reports 712).
+- Model checkpoints (31 files, about 125 MB) are not in the zip:
   `{small_cnn,mobilenetv3_small,crnn}_seed{42,43,44}.pt` (RQ1), `{model}_local_seed42.pt` and `{model}_specaug_seed{42,43,44}.pt` (RQ2),
-  `mobilenetv3_small_undersample_seed42.pt` (Midterm check).
-  Download link: https://drive.google.com/drive/folders/1e4ao-EbQu7q3E3MHsQ7OW4CQkI1JOCLm?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
+  `{model}_hier_seed{42,43,44}.pt` (RQ3), `mobilenetv3_small_undersample_seed42.pt` (Midterm check).
+  Download link: https://drive.google.com/drive/folders/1pOIVts_ttU8s3rio_MBI4cOAt4TZJ8Dt?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
   Alternatively retrain: notebook 01 trains seed 42 (Colab); with `DATASEC_ROOT` set, run `python src/train_seeds.py 43 44`,
-  `python src/train_seeds.py --local 42` and `python src/train_seeds.py --specaug 42 43 44` (about 45 minutes on an RTX 3050 in total).
+  `python src/train_seeds.py --local 42`, `--specaug 42 43 44` and `--hier 42 43 44` (about 1.5 hours on an RTX 3050 in total).
 
 ## 3. Run order
 
@@ -43,29 +45,33 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
 | 2 | `notebooks/02_leakage_check.ipynb` | data, `splits/` | `results/tables/leakage/*.csv` and a block-grouped split (copy kept in `splits/grouped_split/`) |
 | 3 | `notebooks/03_rq1_robustness.ipynb` | data, `splits/split_test.csv`, all checkpoints (9 + undersampling) | `results/tables/rq1_*.csv`, `clean_by_duration_3seeds.csv`, `results/figures/fig_rq1_*.png`, `fig_report_*.png`, `results/predictions/predictions_rq1*`, `predictions_undersample_seed42.csv`; audio examples |
 | 4 | `notebooks/04_rq2_rq4.ipynb` (after notebook 3) | data, RQ1, local and SpecAugment checkpoints, `results/tables/train_log_*.csv` | `results/tables/rq2_*.csv`, `rq4_*.csv`, `fig_rq2_specaug_gain.png`, `fig_rq4_pareto.png`, `results/predictions/predictions_rq2_*` |
+| 5 | `notebooks/05_rq3_hierarchical.ipynb` | data, flat control and `_hier_` checkpoints | `results/tables/rq3_*.csv`, `results/predictions/predictions_rq3*` |
+| 6 | `notebooks/06_rq5_datased.ipynb` (after notebooks 3 and 4) and `src/check_datased_overlap.py` (run first) | DataSEC, DataSED, control and SpecAugment checkpoints | `results/tables/rq5_*.csv`, `fig_rq5_per_class.png`, `results/predictions/predictions_rq5_*.csv.gz` |
 
 Notebook 1 writes to a Google Drive folder on Colab (`MyDrive/ATI_DataSEC`); its outputs were copied into `results/`, `splits/` and `configs/`.
-Notebooks 2, 3 and 4 were run locally (see `results/environment.md`). Saved copies keep their outputs.
+Notebooks 2 to 6 were run locally (see `results/environment.md`). Saved copies keep their outputs.
 Shared code (models, log-Mel, corruptions) is in `src/datasec_lib.py` and follows the Midterm definitions.
 
 ### Which file produces which item of the report
 
 | Report item | Source |
 |---|---|
-| Table 1 (research questions), Table 4 (corruptions) | protocol; `src/datasec_lib.py` (`PERTURBATIONS`) |
+| Table 1 (research questions), Table 3 (corruptions) | protocol; `src/datasec_lib.py` (`PERTURBATIONS`) |
 | Table 2 (split sizes) | `splits/split_*.csv` |
-| Table 3 (training configuration) | `configs/config.json`, `*_history.csv`, `baseline_results.csv` |
-| Table 5 (baseline recap) | `baseline_results.csv`, `rq1_sanity_clean_reproduction.csv`, `rq1_results_all_seeds_all_draws.csv` |
-| Table 6, Figure 2 (RQ1) | `rq1_results_by_condition.csv`, `rq1_results_by_seed.csv`, `rq1_mean_over_levels.csv`, `fig_rq1_degradation_curves.png` |
-| Table 7, Figure 3 (RQ2) | `rq2_by_seed.csv`, `rq2_overall.csv`, `rq2_summary_by_perturbation.csv`, `fig_rq2_specaug_gain.png` (notebook 4) |
-| Table 8, Figure 4 (RQ4) | `rq4_cost.csv`, `rq4_points.csv`, `rq4_pareto_sets.csv`, `fig_rq4_pareto.png` (notebook 4) |
+| Table 4 (baseline recap) | `baseline_results.csv`, `rq1_sanity_clean_reproduction.csv`, `rq1_results_all_seeds_all_draws.csv` |
+| Table 5, Figure 2 (RQ1) | `rq1_results_by_condition.csv`, `rq1_results_by_seed.csv`, `rq1_mean_over_levels.csv`, `fig_rq1_degradation_curves.png` |
+| Table 6, Figure 7 (RQ2) | `rq2_by_seed.csv`, `rq2_overall.csv`, `rq2_summary_by_perturbation.csv`, `fig_rq2_specaug_gain.png` (notebook 4) |
+| Table 7 (RQ3) | `rq3_by_seed.csv`, `rq3_overall.csv`, `rq3_gain_vs_flat.csv`, `rq3_leaf_clean.csv` (notebook 5) |
+| Table 8, Figure 8 (RQ4) | `rq4_cost.csv`, `rq4_points.csv`, `rq4_pareto_sets.csv`, `fig_rq4_pareto.png` (notebook 4) |
+| Table 9, Figure 9 (RQ5) | `rq5_summary.csv`, `rq5_by_seed.csv`, `rq5_transfer.csv`, `rq5_per_class.csv`, `rq5_top_confusions.csv`, `rq5_exact_copies_datasec_in_datased.csv` (notebook 6) |
 | Figure 1 (class distribution) | `fig_report_class_dist.png` (notebook 3) |
-| Figure 5 (clean confusion matrix) | `fig_report_cm_clean.png` (notebook 3, Midterm counts) |
-| Figure 6 (per-class degradation) | `rq1_per_class_degradation.csv`, `fig_rq1_per_class_degradation.png` |
-| Table 9, Figure 7 (flip examples) | `rq1_flip_examples.csv`, `fig_rq1_flip_examples.png`, notebook 3 Section 15 |
-| Table 11 (per-class statistics), Midterm Q3 | `dataset_summary.csv`, `per_class_f1.csv`, `clean_by_duration_3seeds.csv` |
-| Table 12 (full RQ1 results) | `rq1_results_by_condition.csv` |
-| Table 13, Figure 8 (confusion transitions) | `rq1_top_confusion_transitions.csv`, `rq1_flip_counts_severity3.csv`, `rq1_whitenoise_*.csv`, `fig_rq1_confusion_transition.png` |
+| Table 10, Figure 3 (flip examples) | `rq1_flip_examples.csv`, `fig_rq1_flip_examples.png`, notebook 3 Section 15 |
+| Table 12 (training configuration) | `configs/config.json`, `*_history.csv`, `baseline_results.csv` |
+| Table 13 (per-class statistics), Midterm Q3 | `dataset_summary.csv`, `per_class_f1.csv`, `clean_by_duration_3seeds.csv` |
+| Table 14 (full RQ1 results) | `rq1_results_by_condition.csv` |
+| Table 15, Figure 6 (confusion transitions) | `rq1_top_confusion_transitions.csv`, `rq1_flip_counts_severity3.csv`, `rq1_whitenoise_*.csv`, `fig_rq1_confusion_transition.png` |
+| Figure 4 (clean confusion matrix) | `fig_report_cm_clean.png` (notebook 3, Midterm counts) |
+| Figure 5 (per-class degradation) | `rq1_per_class_degradation.csv`, `fig_rq1_per_class_degradation.png` |
 | Interferer analysis (Section 6.1) | `rq1_mix_other_interferer_analysis.csv` |
 | Section 3.3 (leakage) | `results/tables/leakage/*.csv`, notebook 2 |
 | Error audit (Section 6.1) | `results/error_audit.md`, `error_audit*.csv` |
@@ -105,6 +111,12 @@ validation Macro-F1, seed 42. Val/test use the centre 4 s; training uses a rando
   plus `seed` and `level_value` (the actual dB / s / fraction / bins). `severity` is 0 for `clean` and 1-3 otherwise; `duration` is the original clip length in seconds.
 - The brief's ambient street/rain mixing is **not** used (no ambient recordings were added to the project); `mix_other` replaces it
   with interfering DataSEC clips of another class.
+
+## 5b. Large files
+
+The extra random draws (`results/predictions/predictions_rq*_extra_draws_*.npz`, needed only to recompute means over draws) and the RQ5 per-event
+predictions of the SpecAugment models (`predictions_rq5_specaug.csv.gz`) are kept in the GitHub repository but left out of the submission zip
+to keep it below 50 MB.
 
 ## 6. Known limitations
 

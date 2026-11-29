@@ -1,0 +1,7 @@
+model,variant,DataSEC clean test,context,exact,fixed4s,drop (exact)
+crnn,base,0.8537,0.3988,0.4086,0.4009,0.4451
+crnn,specaug,0.8614,0.4022,0.4069,0.4037,0.4545
+mobilenetv3_small,base,0.9212,0.451,0.4678,0.4496,0.4534
+mobilenetv3_small,specaug,0.9269,0.4585,0.4732,0.4557,0.4537
+small_cnn,base,0.8431,0.3739,0.3992,0.3729,0.4439
+small_cnn,specaug,0.8286,0.3815,0.4008,0.3834,0.4278

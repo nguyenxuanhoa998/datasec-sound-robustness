@@ -2,6 +2,7 @@
 Usage: python train_seeds.py 43 44                  baseline, extra seeds            -> {model}_seed{s}.pt
        python train_seeds.py --local 42             local control for RQ2 (seed 42)  -> {model}_local_seed42.pt
        python train_seeds.py --specaug 42 43 44     RQ2: SpecAugment during training -> {model}_specaug_seed{s}.pt
+       python train_seeds.py --hier 42 43 44     RQ3: multi-task 22 classes + 40 leaf categories -> {model}_hier_seed{s}.pt
 Environment: DATASEC_ROOT, CKPT_DIR, CACHE_DIR.
 Differences from the Colab run: audio is read with soundfile, resampled once and cached as int16 (speed); log-Mel is computed on the GPU.
 SpecAugment (training only, on the normalised log-Mel, fill value 0 = clip mean): 2 frequency masks of width U{0..16} Mel bins and
@@ -13,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import datasec_lib as L
 from datasec_lib import CFG, DEVICE, ROOT, N_SAMPLES
 
-VARIANT = "specaug" if "--specaug" in sys.argv else ("local" if "--local" in sys.argv else "baseline")
+VARIANT = "hier" if "--hier" in sys.argv else ("specaug" if "--specaug" in sys.argv else ("local" if "--local" in sys.argv else "baseline"))
 DATA_ROOT = Path(os.environ["DATASEC_ROOT"]); CKPT = Path(os.environ.get("CKPT_DIR", ROOT / "checkpoints_local"))
 CACHE = Path(os.environ.get("CACHE_DIR", ROOT / "results" / "_wave_cache")); CKPT.mkdir(exist_ok=True, parents=True); CACHE.mkdir(exist_ok=True, parents=True)
 idx = pd.read_csv(ROOT / "splits/index.csv"); idx["path"] = [str(DATA_ROOT / p.split("DATASEC/")[1]) for p in idx.path]
@@ -34,6 +35,11 @@ for n in ("train", "val"):
 print("waveforms cached", round(time.time() - t0), "s", flush=True)
 Y = {n: np.array([c2i[c] for c in split[n].label]) for n in ("train", "val")}
 logmel = L.LogMel().to(DEVICE)
+# RQ3 leaf categories: "class/subclass" where a class has sub-folders, otherwise "class/" (12 classes without + 28 subclasses = 40)
+leaf_of = idx.label + "/" + idx.subclass.fillna(""); LEAVES = sorted(leaf_of.unique()); l2i = {c: i for i, c in enumerate(LEAVES)}
+id2leaf = dict(zip(idx.sample_id, leaf_of.map(l2i)))
+Z = {n: np.array([id2leaf[i] for i in split[n].sample_id]) for n in ("train", "val")}
+N_OUT = 22 + len(LEAVES) if VARIANT == "hier" else 22      # hier: first 22 logits = macro head, remaining = leaf head (shared backbone)
 
 def batch(ws, train, rng):
     out = np.zeros((len(ws), N_SAMPLES), np.float32)
@@ -55,7 +61,7 @@ def predict(model, ws):
     for s in range(0, len(ws), 64):
         x = logmel(batch(ws[s:s + 64], False, rng))          # log-Mel in fp32, outside autocast (as in training)
         with torch.autocast(DEVICE, enabled=(DEVICE == "cuda")):
-            P.append(model(x).float().argmax(1).cpu().numpy())
+            P.append(model(x).float()[:, :22].argmax(1).cpu().numpy())
     return np.concatenate(P)
 
 SPEC = dict(n_freq=2, F=16, n_time=2, T=40)
@@ -70,12 +76,13 @@ def spec_augment(x, rng):                       # x: (B, 1, 128, 345); separate 
     return x
 
 def tag(seed):
+    if VARIANT == "hier": return f"hier_seed{seed}"
     return f"specaug_seed{seed}" if VARIANT == "specaug" else (f"local_seed{seed}" if VARIANT == "local" else f"seed{seed}")
 
 def train(name, seed):
     L.seed_everything(seed); rng = np.random.RandomState(seed); aug_rng = np.random.RandomState(10000 + seed)
     if DEVICE == "cuda": torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats()
-    model = L.MODELS[name](22).to(DEVICE)
+    model = L.MODELS[name](N_OUT).to(DEVICE)
     opt = torch.optim.AdamW(model.parameters(), lr=CFG["lr"], weight_decay=1e-2)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, CFG["epochs"]); scaler = torch.amp.GradScaler(enabled=(DEVICE == "cuda"))
     best, bad, hist, t0 = -1, 0, [], time.time(); ckpt = CKPT / f"{name}_{tag(seed)}.pt"; n = len(W["train"])
@@ -86,7 +93,9 @@ def train(name, seed):
             x = logmel(batch([W["train"][i] for i in ii], True, rng)); y = torch.from_numpy(Y["train"][ii]).to(DEVICE)
             if VARIANT == "specaug": x = spec_augment(x, aug_rng)
             opt.zero_grad(set_to_none=True)
-            with torch.autocast(DEVICE, enabled=(DEVICE == "cuda")): loss = F.cross_entropy(model(x), y)
+            with torch.autocast(DEVICE, enabled=(DEVICE == "cuda")):
+                out = model(x); loss = F.cross_entropy(out[:, :22], y)
+                if VARIANT == "hier": loss = loss + F.cross_entropy(out[:, 22:], torch.from_numpy(Z["train"][ii]).to(DEVICE))
             scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); tl += loss.item() * len(ii)
         sched.step(); p = predict(model, W["val"]); f1 = f1m(Y["val"], p)
         hist.append(dict(epoch=ep, train_loss=tl / n, val_acc=float((p == Y["val"]).mean()), val_macro_f1=f1))

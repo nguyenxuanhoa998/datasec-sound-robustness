@@ -1,0 +1,325 @@
+window,variant,seed,model,subset,n,macro_f1,top1_acc
+exact,base,42,small_cnn,all,4309,0.4073,0.4298
+exact,base,42,small_cnn,shorter than 4 s,1649,0.226,0.3081
+exact,base,42,small_cnn,4 s or longer,2660,0.4655,0.5053
+exact,base,42,small_cnn,single class,3615,0.423,0.4484
+exact,base,42,small_cnn,overlapped,694,0.2609,0.3329
+exact,base,42,small_cnn,without copy files,4298,0.4062,0.4295
+exact,base,42,mobilenetv3_small,all,4309,0.4703,0.4832
+exact,base,42,mobilenetv3_small,shorter than 4 s,1649,0.3158,0.3905
+exact,base,42,mobilenetv3_small,4 s or longer,2660,0.5216,0.5406
+exact,base,42,mobilenetv3_small,single class,3615,0.4793,0.4965
+exact,base,42,mobilenetv3_small,overlapped,694,0.3818,0.4135
+exact,base,42,mobilenetv3_small,without copy files,4298,0.4694,0.4832
+exact,base,42,crnn,all,4309,0.3878,0.3929
+exact,base,42,crnn,shorter than 4 s,1649,0.2251,0.2971
+exact,base,42,crnn,4 s or longer,2660,0.4588,0.4523
+exact,base,42,crnn,single class,3615,0.4011,0.408
+exact,base,42,crnn,overlapped,694,0.2619,0.3141
+exact,base,42,crnn,without copy files,4298,0.3871,0.3927
+exact,base,43,small_cnn,all,4309,0.3847,0.3999
+exact,base,43,small_cnn,shorter than 4 s,1649,0.2168,0.3069
+exact,base,43,small_cnn,4 s or longer,2660,0.4371,0.4575
+exact,base,43,small_cnn,single class,3615,0.3982,0.4141
+exact,base,43,small_cnn,overlapped,694,0.2486,0.3256
+exact,base,43,small_cnn,without copy files,4298,0.3848,0.4002
+exact,base,43,mobilenetv3_small,all,4309,0.4655,0.473
+exact,base,43,mobilenetv3_small,shorter than 4 s,1649,0.2904,0.3802
+exact,base,43,mobilenetv3_small,4 s or longer,2660,0.5229,0.5305
+exact,base,43,mobilenetv3_small,single class,3615,0.4682,0.4841
+exact,base,43,mobilenetv3_small,overlapped,694,0.3691,0.415
+exact,base,43,mobilenetv3_small,without copy files,4298,0.4653,0.4732
+exact,base,43,crnn,all,4309,0.4225,0.4421
+exact,base,43,crnn,shorter than 4 s,1649,0.2418,0.3523
+exact,base,43,crnn,4 s or longer,2660,0.4954,0.4977
+exact,base,43,crnn,single class,3615,0.4358,0.4515
+exact,base,43,crnn,overlapped,694,0.2927,0.3934
+exact,base,43,crnn,without copy files,4298,0.4232,0.4428
+exact,base,44,small_cnn,all,4309,0.4056,0.4214
+exact,base,44,small_cnn,shorter than 4 s,1649,0.2386,0.3093
+exact,base,44,small_cnn,4 s or longer,2660,0.4587,0.491
+exact,base,44,small_cnn,single class,3615,0.4228,0.439
+exact,base,44,small_cnn,overlapped,694,0.2545,0.33
+exact,base,44,small_cnn,without copy files,4298,0.4054,0.4216
+exact,base,44,mobilenetv3_small,all,4309,0.4677,0.486
+exact,base,44,mobilenetv3_small,shorter than 4 s,1649,0.3099,0.3887
+exact,base,44,mobilenetv3_small,4 s or longer,2660,0.5168,0.5462
+exact,base,44,mobilenetv3_small,single class,3615,0.48,0.5079
+exact,base,44,mobilenetv3_small,overlapped,694,0.3197,0.3718
+exact,base,44,mobilenetv3_small,without copy files,4298,0.4665,0.4858
+exact,base,44,crnn,all,4309,0.4155,0.4312
+exact,base,44,crnn,shorter than 4 s,1649,0.2216,0.3178
+exact,base,44,crnn,4 s or longer,2660,0.4749,0.5015
+exact,base,44,crnn,single class,3615,0.4313,0.4481
+exact,base,44,crnn,overlapped,694,0.2731,0.3429
+exact,base,44,crnn,without copy files,4298,0.4145,0.4309
+exact,specaug,42,small_cnn,all,4309,0.3967,0.4284
+exact,specaug,42,small_cnn,shorter than 4 s,1649,0.2125,0.2923
+exact,specaug,42,small_cnn,4 s or longer,2660,0.464,0.5128
+exact,specaug,42,small_cnn,single class,3615,0.4105,0.4451
+exact,specaug,42,small_cnn,overlapped,694,0.264,0.3415
+exact,specaug,42,small_cnn,without copy files,4298,0.3952,0.4279
+exact,specaug,42,mobilenetv3_small,all,4309,0.4799,0.4927
+exact,specaug,42,mobilenetv3_small,shorter than 4 s,1649,0.3171,0.396
+exact,specaug,42,mobilenetv3_small,4 s or longer,2660,0.5442,0.5526
+exact,specaug,42,mobilenetv3_small,single class,3615,0.4887,0.504
+exact,specaug,42,mobilenetv3_small,overlapped,694,0.3863,0.4337
+exact,specaug,42,mobilenetv3_small,without copy files,4298,0.4787,0.4923
+exact,specaug,42,crnn,all,4309,0.4011,0.4078
+exact,specaug,42,crnn,shorter than 4 s,1649,0.2202,0.3002
+exact,specaug,42,crnn,4 s or longer,2660,0.4757,0.4744
+exact,specaug,42,crnn,single class,3615,0.4109,0.418
+exact,specaug,42,crnn,overlapped,694,0.2831,0.3545
+exact,specaug,42,crnn,without copy files,4298,0.4001,0.4074
+exact,specaug,43,small_cnn,all,4309,0.4044,0.4256
+exact,specaug,43,small_cnn,shorter than 4 s,1649,0.233,0.3081
+exact,specaug,43,small_cnn,4 s or longer,2660,0.473,0.4985
+exact,specaug,43,small_cnn,single class,3615,0.423,0.4445
+exact,specaug,43,small_cnn,overlapped,694,0.2565,0.3271
+exact,specaug,43,small_cnn,without copy files,4298,0.403,0.4251
+exact,specaug,43,mobilenetv3_small,all,4309,0.4695,0.4744
+exact,specaug,43,mobilenetv3_small,shorter than 4 s,1649,0.3151,0.3924
+exact,specaug,43,mobilenetv3_small,4 s or longer,2660,0.5208,0.5252
+exact,specaug,43,mobilenetv3_small,single class,3615,0.475,0.4863
+exact,specaug,43,mobilenetv3_small,overlapped,694,0.3618,0.4121
+exact,specaug,43,mobilenetv3_small,without copy files,4298,0.4697,0.4749
+exact,specaug,43,crnn,all,4309,0.4028,0.4126
+exact,specaug,43,crnn,shorter than 4 s,1649,0.2256,0.305
+exact,specaug,43,crnn,4 s or longer,2660,0.476,0.4793
+exact,specaug,43,crnn,single class,3615,0.4141,0.4232
+exact,specaug,43,crnn,overlapped,694,0.2846,0.3573
+exact,specaug,43,crnn,without copy files,4298,0.4022,0.4125
+exact,specaug,44,small_cnn,all,4309,0.4014,0.4191
+exact,specaug,44,small_cnn,shorter than 4 s,1649,0.2331,0.2935
+exact,specaug,44,small_cnn,4 s or longer,2660,0.467,0.497
+exact,specaug,44,small_cnn,single class,3615,0.4158,0.4371
+exact,specaug,44,small_cnn,overlapped,694,0.2784,0.3256
+exact,specaug,44,small_cnn,without copy files,4298,0.3995,0.4183
+exact,specaug,44,mobilenetv3_small,all,4309,0.4703,0.4751
+exact,specaug,44,mobilenetv3_small,shorter than 4 s,1649,0.3135,0.3723
+exact,specaug,44,mobilenetv3_small,4 s or longer,2660,0.5325,0.5387
+exact,specaug,44,mobilenetv3_small,single class,3615,0.4745,0.4838
+exact,specaug,44,mobilenetv3_small,overlapped,694,0.3808,0.4294
+exact,specaug,44,mobilenetv3_small,without copy files,4298,0.471,0.4758
+exact,specaug,44,crnn,all,4309,0.4167,0.4328
+exact,specaug,44,crnn,shorter than 4 s,1649,0.236,0.3196
+exact,specaug,44,crnn,4 s or longer,2660,0.4818,0.503
+exact,specaug,44,crnn,single class,3615,0.4333,0.4512
+exact,specaug,44,crnn,overlapped,694,0.2768,0.3372
+exact,specaug,44,crnn,without copy files,4298,0.4164,0.433
+context,base,42,small_cnn,all,4309,0.3814,0.4112
+context,base,42,small_cnn,shorter than 4 s,1649,0.217,0.2614
+context,base,42,small_cnn,4 s or longer,2660,0.463,0.5041
+context,base,42,small_cnn,single class,3615,0.406,0.4437
+context,base,42,small_cnn,overlapped,694,0.2136,0.2421
+context,base,42,small_cnn,without copy files,4298,0.3802,0.4109
+context,base,42,mobilenetv3_small,all,4309,0.456,0.4697
+context,base,42,mobilenetv3_small,shorter than 4 s,1649,0.3082,0.3596
+context,base,42,mobilenetv3_small,4 s or longer,2660,0.5177,0.538
+context,base,42,mobilenetv3_small,single class,3615,0.4752,0.4932
+context,base,42,mobilenetv3_small,overlapped,694,0.3342,0.3473
+context,base,42,mobilenetv3_small,without copy files,4298,0.455,0.4698
+context,base,42,crnn,all,4309,0.3818,0.3862
+context,base,42,crnn,shorter than 4 s,1649,0.2417,0.285
+context,base,42,crnn,4 s or longer,2660,0.4548,0.4489
+context,base,42,crnn,single class,3615,0.4112,0.4169
+context,base,42,crnn,overlapped,694,0.2084,0.2262
+context,base,42,crnn,without copy files,4298,0.3809,0.386
+context,base,43,small_cnn,all,4309,0.3634,0.3783
+context,base,43,small_cnn,shorter than 4 s,1649,0.2138,0.2505
+context,base,43,small_cnn,4 s or longer,2660,0.4368,0.4575
+context,base,43,small_cnn,single class,3615,0.3892,0.4077
+context,base,43,small_cnn,overlapped,694,0.2004,0.2248
+context,base,43,small_cnn,without copy files,4298,0.3633,0.3785
+context,base,43,mobilenetv3_small,all,4309,0.4524,0.466
+context,base,43,mobilenetv3_small,shorter than 4 s,1649,0.294,0.3608
+context,base,43,mobilenetv3_small,4 s or longer,2660,0.5241,0.5312
+context,base,43,mobilenetv3_small,single class,3615,0.4688,0.4896
+context,base,43,mobilenetv3_small,overlapped,694,0.305,0.3429
+context,base,43,mobilenetv3_small,without copy files,4298,0.4514,0.466
+context,base,43,crnn,all,4309,0.4146,0.4268
+context,base,43,crnn,shorter than 4 s,1649,0.2642,0.3141
+context,base,43,crnn,4 s or longer,2660,0.49,0.4966
+context,base,43,crnn,single class,3615,0.4453,0.4595
+context,base,43,crnn,overlapped,694,0.2328,0.2565
+context,base,43,crnn,without copy files,4298,0.4149,0.4274
+context,base,44,small_cnn,all,4309,0.3769,0.398
+context,base,44,small_cnn,shorter than 4 s,1649,0.2092,0.2474
+context,base,44,small_cnn,4 s or longer,2660,0.4604,0.4914
+context,base,44,small_cnn,single class,3615,0.4034,0.4288
+context,base,44,small_cnn,overlapped,694,0.21,0.2378
+context,base,44,small_cnn,without copy files,4298,0.376,0.3979
+context,base,44,mobilenetv3_small,all,4309,0.4447,0.4693
+context,base,44,mobilenetv3_small,shorter than 4 s,1649,0.283,0.3426
+context,base,44,mobilenetv3_small,4 s or longer,2660,0.519,0.5477
+context,base,44,mobilenetv3_small,single class,3615,0.4634,0.4971
+context,base,44,mobilenetv3_small,overlapped,694,0.2942,0.3242
+context,base,44,mobilenetv3_small,without copy files,4298,0.4435,0.4691
+context,base,44,crnn,all,4309,0.4001,0.4219
+context,base,44,crnn,shorter than 4 s,1649,0.2366,0.2947
+context,base,44,crnn,4 s or longer,2660,0.4712,0.5008
+context,base,44,crnn,single class,3615,0.4256,0.4509
+context,base,44,crnn,overlapped,694,0.2403,0.2709
+context,base,44,crnn,without copy files,4298,0.399,0.4216
+context,specaug,42,small_cnn,all,4309,0.3831,0.4177
+context,specaug,42,small_cnn,shorter than 4 s,1649,0.2153,0.2686
+context,specaug,42,small_cnn,4 s or longer,2660,0.4596,0.5102
+context,specaug,42,small_cnn,single class,3615,0.4053,0.4476
+context,specaug,42,small_cnn,overlapped,694,0.233,0.2622
+context,specaug,42,small_cnn,without copy files,4298,0.3814,0.4172
+context,specaug,42,mobilenetv3_small,all,4309,0.4716,0.4855
+context,specaug,42,mobilenetv3_small,shorter than 4 s,1649,0.3257,0.379
+context,specaug,42,mobilenetv3_small,4 s or longer,2660,0.5407,0.5515
+context,specaug,42,mobilenetv3_small,single class,3615,0.495,0.5126
+context,specaug,42,mobilenetv3_small,overlapped,694,0.3316,0.3444
+context,specaug,42,mobilenetv3_small,without copy files,4298,0.4702,0.4851
+context,specaug,42,crnn,all,4309,0.4,0.4075
+context,specaug,42,crnn,shorter than 4 s,1649,0.2579,0.3026
+context,specaug,42,crnn,4 s or longer,2660,0.4702,0.4726
+context,specaug,42,crnn,single class,3615,0.4268,0.4371
+context,specaug,42,crnn,overlapped,694,0.2344,0.2536
+context,specaug,42,crnn,without copy files,4298,0.3984,0.4069
+context,specaug,43,small_cnn,all,4309,0.3873,0.4112
+context,specaug,43,small_cnn,shorter than 4 s,1649,0.222,0.2693
+context,specaug,43,small_cnn,4 s or longer,2660,0.4728,0.4992
+context,specaug,43,small_cnn,single class,3615,0.4129,0.4412
+context,specaug,43,small_cnn,overlapped,694,0.2255,0.255
+context,specaug,43,small_cnn,without copy files,4298,0.3854,0.4104
+context,specaug,43,mobilenetv3_small,all,4309,0.4435,0.4586
+context,specaug,43,mobilenetv3_small,shorter than 4 s,1649,0.2939,0.3529
+context,specaug,43,mobilenetv3_small,4 s or longer,2660,0.5178,0.5241
+context,specaug,43,mobilenetv3_small,single class,3615,0.4664,0.4846
+context,specaug,43,mobilenetv3_small,overlapped,694,0.2894,0.3228
+context,specaug,43,mobilenetv3_small,without copy files,4298,0.4433,0.4591
+context,specaug,43,crnn,all,4309,0.3986,0.4124
+context,specaug,43,crnn,shorter than 4 s,1649,0.2581,0.3069
+context,specaug,43,crnn,4 s or longer,2660,0.4748,0.4778
+context,specaug,43,crnn,single class,3615,0.4268,0.4429
+context,specaug,43,crnn,overlapped,694,0.2313,0.2536
+context,specaug,43,crnn,without copy files,4298,0.3984,0.4125
+context,specaug,44,small_cnn,all,4309,0.3742,0.3975
+context,specaug,44,small_cnn,shorter than 4 s,1649,0.2082,0.2389
+context,specaug,44,small_cnn,4 s or longer,2660,0.4656,0.4959
+context,specaug,44,small_cnn,single class,3615,0.4009,0.4288
+context,specaug,44,small_cnn,overlapped,694,0.2194,0.2349
+context,specaug,44,small_cnn,without copy files,4298,0.3721,0.3967
+context,specaug,44,mobilenetv3_small,all,4309,0.4605,0.4665
+context,specaug,44,mobilenetv3_small,shorter than 4 s,1649,0.2982,0.3499
+context,specaug,44,mobilenetv3_small,4 s or longer,2660,0.5306,0.5387
+context,specaug,44,mobilenetv3_small,single class,3615,0.4819,0.4932
+context,specaug,44,mobilenetv3_small,overlapped,694,0.3204,0.3271
+context,specaug,44,mobilenetv3_small,without copy files,4298,0.461,0.4672
+context,specaug,44,crnn,all,4309,0.4081,0.427
+context,specaug,44,crnn,shorter than 4 s,1649,0.2532,0.305
+context,specaug,44,crnn,4 s or longer,2660,0.4799,0.5026
+context,specaug,44,crnn,single class,3615,0.4375,0.4603
+context,specaug,44,crnn,overlapped,694,0.2369,0.2536
+context,specaug,44,crnn,without copy files,4298,0.4075,0.4272
+fixed4s,base,42,small_cnn,all,4309,0.3819,0.4119
+fixed4s,base,42,small_cnn,shorter than 4 s,1649,0.2225,0.2626
+fixed4s,base,42,small_cnn,4 s or longer,2660,0.4651,0.5045
+fixed4s,base,42,small_cnn,single class,3615,0.4092,0.4465
+fixed4s,base,42,small_cnn,overlapped,694,0.2132,0.232
+fixed4s,base,42,small_cnn,without copy files,4298,0.3807,0.4116
+fixed4s,base,42,mobilenetv3_small,all,4309,0.4581,0.4732
+fixed4s,base,42,mobilenetv3_small,shorter than 4 s,1649,0.3145,0.3633
+fixed4s,base,42,mobilenetv3_small,4 s or longer,2660,0.5225,0.5414
+fixed4s,base,42,mobilenetv3_small,single class,3615,0.4828,0.5004
+fixed4s,base,42,mobilenetv3_small,overlapped,694,0.3119,0.3314
+fixed4s,base,42,mobilenetv3_small,without copy files,4298,0.4569,0.4732
+fixed4s,base,42,crnn,all,4309,0.3874,0.3896
+fixed4s,base,42,crnn,shorter than 4 s,1649,0.2497,0.2874
+fixed4s,base,42,crnn,4 s or longer,2660,0.4591,0.453
+fixed4s,base,42,crnn,single class,3615,0.4181,0.4224
+fixed4s,base,42,crnn,overlapped,694,0.2036,0.219
+fixed4s,base,42,crnn,without copy files,4298,0.3865,0.3895
+fixed4s,base,43,small_cnn,all,4309,0.3596,0.3736
+fixed4s,base,43,small_cnn,shorter than 4 s,1649,0.2117,0.2401
+fixed4s,base,43,small_cnn,4 s or longer,2660,0.4362,0.4564
+fixed4s,base,43,small_cnn,single class,3615,0.3866,0.4058
+fixed4s,base,43,small_cnn,overlapped,694,0.1943,0.2061
+fixed4s,base,43,small_cnn,without copy files,4298,0.3594,0.3739
+fixed4s,base,43,mobilenetv3_small,all,4309,0.4492,0.4662
+fixed4s,base,43,mobilenetv3_small,shorter than 4 s,1649,0.3014,0.3626
+fixed4s,base,43,mobilenetv3_small,4 s or longer,2660,0.5231,0.5305
+fixed4s,base,43,mobilenetv3_small,single class,3615,0.4717,0.4941
+fixed4s,base,43,mobilenetv3_small,overlapped,694,0.2925,0.3213
+fixed4s,base,43,mobilenetv3_small,without copy files,4298,0.4486,0.4665
+fixed4s,base,43,crnn,all,4309,0.4175,0.4263
+fixed4s,base,43,crnn,shorter than 4 s,1649,0.2708,0.3105
+fixed4s,base,43,crnn,4 s or longer,2660,0.4958,0.4981
+fixed4s,base,43,crnn,single class,3615,0.4521,0.4636
+fixed4s,base,43,crnn,overlapped,694,0.2183,0.232
+fixed4s,base,43,crnn,without copy files,4298,0.4178,0.4269
+fixed4s,base,44,small_cnn,all,4309,0.3771,0.3989
+fixed4s,base,44,small_cnn,shorter than 4 s,1649,0.2165,0.2505
+fixed4s,base,44,small_cnn,4 s or longer,2660,0.4588,0.491
+fixed4s,base,44,small_cnn,single class,3615,0.4046,0.4315
+fixed4s,base,44,small_cnn,overlapped,694,0.2084,0.2291
+fixed4s,base,44,small_cnn,without copy files,4298,0.3766,0.399
+fixed4s,base,44,mobilenetv3_small,all,4309,0.4414,0.4688
+fixed4s,base,44,mobilenetv3_small,shorter than 4 s,1649,0.2853,0.3432
+fixed4s,base,44,mobilenetv3_small,4 s or longer,2660,0.5171,0.5466
+fixed4s,base,44,mobilenetv3_small,single class,3615,0.4647,0.4996
+fixed4s,base,44,mobilenetv3_small,overlapped,694,0.2664,0.3084
+fixed4s,base,44,mobilenetv3_small,without copy files,4298,0.4401,0.4686
+fixed4s,base,44,crnn,all,4309,0.3979,0.4205
+fixed4s,base,44,crnn,shorter than 4 s,1649,0.2372,0.2905
+fixed4s,base,44,crnn,4 s or longer,2660,0.4747,0.5011
+fixed4s,base,44,crnn,single class,3615,0.4271,0.4528
+fixed4s,base,44,crnn,overlapped,694,0.2135,0.2522
+fixed4s,base,44,crnn,without copy files,4298,0.3967,0.4202
+fixed4s,specaug,42,small_cnn,all,4309,0.3857,0.4201
+fixed4s,specaug,42,small_cnn,shorter than 4 s,1649,0.221,0.2705
+fixed4s,specaug,42,small_cnn,4 s or longer,2660,0.4642,0.5128
+fixed4s,specaug,42,small_cnn,single class,3615,0.4111,0.4517
+fixed4s,specaug,42,small_cnn,overlapped,694,0.2275,0.255
+fixed4s,specaug,42,small_cnn,without copy files,4298,0.3841,0.4195
+fixed4s,specaug,42,mobilenetv3_small,all,4309,0.4709,0.4839
+fixed4s,specaug,42,mobilenetv3_small,shorter than 4 s,1649,0.3194,0.3736
+fixed4s,specaug,42,mobilenetv3_small,4 s or longer,2660,0.5445,0.5523
+fixed4s,specaug,42,mobilenetv3_small,single class,3615,0.4978,0.5134
+fixed4s,specaug,42,mobilenetv3_small,overlapped,694,0.3195,0.33
+fixed4s,specaug,42,mobilenetv3_small,without copy files,4298,0.4695,0.4835
+fixed4s,specaug,42,crnn,all,4309,0.4006,0.4091
+fixed4s,specaug,42,crnn,shorter than 4 s,1649,0.2647,0.3044
+fixed4s,specaug,42,crnn,4 s or longer,2660,0.4754,0.4741
+fixed4s,specaug,42,crnn,single class,3615,0.4307,0.4409
+fixed4s,specaug,42,crnn,overlapped,694,0.2143,0.2435
+fixed4s,specaug,42,crnn,without copy files,4298,0.3993,0.4088
+fixed4s,specaug,43,small_cnn,all,4309,0.3863,0.4105
+fixed4s,specaug,43,small_cnn,shorter than 4 s,1649,0.2259,0.2693
+fixed4s,specaug,43,small_cnn,4 s or longer,2660,0.4725,0.4981
+fixed4s,specaug,43,small_cnn,single class,3615,0.4143,0.4426
+fixed4s,specaug,43,small_cnn,overlapped,694,0.2194,0.2435
+fixed4s,specaug,43,small_cnn,without copy files,4298,0.3847,0.41
+fixed4s,specaug,43,mobilenetv3_small,all,4309,0.4426,0.4588
+fixed4s,specaug,43,mobilenetv3_small,shorter than 4 s,1649,0.2955,0.3523
+fixed4s,specaug,43,mobilenetv3_small,4 s or longer,2660,0.5203,0.5248
+fixed4s,specaug,43,mobilenetv3_small,single class,3615,0.4686,0.4871
+fixed4s,specaug,43,mobilenetv3_small,overlapped,694,0.2763,0.3112
+fixed4s,specaug,43,mobilenetv3_small,without copy files,4298,0.4425,0.4593
+fixed4s,specaug,43,crnn,all,4309,0.4033,0.4168
+fixed4s,specaug,43,crnn,shorter than 4 s,1649,0.2729,0.3159
+fixed4s,specaug,43,crnn,4 s or longer,2660,0.4764,0.4793
+fixed4s,specaug,43,crnn,single class,3615,0.4339,0.4501
+fixed4s,specaug,43,crnn,overlapped,694,0.2198,0.2435
+fixed4s,specaug,43,crnn,without copy files,4298,0.4031,0.4169
+fixed4s,specaug,44,small_cnn,all,4309,0.3783,0.4008
+fixed4s,specaug,44,small_cnn,shorter than 4 s,1649,0.2167,0.2462
+fixed4s,specaug,44,small_cnn,4 s or longer,2660,0.4667,0.4966
+fixed4s,specaug,44,small_cnn,single class,3615,0.405,0.4324
+fixed4s,specaug,44,small_cnn,overlapped,694,0.2224,0.2363
+fixed4s,specaug,44,small_cnn,without copy files,4298,0.3762,0.4
+fixed4s,specaug,44,mobilenetv3_small,all,4309,0.4538,0.4616
+fixed4s,specaug,44,mobilenetv3_small,shorter than 4 s,1649,0.2921,0.3378
+fixed4s,specaug,44,mobilenetv3_small,4 s or longer,2660,0.5324,0.5383
+fixed4s,specaug,44,mobilenetv3_small,single class,3615,0.4802,0.4913
+fixed4s,specaug,44,mobilenetv3_small,overlapped,694,0.2984,0.3069
+fixed4s,specaug,44,mobilenetv3_small,without copy files,4298,0.4542,0.4623
+fixed4s,specaug,44,crnn,all,4309,0.4072,0.4265
+fixed4s,specaug,44,crnn,shorter than 4 s,1649,0.2598,0.3026
+fixed4s,specaug,44,crnn,4 s or longer,2660,0.4819,0.5034
+fixed4s,specaug,44,crnn,single class,3615,0.4403,0.4628
+fixed4s,specaug,44,crnn,overlapped,694,0.2182,0.2378
+fixed4s,specaug,44,crnn,without copy files,4298,0.4066,0.4267

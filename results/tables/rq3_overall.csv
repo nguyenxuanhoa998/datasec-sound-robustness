@@ -1,0 +1,10 @@
+model,variant,clean_mean,clean_std,corrupted_mean,corrupted_std
+crnn,flat,0.8537,0.0188,0.6045,0.0141
+crnn,multitask,0.8454,0.0224,0.5958,0.0217
+crnn,multitask-leafsum,0.8484,0.0247,0.6021,0.0237
+mobilenetv3_small,flat,0.9212,0.0205,0.6777,0.011
+mobilenetv3_small,multitask,0.9125,0.0099,0.6726,0.0193
+mobilenetv3_small,multitask-leafsum,0.9058,0.0067,0.6754,0.0154
+small_cnn,flat,0.8431,0.0083,0.5801,0.0095
+small_cnn,multitask,0.8383,0.0173,0.5771,0.0085
+small_cnn,multitask-leafsum,0.8464,0.0107,0.5767,0.0084

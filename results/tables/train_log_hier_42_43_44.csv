@@ -1,0 +1,10 @@
+model,variant,seed,train_time_s,epochs,best_val_macro_f1,peak_train_vram_MiB
+small_cnn,hier,42,196,30,0.8358,570
+mobilenetv3_small,hier,42,151,25,0.9091,357
+crnn,hier,42,135,19,0.8312,701
+small_cnn,hier,43,195,30,0.8307,570
+mobilenetv3_small,hier,43,139,27,0.9114,357
+crnn,hier,43,129,18,0.8372,701
+small_cnn,hier,44,198,30,0.832,570
+mobilenetv3_small,hier,44,131,25,0.9113,357
+crnn,hier,44,213,30,0.8713,701
