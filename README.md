@@ -33,7 +33,7 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
 - Model checkpoints (31 files, about 125 MB) are not in the zip:
   `{small_cnn,mobilenetv3_small,crnn}_seed{42,43,44}.pt` (RQ1), `{model}_local_seed42.pt` and `{model}_specaug_seed{42,43,44}.pt` (RQ2),
   `{model}_hier_seed{42,43,44}.pt` (RQ3), `mobilenetv3_small_undersample_seed42.pt` (Midterm check).
-  Download link: https://drive.google.com/drive/folders/1pOIVts_ttU8s3rio_MBI4cOAt4TZJ8Dt?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
+  Download link: https://drive.google.com/drive/folders/1hcJl5FMqjtp1qJcuQD944RNtiAxlzIwO?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
   Alternatively retrain: notebook 01 trains seed 42 (Colab); with `DATASEC_ROOT` set, run `python src/train_seeds.py 43 44`,
   `python src/train_seeds.py --local 42`, `--specaug 42 43 44` and `--hier 42 43 44` (about 1.5 hours on an RTX 3050 in total).
 
@@ -79,6 +79,8 @@ Shared code (models, log-Mel, corruptions) is in `src/datasec_lib.py` and follow
 Table files without a path are in `results/tables/`, figures in `results/figures/`.
 
 ## 4. Pipeline and configuration
+
+Hyperparameters of every experiment: `configs/config.json` (features, seed-42 training) and `configs/experiments.json` (all experiments).
 
 ```
 wav -> mono -> resample 22.05 kHz -> crop/pad to 4 s -> log-Mel (128 bins) -> per-clip normalisation -> network

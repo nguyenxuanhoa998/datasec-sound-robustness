@@ -1,0 +1,149 @@
+{
+  "midterm_and_baseline": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "lr_schedule": "cosine, T_max=30",
+    "batch_size": 32,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "selection": "best validation Macro-F1",
+    "loss": "cross-entropy",
+    "classifier_dropout": 0.3,
+    "precision": "mixed (autocast)",
+    "features": "configs/config.json",
+    "models": [
+      "small_cnn",
+      "mobilenetv3_small (ImageNet weights)",
+      "crnn"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "train_crop": "random 4 s",
+    "eval_crop": "centre 4 s, zero-pad"
+  },
+  "midterm_undersampling": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "lr_schedule": "cosine, T_max=30",
+    "batch_size": 32,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "selection": "best validation Macro-F1",
+    "loss": "cross-entropy",
+    "classifier_dropout": 0.3,
+    "precision": "mixed (autocast)",
+    "features": "configs/config.json",
+    "model": "mobilenetv3_small",
+    "seed": 42,
+    "cap_per_class": 300,
+    "capped_classes": [
+      "Voices",
+      "Music"
+    ]
+  },
+  "rq1_corruptions": {
+    "levels": {
+      "white_noise_snr_db": [
+        20,
+        10,
+        0
+      ],
+      "gain_db": [
+        -12,
+        -6,
+        6
+      ],
+      "time_shift_s": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "time_mask_fraction": [
+        0.1,
+        0.25,
+        0.5
+      ],
+      "freq_mask_mel_bins": [
+        16,
+        32,
+        64
+      ],
+      "mix_other_snr_db": [
+        10,
+        5,
+        0
+      ]
+    },
+    "time_mask_intervals": 4,
+    "freq_mask_bands": 2,
+    "random_draws": 3,
+    "draw_seed": "20260101 + 1000*perturbation_index + 100*level_index + draw",
+    "bootstrap_resamples": 1000
+  },
+  "rq2_specaugment": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "lr_schedule": "cosine, T_max=30",
+    "batch_size": 32,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "selection": "best validation Macro-F1",
+    "loss": "cross-entropy",
+    "classifier_dropout": 0.3,
+    "precision": "mixed (autocast)",
+    "features": "configs/config.json",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "freq_masks": 2,
+    "max_freq_width_bins": 16,
+    "time_masks": 2,
+    "max_time_width_frames": 40,
+    "fill": 0,
+    "mask_rng_seed": "10000 + seed",
+    "control": "local runs: seed 42 (--local), 43, 44"
+  },
+  "rq3_multitask": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "lr_schedule": "cosine, T_max=30",
+    "batch_size": 32,
+    "max_epochs": 30,
+    "early_stopping_patience": 6,
+    "selection": "best validation Macro-F1 of the macro head",
+    "loss": "CE(macro) + CE(leaf), weight 1",
+    "classifier_dropout": 0.3,
+    "precision": "mixed (autocast)",
+    "features": "configs/config.json",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "outputs": "22 macro + 40 leaf categories"
+  },
+  "rq4_cost": {
+    "latency": "median of 5 x 100 forward passes, batch 1",
+    "memory": "torch.cuda.max_memory_allocated",
+    "device": "RTX 3050 6 GB laptop"
+  },
+  "rq5_datased": {
+    "annotation": "Monophonic_sound_detection.csv",
+    "windows": [
+      "exact",
+      "event +/- 1 s",
+      "4 s centred"
+    ],
+    "overlap_threshold_s": 0.5,
+    "exact_copy_block_samples": 2048
+  }
+}
