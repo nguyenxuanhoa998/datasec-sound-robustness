@@ -1,6 +1,11 @@
-"""Train the three Midterm models with extra seeds (same recipe as notebooks/01_midterm_baseline.ipynb).
-Usage: python train_seeds.py 43 44        (env: DATASEC_ROOT, CKPT_DIR, CACHE_DIR)
-Differences from the Colab run: audio is read with soundfile, resampled once and cached as int16 (speed); log-Mel is computed on the GPU."""
+"""Train the three Midterm models locally (same recipe as notebooks/01_midterm_baseline.ipynb).
+Usage: python train_seeds.py 43 44                  baseline, extra seeds            -> {model}_seed{s}.pt
+       python train_seeds.py --local 42             local control for RQ2 (seed 42)  -> {model}_local_seed42.pt
+       python train_seeds.py --specaug 42 43 44     RQ2: SpecAugment during training -> {model}_specaug_seed{s}.pt
+Environment: DATASEC_ROOT, CKPT_DIR, CACHE_DIR.
+Differences from the Colab run: audio is read with soundfile, resampled once and cached as int16 (speed); log-Mel is computed on the GPU.
+SpecAugment (training only, on the normalised log-Mel, fill value 0 = clip mean): 2 frequency masks of width U{0..16} Mel bins and
+2 time masks of width U{0..40} frames, drawn per clip. These values were fixed before any evaluation and were not tuned."""
 import os, sys, time, json
 from pathlib import Path
 import numpy as np, pandas as pd, torch, torch.nn.functional as F
@@ -8,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import datasec_lib as L
 from datasec_lib import CFG, DEVICE, ROOT, N_SAMPLES
 
+VARIANT = "specaug" if "--specaug" in sys.argv else ("local" if "--local" in sys.argv else "baseline")
 DATA_ROOT = Path(os.environ["DATASEC_ROOT"]); CKPT = Path(os.environ.get("CKPT_DIR", ROOT / "checkpoints_local"))
 CACHE = Path(os.environ.get("CACHE_DIR", ROOT / "results" / "_wave_cache")); CKPT.mkdir(exist_ok=True, parents=True); CACHE.mkdir(exist_ok=True, parents=True)
 idx = pd.read_csv(ROOT / "splits/index.csv"); idx["path"] = [str(DATA_ROOT / p.split("DATASEC/")[1]) for p in idx.path]
@@ -52,34 +58,53 @@ def predict(model, ws):
             P.append(model(x).float().argmax(1).cpu().numpy())
     return np.concatenate(P)
 
+SPEC = dict(n_freq=2, F=16, n_time=2, T=40)
+
+def spec_augment(x, rng):                       # x: (B, 1, 128, 345); separate generator, so crops and batch order equal the baseline's
+    x = x.clone(); B, _, M, N = x.shape
+    for b in range(B):
+        for _ in range(SPEC["n_freq"]):
+            w = rng.randint(0, SPEC["F"] + 1); f0 = rng.randint(0, M - w + 1); x[b, :, f0:f0 + w, :] = 0
+        for _ in range(SPEC["n_time"]):
+            w = rng.randint(0, SPEC["T"] + 1); t0 = rng.randint(0, N - w + 1); x[b, :, :, t0:t0 + w] = 0
+    return x
+
+def tag(seed):
+    return f"specaug_seed{seed}" if VARIANT == "specaug" else (f"local_seed{seed}" if VARIANT == "local" else f"seed{seed}")
+
 def train(name, seed):
-    L.seed_everything(seed); rng = np.random.RandomState(seed)
+    L.seed_everything(seed); rng = np.random.RandomState(seed); aug_rng = np.random.RandomState(10000 + seed)
+    if DEVICE == "cuda": torch.cuda.empty_cache(); torch.cuda.reset_peak_memory_stats()
     model = L.MODELS[name](22).to(DEVICE)
     opt = torch.optim.AdamW(model.parameters(), lr=CFG["lr"], weight_decay=1e-2)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, CFG["epochs"]); scaler = torch.amp.GradScaler(enabled=(DEVICE == "cuda"))
-    best, bad, hist, t0 = -1, 0, [], time.time(); ckpt = CKPT / f"{name}_seed{seed}.pt"; n = len(W["train"])
+    best, bad, hist, t0 = -1, 0, [], time.time(); ckpt = CKPT / f"{name}_{tag(seed)}.pt"; n = len(W["train"])
     for ep in range(CFG["epochs"]):
         model.train(); perm = rng.permutation(n); tl = 0
         for s in range(0, n, CFG["batch_size"]):
             ii = perm[s:s + CFG["batch_size"]]
             x = logmel(batch([W["train"][i] for i in ii], True, rng)); y = torch.from_numpy(Y["train"][ii]).to(DEVICE)
+            if VARIANT == "specaug": x = spec_augment(x, aug_rng)
             opt.zero_grad(set_to_none=True)
             with torch.autocast(DEVICE, enabled=(DEVICE == "cuda")): loss = F.cross_entropy(model(x), y)
             scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); tl += loss.item() * len(ii)
         sched.step(); p = predict(model, W["val"]); f1 = f1m(Y["val"], p)
         hist.append(dict(epoch=ep, train_loss=tl / n, val_acc=float((p == Y["val"]).mean()), val_macro_f1=f1))
-        print(f"[{name} s{seed}] ep{ep:02d} loss {tl/n:.3f} val_F1 {f1:.3f}", flush=True)
+        print(f"[{name} {tag(seed)}] ep{ep:02d} loss {tl/n:.3f} val_F1 {f1:.3f}", flush=True)
         if f1 > best: best, bad = f1, 0; torch.save(model.state_dict(), ckpt)
         else:
             bad += 1
             if bad >= CFG["patience"]: break
-    pd.DataFrame(hist).to_csv(ROOT / f"results/tables/{name}_seed{seed}_history.csv", index=False)
-    return time.time() - t0, best
+    pd.DataFrame(hist).to_csv(ROOT / f"results/tables/{name}_{tag(seed)}_history.csv", index=False)
+    peak = torch.cuda.max_memory_allocated() / 2**20 if DEVICE == "cuda" else float("nan")
+    return time.time() - t0, best, len(hist), peak
 
 if __name__ == "__main__":
-    log = []
-    for seed in map(int, sys.argv[1:]):
+    log = []; seeds = [int(a) for a in sys.argv[1:] if not a.startswith("--")]
+    for seed in seeds:
         for name in L.MODELS:
-            if (CKPT / f"{name}_seed{seed}.pt").exists() and (ROOT / f"results/tables/{name}_seed{seed}_history.csv").exists(): continue
-            t, b = train(name, seed); log.append(dict(model=name, seed=seed, train_time_s=round(t), best_val_macro_f1=round(b, 4)))
-            pd.DataFrame(log).to_csv(ROOT / f"results/tables/extra_seeds_train_log_{'_'.join(sys.argv[1:])}.csv", index=False)
+            if (CKPT / f"{name}_{tag(seed)}.pt").exists() and (ROOT / f"results/tables/{name}_{tag(seed)}_history.csv").exists(): continue
+            t, b, ep, peak = train(name, seed)
+            log.append(dict(model=name, variant=VARIANT, seed=seed, train_time_s=round(t), epochs=ep, best_val_macro_f1=round(b, 4), peak_train_vram_MiB=round(peak)))
+            pd.DataFrame(log).to_csv(ROOT / f"results/tables/train_log_{VARIANT}_{'_'.join(map(str, seeds))}.csv", index=False)
+    print("ALL DONE", VARIANT, seeds, flush=True)

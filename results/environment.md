@@ -28,3 +28,5 @@ Two machines were used.
   all 43 conditions x 3 models took about 40 s per training seed on the RTX 3050.
 - Re-evaluating the saved undersampling checkpoint locally gives Macro-F1 0.865 / Top-1 0.935 (Colab: 0.913 / 0.955). The cause of this larger gap
   was not identified; per-sample predictions are in `results/predictions/predictions_undersample_seed42.csv`.
+- RQ2/RQ4 (`04_rq2_rq4.ipynb`, `src/train_seeds.py --local 42` and `--specaug 42 43 44`) ran on the same RTX 3050 laptop with the same software.
+  SpecAugment mask generator seed: `10000 + training seed`. Training times and peak memory per run: `results/tables/train_log_*.csv`.

@@ -1,0 +1,11 @@
+accuracy,cost,pareto_models
+F1_clean,params_M,"crnn, mobilenetv3_small, small_cnn"
+F1_clean,MMACs,mobilenetv3_small
+F1_clean,latency_ms,"crnn, mobilenetv3_small, small_cnn"
+F1_clean,train_time_s,mobilenetv3_small
+F1_clean,train_peak_MiB,mobilenetv3_small
+F1_corrupted,params_M,"crnn, mobilenetv3_small, small_cnn"
+F1_corrupted,MMACs,mobilenetv3_small
+F1_corrupted,latency_ms,"crnn, mobilenetv3_small, small_cnn"
+F1_corrupted,train_time_s,mobilenetv3_small
+F1_corrupted,train_peak_MiB,mobilenetv3_small

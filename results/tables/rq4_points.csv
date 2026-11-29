@@ -1,0 +1,7 @@
+variant,model,F1_corrupted,F1_clean,params_M,MMACs,latency_ms,train_peak_MiB,infer_peak_MiB,train_time_s
+base,crnn,0.6045,0.8537,1.1325,708.3796,0.9773,700.0,25.8101,171.3333
+base,mobilenetv3_small,0.6777,0.9212,1.5404,55.1542,4.3121,357.0,8.186,122.6667
+base,small_cnn,0.5801,0.8431,0.394,632.0061,0.7207,570.0,13.2871,184.0
+specaug,crnn,0.6529,0.8613,1.1325,708.3796,0.9773,700.0,25.8101,223.3333
+specaug,mobilenetv3_small,0.7528,0.927,1.5404,55.1542,4.3121,358.0,8.186,182.0
+specaug,small_cnn,0.6121,0.8286,0.394,632.0061,0.7207,570.0,13.2871,208.0

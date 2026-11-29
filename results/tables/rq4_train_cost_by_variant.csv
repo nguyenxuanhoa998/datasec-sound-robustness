@@ -1,0 +1,7 @@
+variant,model,train_time_s,train_time_sd,train_peak_MiB,runs
+base,crnn,171.3,27.5,700.0,3
+base,mobilenetv3_small,122.7,32.1,357.0,3
+base,small_cnn,184.0,1.0,570.0,3
+specaug,crnn,223.3,8.1,700.0,3
+specaug,mobilenetv3_small,182.0,20.3,358.0,3
+specaug,small_cnn,208.0,3.5,570.0,3

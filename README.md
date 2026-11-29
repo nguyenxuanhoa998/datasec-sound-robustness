@@ -2,7 +2,7 @@
 
 22-class Sound Event Classification (SEC) from log-Mel spectrograms with three models (small CNN, MobileNetV3-Small,
 CRNN). **Midterm**: baseline. **Final (RQ1)**: robustness of the three Midterm models to six test-time corruptions,
-three severity levels each.
+three severity levels each. **Extensions**: RQ2 (SpecAugment) and RQ4 (accuracy-efficiency Pareto analysis).
 
 GitHub repository: https://github.com/nguyenxuanhoa998/datasec-sound-robustness
 
@@ -28,10 +28,12 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
   Music class (1,001 files here vs 245 in the paper's Table 2: +756); the other 21 classes match the paper exactly.
   All 5,048 files are used. Unzip so that the class folders are in `<DATA>/DATASEC/<class>/`.
 - Set the location with `DATASEC_ROOT` (folder that holds the 22 class folders), e.g. `export DATASEC_ROOT=/content/DataSEC/DATASEC`.
-- Model checkpoints (`{small_cnn,mobilenetv3_small,crnn}_seed{42,43,44}.pt` plus `mobilenetv3_small_undersample_seed42.pt`, 10 files, ~42 MB together) are not in the zip.
+- Model checkpoints (22 files, about 90 MB) are not in the zip:
+  `{small_cnn,mobilenetv3_small,crnn}_seed{42,43,44}.pt` (RQ1), `{model}_local_seed42.pt` and `{model}_specaug_seed{42,43,44}.pt` (RQ2),
+  `mobilenetv3_small_undersample_seed42.pt` (Midterm check).
   Download link: https://drive.google.com/drive/folders/1e4ao-EbQu7q3E3MHsQ7OW4CQkI1JOCLm?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
-  Alternatively retrain them: notebook 01 trains seed 42 (Colab); `python src/train_seeds.py 43 44` trains seeds 43 and 44
-  (needs `DATASEC_ROOT`; caches the resampled audio once; about 10 minutes on an RTX 3050).
+  Alternatively retrain: notebook 01 trains seed 42 (Colab); with `DATASEC_ROOT` set, run `python src/train_seeds.py 43 44`,
+  `python src/train_seeds.py --local 42` and `python src/train_seeds.py --specaug 42 43 44` (about 45 minutes on an RTX 3050 in total).
 
 ## 3. Run order
 
@@ -40,29 +42,33 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
 | 1 | `notebooks/01_midterm_baseline.ipynb` (Colab T4, trains the 3 seed-42 models and the undersampling model) | data | splits, config, `results/tables/{baseline_results,per_class_f1,f1_by_duration,dataset_summary,undersample_*}.csv`, `results/predictions/predictions_clean.csv`, Midterm figures, checkpoints |
 | 2 | `notebooks/02_leakage_check.ipynb` | data, `splits/` | `results/tables/leakage/*.csv` and a block-grouped split (copy kept in `splits/grouped_split/`) |
 | 3 | `notebooks/03_rq1_robustness.ipynb` | data, `splits/split_test.csv`, all checkpoints (9 + undersampling) | `results/tables/rq1_*.csv`, `clean_by_duration_3seeds.csv`, `results/figures/fig_rq1_*.png`, `fig_report_*.png`, `results/predictions/predictions_rq1*`, `predictions_undersample_seed42.csv`; audio examples |
+| 4 | `notebooks/04_rq2_rq4.ipynb` (after notebook 3) | data, RQ1, local and SpecAugment checkpoints, `results/tables/train_log_*.csv` | `results/tables/rq2_*.csv`, `rq4_*.csv`, `fig_rq2_specaug_gain.png`, `fig_rq4_pareto.png`, `results/predictions/predictions_rq2_*` |
 
 Notebook 1 writes to a Google Drive folder on Colab (`MyDrive/ATI_DataSEC`); its outputs were copied into `results/`, `splits/` and `configs/`.
-Notebooks 2 and 3 were run locally (see `results/environment.md`). Saved copies keep their outputs.
+Notebooks 2, 3 and 4 were run locally (see `results/environment.md`). Saved copies keep their outputs.
 Shared code (models, log-Mel, corruptions) is in `src/datasec_lib.py` and follows the Midterm definitions.
 
 ### Which file produces which item of the report
 
 | Report item | Source |
 |---|---|
-| Table 1 (research question), Table 4 (corruptions) | protocol; `src/datasec_lib.py` (`PERTURBATIONS`) |
+| Table 1 (research questions), Table 4 (corruptions) | protocol; `src/datasec_lib.py` (`PERTURBATIONS`) |
 | Table 2 (split sizes) | `splits/split_*.csv` |
-| Table 3 (training configuration) | `configs/config.json`, `results/tables/*_history.csv`, `baseline_results.csv` |
+| Table 3 (training configuration) | `configs/config.json`, `*_history.csv`, `baseline_results.csv` |
 | Table 5 (baseline recap) | `baseline_results.csv`, `rq1_sanity_clean_reproduction.csv`, `rq1_results_all_seeds_all_draws.csv` |
-| Table 11 in Appendix D (per-class statistics and F1), Midterm Q3 | `dataset_summary.csv`, `per_class_f1.csv`, `clean_by_duration_3seeds.csv` |
-| Tables 6-7 (RQ1 summary and full results), Figure 2 | `rq1_results_by_condition.csv`, `rq1_results_by_seed.csv`, `rq1_mean_over_levels.csv`, `fig_rq1_degradation_curves.png` |
+| Table 6, Figure 2 (RQ1) | `rq1_results_by_condition.csv`, `rq1_results_by_seed.csv`, `rq1_mean_over_levels.csv`, `fig_rq1_degradation_curves.png` |
+| Table 7, Figure 3 (RQ2) | `rq2_by_seed.csv`, `rq2_overall.csv`, `rq2_summary_by_perturbation.csv`, `fig_rq2_specaug_gain.png` (notebook 4) |
+| Table 8, Figure 4 (RQ4) | `rq4_cost.csv`, `rq4_points.csv`, `rq4_pareto_sets.csv`, `fig_rq4_pareto.png` (notebook 4) |
 | Figure 1 (class distribution) | `fig_report_class_dist.png` (notebook 3) |
-| Figure 3 (clean confusion matrix) | `fig_report_cm_clean.png` (notebook 3, Midterm counts) |
-| Figure 4 (per-class degradation) | `rq1_per_class_degradation.csv`, `fig_rq1_per_class_degradation.png` |
-| Figure 5, Table 8 (confusion transitions) | `fig_rq1_confusion_transition.png`, `rq1_top_confusion_transitions.csv`, `rq1_flip_counts_severity3.csv`, `rq1_whitenoise_*.csv` |
-| Figure 6, Table 9 (flip examples) | `fig_rq1_flip_examples.png`, `rq1_flip_examples.csv`, notebook 3 Section 15 |
-| Interferer and duration analysis (Section 6.1) | `rq1_mix_other_interferer_analysis.csv`, `rq1_accuracy_by_duration.csv` |
+| Figure 5 (clean confusion matrix) | `fig_report_cm_clean.png` (notebook 3, Midterm counts) |
+| Figure 6 (per-class degradation) | `rq1_per_class_degradation.csv`, `fig_rq1_per_class_degradation.png` |
+| Table 9, Figure 7 (flip examples) | `rq1_flip_examples.csv`, `fig_rq1_flip_examples.png`, notebook 3 Section 15 |
+| Table 11 (per-class statistics), Midterm Q3 | `dataset_summary.csv`, `per_class_f1.csv`, `clean_by_duration_3seeds.csv` |
+| Table 12 (full RQ1 results) | `rq1_results_by_condition.csv` |
+| Table 13, Figure 8 (confusion transitions) | `rq1_top_confusion_transitions.csv`, `rq1_flip_counts_severity3.csv`, `rq1_whitenoise_*.csv`, `fig_rq1_confusion_transition.png` |
+| Interferer analysis (Section 6.1) | `rq1_mix_other_interferer_analysis.csv` |
 | Section 3.3 (leakage) | `results/tables/leakage/*.csv`, notebook 2 |
-| Error audit (Section 6.1) | `results/error_audit.md`, `results/tables/error_audit*.csv` |
+| Error audit (Section 6.1) | `results/error_audit.md`, `error_audit*.csv` |
 
 Table files without a path are in `results/tables/`, figures in `results/figures/`.
 

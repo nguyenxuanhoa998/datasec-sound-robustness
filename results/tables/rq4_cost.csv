@@ -1,0 +1,4 @@
+model,params_M,MMACs,latency_ms,latency_min,latency_max,infer_peak_MiB,train_time_base_s,train_time_specaug_s,train_peak_MiB,colab_train_time_s,colab_latency_ms
+small_cnn,0.394,632.006,0.721,0.694,0.782,13.287,184.0,208.0,570.0,4490.462,1.693
+mobilenetv3_small,1.54,55.154,4.312,3.943,4.511,8.186,122.667,182.0,357.0,4427.593,5.854
+crnn,1.133,708.38,0.977,0.964,1.404,25.81,171.333,223.333,700.0,4211.192,2.462

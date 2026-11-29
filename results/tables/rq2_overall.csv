@@ -1,0 +1,4 @@
+model,corrupted_f1_gain,sd,seeds_up,delta_change,delta_sd,seeds_delta_down,clean_f1_gain,clean_gain_sd
+crnn,0.0485,0.0157,3,-0.0408,0.026,3,0.0077,0.0383
+mobilenetv3_small,0.0751,0.0098,3,-0.0694,0.0053,3,0.0057,0.0114
+small_cnn,0.032,0.0132,3,-0.0465,0.0004,3,-0.0144,0.0129
