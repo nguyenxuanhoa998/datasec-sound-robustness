@@ -1,0 +1,19 @@
+path,label,subclass,name,sample_id,file_no,split,hash
+D:/Hoa/năm 4/ATI/DATASEC/Crows seagulls and magpies/Crows/Crows-0035.wav,Crows seagulls and magpies,Crows,Crows-0035.wav,352,35,test,1a1f47179c1b144b29197e5ee85f92a3
+D:/Hoa/năm 4/ATI/DATASEC/Crows seagulls and magpies/Crows/Crows-0050.wav,Crows seagulls and magpies,Crows,Crows-0050.wav,367,50,train,1a1f47179c1b144b29197e5ee85f92a3
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0643.wav,Music,,Music-0643.wav,1532,643,train,3ca9bd67a030c487137cb97c24218c1c
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0664.wav,Music,,Music-0664.wav,1553,664,test,3ca9bd67a030c487137cb97c24218c1c
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0642.wav,Music,,Music-0642.wav,1531,642,val,4f5e69ec82fe1e2ab1f312f39cde086f
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0663.wav,Music,,Music-0663.wav,1552,663,train,4f5e69ec82fe1e2ab1f312f39cde086f
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0762.wav,Music,,Music-0762.wav,1651,762,test,68254814290cac2635f54f47eb8ef45f
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0756.wav,Music,,Music-0756.wav,1645,756,train,68254814290cac2635f54f47eb8ef45f
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0666.wav,Music,,Music-0666.wav,1555,666,train,726be9626b9ac7912c3e0f5ff8efcb1e
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0645.wav,Music,,Music-0645.wav,1534,645,val,726be9626b9ac7912c3e0f5ff8efcb1e
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0661.wav,Music,,Music-0661.wav,1550,661,val,a376a9ffbaeedbaf9833a97d2deafd76
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0640.wav,Music,,Music-0640.wav,1529,640,train,a376a9ffbaeedbaf9833a97d2deafd76
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0440.wav,Music,,Music-0440.wav,1329,440,train,ae110a6f4b94ef49e75c1726069245a3
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0446.wav,Music,,Music-0446.wav,1335,446,test,ae110a6f4b94ef49e75c1726069245a3
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0662.wav,Music,,Music-0662.wav,1551,662,test,f25d1cdb4f46908a19143730862fc9e0
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0641.wav,Music,,Music-0641.wav,1530,641,train,f25d1cdb4f46908a19143730862fc9e0
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0665.wav,Music,,Music-0665.wav,1554,665,val,f5f5203c06a77c86727dcc6372f36abb
+D:/Hoa/năm 4/ATI/DATASEC/Music/Music-0644.wav,Music,,Music-0644.wav,1533,644,train,f5f5203c06a77c86727dcc6372f36abb

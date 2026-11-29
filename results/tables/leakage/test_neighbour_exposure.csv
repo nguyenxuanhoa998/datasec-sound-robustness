@@ -1,0 +1,655 @@
+label,sample_id,has_train_neighbour
+Bells,1,True
+Bells,14,True
+Bells,20,True
+Bells,22,True
+Bells,39,True
+Bells,53,True
+Bells,57,True
+Bells,59,True
+Bells,60,True
+Bells,62,True
+Birds,80,True
+Birds,82,True
+Birds,89,True
+Birds,92,True
+Birds,100,True
+Birds,106,True
+Birds,110,True
+Birds,111,True
+Birds,113,True
+Birds,135,True
+Cat fights and moans,139,True
+Cat fights and moans,148,True
+Cat fights and moans,149,True
+Cat fights and moans,150,True
+Cat fights and moans,162,True
+Cat fights and moans,176,True
+Cat fights and moans,184,True
+Chicken coop,187,True
+Chicken coop,188,True
+Chicken coop,197,True
+Chicken coop,202,True
+Chicken coop,217,True
+Chicken coop,234,True
+Chicken coop,235,True
+Chicken coop,239,True
+Cicadas and crickets,315,True
+Cicadas and crickets,266,True
+Cicadas and crickets,274,True
+Cicadas and crickets,276,True
+Cicadas and crickets,278,True
+Cicadas and crickets,282,True
+Cicadas and crickets,283,True
+Cicadas and crickets,293,True
+Crows seagulls and magpies,411,True
+Crows seagulls and magpies,354,True
+Crows seagulls and magpies,361,True
+Crows seagulls and magpies,363,True
+Crows seagulls and magpies,365,True
+Crows seagulls and magpies,366,True
+Dog barkings and howlings,424,True
+Dog barkings and howlings,432,True
+Dog barkings and howlings,435,True
+Dog barkings and howlings,442,True
+Dog barkings and howlings,446,True
+Dog barkings and howlings,449,True
+Dog barkings and howlings,451,True
+Dog barkings and howlings,460,True
+Dog barkings and howlings,463,True
+Dog barkings and howlings,481,True
+Glass breaking,495,True
+Glass breaking,509,True
+Glass breaking,517,True
+Glass breaking,522,True
+Glass breaking,525,True
+Glass breaking,526,True
+Glass breaking,533,True
+Glass breaking,544,True
+Glass breaking,554,True
+Glass breaking,558,True
+Glass breaking,581,True
+Glass breaking,582,True
+Glass breaking,584,True
+Glass breaking,585,True
+Glass breaking,589,True
+Glass breaking,597,True
+Glass breaking,602,True
+Horn,604,True
+Horn,611,True
+Horn,615,True
+Horn,619,True
+Horn,629,True
+Horn,644,True
+Horn,646,True
+Horn,659,True
+Jet aircrafts,660,True
+Jet aircrafts,662,True
+Jet aircrafts,673,True
+Jet aircrafts,674,True
+Jet aircrafts,678,True
+Jet aircrafts,687,True
+Jet aircrafts,704,True
+Jet aircrafts,708,True
+Jet aircrafts,716,True
+Jet aircrafts,731,True
+Jet aircrafts,733,True
+Jet aircrafts,734,True
+Jet aircrafts,739,True
+Jet aircrafts,740,True
+Jet aircrafts,750,True
+Jet aircrafts,762,True
+Lawn mower brush cutter and olive shaker,872,True
+Lawn mower brush cutter and olive shaker,881,True
+Lawn mower brush cutter and olive shaker,885,True
+Lawn mower brush cutter and olive shaker,785,True
+Lawn mower brush cutter and olive shaker,794,True
+Lawn mower brush cutter and olive shaker,800,True
+Lawn mower brush cutter and olive shaker,807,True
+Lawn mower brush cutter and olive shaker,809,True
+Lawn mower brush cutter and olive shaker,812,True
+Lawn mower brush cutter and olive shaker,816,True
+Lawn mower brush cutter and olive shaker,826,True
+Lawn mower brush cutter and olive shaker,827,True
+Lawn mower brush cutter and olive shaker,841,True
+Music,890,True
+Music,892,True
+Music,899,True
+Music,904,True
+Music,914,True
+Music,915,True
+Music,917,True
+Music,936,True
+Music,940,True
+Music,956,True
+Music,958,True
+Music,975,True
+Music,978,True
+Music,986,True
+Music,993,True
+Music,995,True
+Music,998,True
+Music,1002,True
+Music,1016,True
+Music,1022,True
+Music,1026,True
+Music,1028,True
+Music,1029,True
+Music,1030,True
+Music,1032,True
+Music,1034,True
+Music,1035,True
+Music,1046,True
+Music,1061,True
+Music,1068,True
+Music,1071,True
+Music,1083,True
+Music,1087,True
+Music,1091,True
+Music,1101,True
+Music,1107,True
+Music,1114,True
+Music,1118,True
+Music,1122,True
+Music,1125,True
+Music,1150,True
+Music,1159,True
+Music,1162,True
+Music,1163,True
+Music,1185,True
+Music,1189,True
+Music,1191,True
+Music,1198,True
+Music,1204,True
+Music,1207,True
+Music,1208,True
+Music,1209,False
+Music,1211,True
+Music,1215,True
+Music,1238,True
+Music,1239,True
+Music,1260,True
+Music,1265,True
+Music,1266,True
+Music,1291,True
+Music,1294,True
+Music,1296,True
+Music,1308,True
+Music,1314,True
+Music,1325,True
+Music,1330,True
+Music,1332,True
+Music,1335,True
+Music,1348,True
+Music,1367,True
+Music,1395,True
+Music,1397,True
+Music,1400,True
+Music,1402,True
+Music,1405,True
+Music,1411,True
+Music,1426,True
+Music,1432,True
+Music,1437,True
+Music,1443,True
+Music,1448,True
+Music,1456,True
+Music,1461,True
+Music,1463,True
+Music,1464,True
+Music,1468,True
+Music,1470,True
+Music,1471,True
+Music,1477,True
+Music,1485,True
+Music,1487,True
+Music,1493,True
+Music,1495,True
+Music,1502,True
+Music,1505,True
+Music,1513,True
+Music,1543,True
+Music,1551,True
+Music,1553,True
+Music,1558,True
+Music,1562,True
+Music,1572,True
+Music,1574,True
+Music,1579,True
+Music,1599,True
+Music,1601,True
+Music,1603,True
+Music,1604,True
+Music,1621,True
+Music,1624,True
+Music,1628,True
+Music,1630,True
+Music,1637,True
+Music,1638,True
+Music,1639,True
+Music,1640,True
+Music,1651,True
+Music,1663,True
+Music,1668,True
+Music,1669,True
+Music,1674,True
+Music,1675,True
+Music,1689,True
+Music,1694,True
+Music,1701,True
+Music,1721,True
+Music,1725,True
+Music,1734,True
+Music,1741,True
+Music,1745,True
+Music,1757,True
+Music,1764,True
+Music,1770,True
+Music,1775,True
+Music,1778,True
+Music,1789,True
+Music,1792,True
+Music,1794,True
+Music,1796,True
+Music,1808,True
+Music,1811,True
+Music,1819,True
+Music,1825,True
+Music,1830,True
+Music,1835,True
+Music,1841,True
+Music,1842,True
+Music,1852,True
+Music,1878,True
+Music,1886,True
+Propeller aircrafts,1941,True
+Propeller aircrafts,1948,True
+Propeller aircrafts,1956,True
+Propeller aircrafts,1969,True
+Propeller aircrafts,1993,True
+Sirens and alarms,2041,True
+Sirens and alarms,2043,True
+Sirens and alarms,2048,True
+Sirens and alarms,2049,True
+Sirens and alarms,2051,True
+Sirens and alarms,2067,True
+Sirens and alarms,2074,True
+Sirens and alarms,2086,True
+Sirens and alarms,2087,True
+Sirens and alarms,2090,True
+Sirens and alarms,2099,True
+Sirens and alarms,2103,True
+Thunder fireworks and gunshot,2316,True
+Thunder fireworks and gunshot,2319,True
+Thunder fireworks and gunshot,2326,True
+Thunder fireworks and gunshot,2202,True
+Thunder fireworks and gunshot,2213,True
+Thunder fireworks and gunshot,2220,True
+Thunder fireworks and gunshot,2226,True
+Thunder fireworks and gunshot,2227,True
+Thunder fireworks and gunshot,2228,True
+Thunder fireworks and gunshot,2236,True
+Thunder fireworks and gunshot,2244,True
+Thunder fireworks and gunshot,2247,True
+Thunder fireworks and gunshot,2249,True
+Thunder fireworks and gunshot,2257,True
+Thunder fireworks and gunshot,2259,True
+Thunder fireworks and gunshot,2267,True
+Thunder fireworks and gunshot,2274,True
+Thunder fireworks and gunshot,2275,True
+Thunder fireworks and gunshot,2298,True
+Train,2340,True
+Train,2352,True
+Train,2354,True
+Train,2360,True
+Train,2361,True
+Train,2374,True
+Train,2379,True
+Train,2391,True
+Train,2398,True
+Train,2403,True
+Vacuum cleaner fan and hairdryer,2470,True
+Vacuum cleaner fan and hairdryer,2473,True
+Vacuum cleaner fan and hairdryer,2482,True
+Vacuum cleaner fan and hairdryer,2484,True
+Vacuum cleaner fan and hairdryer,2485,True
+Vacuum cleaner fan and hairdryer,2487,True
+Vacuum cleaner fan and hairdryer,2489,True
+Vacuum cleaner fan and hairdryer,2492,True
+Vacuum cleaner fan and hairdryer,2494,True
+Vehicle idling,2593,True
+Vehicle idling,2599,True
+Vehicle idling,2609,True
+Vehicle idling,2610,True
+Vehicle idling,2534,True
+Vehicle idling,2538,True
+Vehicle idling,2541,True
+Vehicle idling,2542,True
+Vehicle idling,2552,True
+Vehicle idling,2555,True
+Vehicle idling,2560,True
+Vehicle idling,2563,True
+Vehicle idling,2575,True
+Vehicle pass-by,2780,True
+Vehicle pass-by,2789,True
+Vehicle pass-by,2791,True
+Vehicle pass-by,2795,True
+Vehicle pass-by,2811,True
+Vehicle pass-by,2826,True
+Vehicle pass-by,2777,True
+Vehicle pass-by,2671,True
+Vehicle pass-by,2698,True
+Vehicle pass-by,2700,True
+Vehicle pass-by,2701,True
+Vehicle pass-by,2704,True
+Vehicle pass-by,2709,True
+Voices,2837,True
+Voices,2850,True
+Voices,2851,True
+Voices,2855,True
+Voices,2861,True
+Voices,2870,True
+Voices,2872,True
+Voices,2887,True
+Voices,2908,True
+Voices,2912,True
+Voices,2922,True
+Voices,2932,True
+Voices,2953,True
+Voices,2956,True
+Voices,2960,True
+Voices,2961,True
+Voices,2972,True
+Voices,2990,True
+Voices,2992,True
+Voices,2993,True
+Voices,3006,True
+Voices,3008,True
+Voices,3017,True
+Voices,3023,True
+Voices,3025,True
+Voices,3027,True
+Voices,3028,True
+Voices,3031,True
+Voices,3034,True
+Voices,3040,True
+Voices,3042,True
+Voices,3056,True
+Voices,3062,True
+Voices,3064,True
+Voices,3077,True
+Voices,3087,True
+Voices,3088,True
+Voices,3089,True
+Voices,3097,True
+Voices,3102,True
+Voices,3110,True
+Voices,3113,True
+Voices,3115,True
+Voices,3118,True
+Voices,3136,True
+Voices,3143,True
+Voices,3161,True
+Voices,3163,True
+Voices,3167,True
+Voices,3170,True
+Voices,3176,True
+Voices,3195,True
+Voices,3200,True
+Voices,3205,True
+Voices,3208,True
+Voices,3211,True
+Voices,3212,True
+Voices,3213,True
+Voices,3216,True
+Voices,3220,True
+Voices,3222,True
+Voices,3227,True
+Voices,3252,True
+Voices,3253,True
+Voices,3264,True
+Voices,3267,True
+Voices,3270,True
+Voices,3276,True
+Voices,3306,True
+Voices,3311,True
+Voices,3312,True
+Voices,3321,True
+Voices,3323,True
+Voices,3334,True
+Voices,3343,True
+Voices,3356,True
+Voices,3361,True
+Voices,3369,True
+Voices,3373,True
+Voices,3379,True
+Voices,3380,True
+Voices,3382,True
+Voices,3383,True
+Voices,3387,True
+Voices,3388,True
+Voices,3390,True
+Voices,3392,True
+Voices,3396,True
+Voices,3400,True
+Voices,3402,True
+Voices,3403,True
+Voices,3411,True
+Voices,3417,True
+Voices,3423,True
+Voices,3425,True
+Voices,3433,True
+Voices,3440,True
+Voices,3442,True
+Voices,3443,True
+Voices,3466,True
+Voices,3468,True
+Voices,3469,True
+Voices,3474,True
+Voices,3475,True
+Voices,3488,True
+Voices,3490,True
+Voices,3496,True
+Voices,3499,True
+Voices,3505,True
+Voices,3509,True
+Voices,3524,True
+Voices,3530,True
+Voices,3531,True
+Voices,3533,True
+Voices,3538,True
+Voices,3554,True
+Voices,3557,True
+Voices,3582,True
+Voices,3592,True
+Voices,3601,True
+Voices,3603,True
+Voices,3608,True
+Voices,3611,True
+Voices,3638,True
+Voices,3646,True
+Voices,3648,True
+Voices,3650,True
+Voices,3657,True
+Voices,3666,True
+Voices,3669,True
+Voices,3679,True
+Voices,3685,True
+Voices,3688,True
+Voices,3691,True
+Voices,3694,True
+Voices,3705,True
+Voices,3713,True
+Voices,3725,True
+Voices,3732,True
+Voices,3734,True
+Voices,3735,True
+Voices,3739,True
+Voices,3753,True
+Voices,3759,True
+Voices,3763,True
+Voices,3773,True
+Voices,3776,True
+Voices,3782,True
+Voices,3788,True
+Voices,3789,True
+Voices,3797,True
+Voices,3806,True
+Voices,3809,True
+Voices,3814,True
+Voices,3817,True
+Voices,3819,True
+Voices,3827,True
+Voices,3830,True
+Voices,3841,True
+Voices,3861,True
+Voices,3900,True
+Voices,3916,True
+Voices,3918,True
+Voices,3923,True
+Voices,3925,True
+Voices,3934,True
+Voices,3935,True
+Voices,3937,True
+Voices,3955,True
+Voices,3957,True
+Voices,3962,True
+Voices,3965,True
+Voices,3971,True
+Voices,3973,True
+Voices,3980,True
+Voices,3997,True
+Voices,4001,True
+Voices,4029,True
+Voices,4060,True
+Voices,4063,True
+Voices,4071,True
+Voices,4079,True
+Voices,4103,True
+Voices,4107,True
+Voices,4108,True
+Voices,4113,True
+Voices,4119,True
+Voices,4128,True
+Voices,4129,True
+Voices,4130,True
+Voices,4147,True
+Voices,4150,True
+Voices,4154,True
+Voices,4155,True
+Voices,4157,True
+Voices,4167,True
+Voices,4180,True
+Voices,4186,True
+Voices,4193,True
+Voices,4196,True
+Voices,4217,True
+Voices,4225,True
+Voices,4228,True
+Voices,4229,True
+Voices,4235,True
+Voices,4246,True
+Voices,4248,True
+Voices,4253,True
+Voices,4254,True
+Voices,4255,True
+Voices,4259,True
+Voices,4261,True
+Voices,4277,True
+Voices,4280,True
+Voices,4284,True
+Voices,4287,True
+Voices,4290,True
+Voices,4294,True
+Voices,4296,True
+Voices,4298,True
+Voices,4300,True
+Voices,4302,True
+Voices,4303,True
+Voices,4307,True
+Voices,4345,True
+Voices,4347,True
+Voices,4352,True
+Voices,4359,True
+Voices,4372,True
+Voices,4373,True
+Voices,4386,True
+Voices,4390,True
+Voices,4407,True
+Voices,4409,True
+Voices,4410,True
+Voices,4422,True
+Voices,4424,True
+Voices,4430,True
+Voices,4439,True
+Voices,4447,True
+Voices,4449,True
+Voices,4450,True
+Voices,4455,True
+Voices,4470,True
+Voices,4474,True
+Voices,4477,True
+Voices,4479,True
+Voices,4497,True
+Voices,4501,True
+Voices,4503,True
+Voices,4508,True
+Voices,4514,True
+Voices,4517,True
+Voices,4518,True
+Voices,4547,True
+Voices,4551,True
+Voices,4554,True
+Voices,4557,True
+Voices,4561,True
+Voices,4564,True
+Voices,4575,True
+Voices,4579,True
+Voices,4582,True
+Voices,4583,True
+Voices,4604,True
+Voices,4612,True
+Voices,4619,True
+Voices,4634,True
+Voices,4639,True
+Voices,4648,True
+Voices,4651,True
+Voices,4653,True
+Voices,4666,True
+Voices,4667,True
+Voices,4673,True
+Voices,4680,True
+Voices,4681,True
+Voices,4690,True
+Voices,4691,True
+Voices,4693,True
+Voices,4705,True
+Voices,4712,True
+Voices,4716,True
+Voices,4719,True
+Voices,4722,True
+Wind turbine,4733,True
+Wind turbine,4737,True
+Wind turbine,4747,True
+Wind turbine,4750,True
+Wind turbine,4756,True
+Wind turbine,4762,True
+Wind turbine,4767,True
+Wind turbine,4782,True
+Wind turbine,4790,True
+Wind turbine,4791,True
+Wind turbine,4796,True
+Wind turbine,4803,True
+Wind turbine,4808,True
+Wind turbine,4818,True
+Wind turbine,4825,True
+Workshop,5011,True
+Workshop,5012,True
+Workshop,5025,True
+Workshop,5026,True
+Workshop,5029,True
+Workshop,5037,True
+Workshop,5045,True
+Workshop,4995,True
+Workshop,4999,True
+Workshop,5002,True

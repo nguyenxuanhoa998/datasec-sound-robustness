@@ -1,0 +1,4 @@
+,baseline (all train clips),undersampled (cap 300)
+top1_acc,0.9604,0.9551
+macro_f1,0.9253,0.9129
+train_clips,3533.0,2102.0

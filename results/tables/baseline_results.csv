@@ -1,0 +1,4 @@
+model,top1_acc,macro_f1,params_M,MMACs,latency_ms,train_time_s
+small_cnn,0.9248,0.8299,0.394,632.0061,1.6929,4490.4615
+mobilenetv3_small,0.9604,0.9253,1.5404,55.1542,5.8541,4427.5933
+crnn,0.9261,0.8561,1.1325,708.3796,2.4623,4211.1915

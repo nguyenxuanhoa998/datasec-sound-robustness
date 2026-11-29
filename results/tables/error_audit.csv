@@ -1,0 +1,31 @@
+sample_id,true_class,pred_class,conf,duration,path
+106,Birds,Crows seagulls and magpies,0.9995800256729126,3.828,/content/DataSEC/DATASEC/Birds/Birds-0040.wav
+100,Birds,Cicadas and crickets,0.9937300086021423,5.0,/content/DataSEC/DATASEC/Birds/Birds-0034.wav
+5045,Workshop,Vacuum cleaner fan and hairdryer,0.9896799921989441,5.016,/content/DataSEC/DATASEC/Workshop/saw/saw-0040.wav
+2732,Vehicle pass-by,Vehicle idling,0.9843299984931946,4.005,/content/DataSEC/DATASEC/Vehicle pass-by/motorbike pass-by/motorbike pass-by-0010.wav
+2738,Vehicle pass-by,Vehicle idling,0.9835900068283081,4.016,/content/DataSEC/DATASEC/Vehicle pass-by/motorbike pass-by/motorbike pass-by-0016.wav
+2610,Vehicle idling,Lawn mower brush cutter and olive shaker,0.979610025882721,33.794,/content/DataSEC/DATASEC/Vehicle idling/motorbike idling/motorbike idling-0029.wav
+940,Music,Lawn mower brush cutter and olive shaker,0.9557600021362305,30.0,/content/DataSEC/DATASEC/Music/Music-0051.wav
+629,Horn,Workshop,0.9275299906730652,6.481,/content/DataSEC/DATASEC/Horn/Horn-0027.wav
+2470,Vacuum cleaner fan and hairdryer,Birds,0.8976500034332275,29.611,/content/DataSEC/DATASEC/Vacuum cleaner fan and hairdryer/vacuum cleaner/vacuum cleaner-0001.wav
+2763,Vehicle pass-by,Lawn mower brush cutter and olive shaker,0.8967300057411194,11.559,/content/DataSEC/DATASEC/Vehicle pass-by/motorbike pass-by/motorbike pass-by-0041.wav
+708,Jet aircrafts,Train,0.8856499791145325,40.044,/content/DataSEC/DATASEC/Jet aircrafts/Jet aircrafts-0049.wav
+646,Horn,Sirens and alarms,0.8811399936676025,45.2,/content/DataSEC/DATASEC/Horn/Horn-0044.wav
+4995,Workshop,Vacuum cleaner fan and hairdryer,0.7806100249290466,75.846,/content/DataSEC/DATASEC/Workshop/jackhammer/jackhammer-0053.wav
+2701,Vehicle pass-by,Jet aircrafts,0.7350999712944031,5.0,/content/DataSEC/DATASEC/Vehicle pass-by/car pass-by/car pass-by-0089.wav
+2609,Vehicle idling,Vehicle pass-by,0.7262399792671204,8.008,/content/DataSEC/DATASEC/Vehicle idling/motorbike idling/motorbike idling-0028.wav
+2418,Vacuum cleaner fan and hairdryer,Propeller aircrafts,0.6975100040435791,13.429,/content/DataSEC/DATASEC/Vacuum cleaner fan and hairdryer/fan/fan-0013.wav
+581,Glass breaking,Thunder fireworks and gunshot,0.6567000150680542,9.124,/content/DataSEC/DATASEC/Glass breaking/Glass breaking-0088.wav
+2651,Vehicle pass-by,Jet aircrafts,0.62704998254776,6.26,/content/DataSEC/DATASEC/Vehicle pass-by/car pass-by/car pass-by-0039.wav
+2777,Vehicle pass-by,Lawn mower brush cutter and olive shaker,0.6057699918746948,226.925,/content/DataSEC/DATASEC/Vehicle pass-by/motorbike pass-by/motorbike pass-by-0055.wav
+807,Lawn mower brush cutter and olive shaker,Vehicle idling,0.5993899703025818,38.402,/content/DataSEC/DATASEC/Lawn mower brush cutter and olive shaker/Brush cutter/Brush cutter-0045.wav
+2534,Vehicle idling,Vehicle pass-by,0.583549976348877,40.82,/content/DataSEC/DATASEC/Vehicle idling/car truck idling/car truck idling-0034.wav
+4939,Workshop,Vacuum cleaner fan and hairdryer,0.5813000202178955,21.384,/content/DataSEC/DATASEC/Workshop/grinder/grinder-0035.wav
+4841,Workshop,Vehicle idling,0.5682200193405151,36.2,/content/DataSEC/DATASEC/Workshop/air compressor/air compressor-0012.wav
+2430,Vacuum cleaner fan and hairdryer,Music,0.5388000011444092,21.399,/content/DataSEC/DATASEC/Vacuum cleaner fan and hairdryer/fan/fan-0025.wav
+1896,Propeller aircrafts,Lawn mower brush cutter and olive shaker,0.5158500075340271,18.5,/content/DataSEC/DATASEC/Propeller aircrafts/Airplanes/Airplanes-0006.wav
+2791,Vehicle pass-by,Vehicle idling,0.4994800090789795,83.458,/content/DataSEC/DATASEC/Vehicle pass-by/truck pass-by/truck pass-by-0012.wav
+2768,Vehicle pass-by,Lawn mower brush cutter and olive shaker,0.4565100073814392,49.605,/content/DataSEC/DATASEC/Vehicle pass-by/motorbike pass-by/motorbike pass-by-0046.wav
+1999,Sirens and alarms,Workshop,0.42660999298095703,29.676,/content/DataSEC/DATASEC/Sirens and alarms/Alarms/Alarms-0001.wav
+2426,Vacuum cleaner fan and hairdryer,Thunder fireworks and gunshot,0.4084399938583374,31.243,/content/DataSEC/DATASEC/Vacuum cleaner fan and hairdryer/fan/fan-0021.wav
+2593,Vehicle idling,Lawn mower brush cutter and olive shaker,0.40307000279426575,12.019,/content/DataSEC/DATASEC/Vehicle idling/motorbike idling/motorbike idling-0012.wav

@@ -1,0 +1,23 @@
+,baseline,undersampled,diff
+Bells,1.0,1.0,0.0
+Birds,0.842,0.9,0.058
+Cat fights and moans,1.0,0.923,-0.077
+Chicken coop,1.0,0.889,-0.111
+Cicadas and crickets,0.957,0.952,-0.005
+Crows seagulls and magpies,0.97,0.968,-0.002
+Dog barkings and howlings,1.0,1.0,0.0
+Glass breaking,0.97,0.941,-0.029
+Horn,0.857,0.933,0.076
+Jet aircrafts,0.909,0.909,0.0
+Lawn mower brush cutter and olive shaker,0.818,0.884,0.066
+Music,0.993,0.986,-0.007
+Propeller aircrafts,0.938,0.938,0.0
+Sirens and alarms,0.938,0.97,0.032
+Thunder fireworks and gunshot,0.973,0.986,0.013
+Train,0.952,0.857,-0.095
+Vacuum cleaner fan and hairdryer,0.759,0.571,-0.188
+Vehicle idling,0.743,0.765,0.022
+Vehicle pass-by,0.833,0.875,0.042
+Voices,1.0,1.0,0.0
+Wind turbine,1.0,1.0,0.0
+Workshop,0.906,0.836,-0.07

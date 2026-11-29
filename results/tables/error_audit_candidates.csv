@@ -1,0 +1,11 @@
+sample_id,file,true_class,pred_class,conf,true_conf,duration
+106,Birds-0040.wav,Birds,Crows seagulls and magpies,1.0,0.0,3.828
+100,Birds-0034.wav,Birds,Cicadas and crickets,0.994,0.003,5.0
+5045,saw-0040.wav,Workshop,Vacuum cleaner fan and hairdryer,0.99,0.01,5.016
+2732,motorbike pass-by-0010.wav,Vehicle pass-by,Vehicle idling,0.984,0.004,4.005
+2738,motorbike pass-by-0016.wav,Vehicle pass-by,Vehicle idling,0.984,0.016,4.016
+2610,motorbike idling-0029.wav,Vehicle idling,Lawn mower brush cutter and olive shaker,0.98,0.002,33.794
+2593,motorbike idling-0012.wav,Vehicle idling,Lawn mower brush cutter and olive shaker,0.403,0.29,12.019
+2426,fan-0021.wav,Vacuum cleaner fan and hairdryer,Thunder fireworks and gunshot,0.408,0.003,31.243
+1999,Alarms-0001.wav,Sirens and alarms,Workshop,0.427,0.209,29.676
+2768,motorbike pass-by-0046.wav,Vehicle pass-by,Lawn mower brush cutter and olive shaker,0.457,0.005,49.605

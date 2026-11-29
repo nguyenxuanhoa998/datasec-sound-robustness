@@ -1,0 +1,15 @@
+# Main libraries used by notebooks 01-03 (versions of the run that produced the submitted RQ1 results).
+# The full Colab freeze of the Midterm run is kept in requirements_freeze_colab.txt.
+torch==2.11.0
+torchaudio==2.11.0
+torchvision==0.26.0
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn>=1.6      # notebooks 01 only; 03 does not need it
+matplotlib==3.11.2
+seaborn==0.13.2
+soundfile==0.14.0
+thop                   # notebook 01 only (MACs)
+jupyter
+nbconvert

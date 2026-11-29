@@ -1,0 +1,23 @@
+,small_cnn,mobilenetv3_small,crnn
+Bells,0.87,1.0,0.947
+Birds,0.857,0.842,0.889
+Cat fights and moans,0.833,1.0,0.923
+Chicken coop,0.667,1.0,0.941
+Cicadas and crickets,0.9,0.957,0.9
+Crows seagulls and magpies,0.875,0.97,0.97
+Dog barkings and howlings,0.7,1.0,0.947
+Glass breaking,0.941,0.97,0.941
+Horn,0.769,0.857,0.857
+Jet aircrafts,0.741,0.909,0.8
+Lawn mower brush cutter and olive shaker,0.778,0.818,0.81
+Music,0.997,0.993,0.993
+Propeller aircrafts,0.833,0.938,0.812
+Sirens and alarms,0.882,0.938,0.875
+Thunder fireworks and gunshot,1.0,0.973,0.96
+Train,0.737,0.952,0.593
+Vacuum cleaner fan and hairdryer,0.714,0.759,0.621
+Vehicle idling,0.649,0.743,0.5
+Vehicle pass-by,0.667,0.833,0.738
+Voices,0.998,1.0,0.997
+Wind turbine,0.968,1.0,1.0
+Workshop,0.882,0.906,0.82

@@ -1,0 +1,37 @@
+model,true,now_predicted,perturbation,n_clips
+small_cnn,Voices,Lawn mower brush cutter and olive shaker,white_noise,205
+small_cnn,Voices,Music,mix_other,118
+small_cnn,Voices,Vacuum cleaner fan and hairdryer,white_noise,76
+small_cnn,Music,Vehicle idling,white_noise,63
+small_cnn,Music,Voices,time_mask,61
+small_cnn,Music,Lawn mower brush cutter and olive shaker,white_noise,44
+small_cnn,Voices,Music,freq_mask,32
+small_cnn,Voices,Horn,freq_mask,31
+small_cnn,Voices,Sirens and alarms,freq_mask,28
+small_cnn,Thunder fireworks and gunshot,Vacuum cleaner fan and hairdryer,white_noise,22
+small_cnn,Music,Workshop,white_noise,20
+small_cnn,Voices,Workshop,mix_other,16
+mobilenetv3_small,Voices,Music,mix_other,112
+mobilenetv3_small,Voices,Music,freq_mask,81
+mobilenetv3_small,Voices,Vacuum cleaner fan and hairdryer,white_noise,27
+mobilenetv3_small,Voices,Birds,freq_mask,27
+mobilenetv3_small,Thunder fireworks and gunshot,Music,freq_mask,20
+mobilenetv3_small,Voices,Bells,freq_mask,18
+mobilenetv3_small,Voices,Crows seagulls and magpies,white_noise,17
+mobilenetv3_small,Voices,Workshop,mix_other,17
+mobilenetv3_small,Workshop,Vacuum cleaner fan and hairdryer,white_noise,16
+mobilenetv3_small,Voices,Dog barkings and howlings,white_noise,15
+mobilenetv3_small,Glass breaking,Music,freq_mask,14
+mobilenetv3_small,Voices,Lawn mower brush cutter and olive shaker,mix_other,14
+crnn,Voices,Lawn mower brush cutter and olive shaker,white_noise,281
+crnn,Voices,Music,freq_mask,111
+crnn,Voices,Music,mix_other,111
+crnn,Music,Lawn mower brush cutter and olive shaker,white_noise,103
+crnn,Music,Vehicle idling,white_noise,27
+crnn,Thunder fireworks and gunshot,Vacuum cleaner fan and hairdryer,white_noise,18
+crnn,Vehicle pass-by,Thunder fireworks and gunshot,time_mask,18
+crnn,Voices,Lawn mower brush cutter and olive shaker,mix_other,18
+crnn,Thunder fireworks and gunshot,Music,freq_mask,17
+crnn,Thunder fireworks and gunshot,Lawn mower brush cutter and olive shaker,white_noise,15
+crnn,Vehicle pass-by,Lawn mower brush cutter and olive shaker,white_noise,15
+crnn,Wind turbine,Vacuum cleaner fan and hairdryer,white_noise,14

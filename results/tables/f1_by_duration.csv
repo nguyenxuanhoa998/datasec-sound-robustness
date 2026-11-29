@@ -1,0 +1,16 @@
+model,dur_bin,n,acc,macro_f1
+crnn,<2s,150,0.973,0.659
+crnn,2-5s,146,0.952,0.777
+crnn,5-15s,149,0.893,0.798
+crnn,15-30s,167,0.934,0.883
+crnn,>30s,146,0.877,0.786
+mobilenetv3_small,<2s,150,1.0,1.0
+mobilenetv3_small,2-5s,146,0.966,0.922
+mobilenetv3_small,5-15s,149,0.946,0.848
+mobilenetv3_small,15-30s,167,0.964,0.943
+mobilenetv3_small,>30s,146,0.925,0.815
+small_cnn,<2s,150,0.987,0.789
+small_cnn,2-5s,146,0.952,0.836
+small_cnn,5-15s,149,0.879,0.751
+small_cnn,15-30s,167,0.94,0.892
+small_cnn,>30s,146,0.863,0.76

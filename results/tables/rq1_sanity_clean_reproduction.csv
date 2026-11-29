@@ -1,0 +1,4 @@
+model,agreement_with_midterm,macro_f1_now,macro_f1_midterm
+small_cnn,0.9736,0.8071,0.8299
+mobilenetv3_small,0.9934,0.9216,0.9253
+crnn,0.9855,0.8449,0.8561

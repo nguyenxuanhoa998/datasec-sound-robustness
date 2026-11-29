@@ -1,0 +1,7 @@
+model,seed,train_time_s,best_val_macro_f1
+small_cnn,43,183,0.8537
+mobilenetv3_small,43,146,0.9289
+crnn,43,203,0.8881
+small_cnn,44,185,0.8445
+mobilenetv3_small,44,86,0.9125
+crnn,44,154,0.8743

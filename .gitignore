@@ -1,0 +1,25 @@
+# environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+# secrets
+.env
+# raw data, audio and checkpoints (not redistributed / too large)
+DATASEC/
+DataSEC/
+*.zip
+*.wav
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+checkpoints_local/
+results/_wave_cache/
+results/_test_wave_cache.npz

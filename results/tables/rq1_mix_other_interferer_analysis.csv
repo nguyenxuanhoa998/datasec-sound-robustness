@@ -1,0 +1,10 @@
+model,snr_db,n_wrong,pred_is_interferer_class,share
+small_cnn,10,321,185,0.576
+mobilenetv3_small,10,245,166,0.678
+crnn,10,275,178,0.647
+small_cnn,5,376,261,0.694
+mobilenetv3_small,5,328,249,0.759
+crnn,5,377,263,0.698
+small_cnn,0,481,313,0.651
+mobilenetv3_small,0,468,361,0.771
+crnn,0,458,317,0.692

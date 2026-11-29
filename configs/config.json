@@ -1,0 +1,15 @@
+{
+  "sr": 22050,
+  "duration": 4.0,
+  "n_fft": 1024,
+  "win_length": 1024,
+  "hop_length": 256,
+  "n_mels": 128,
+  "f_min": 20,
+  "f_max": 11025,
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 30,
+  "lr": 0.001,
+  "patience": 6
+}

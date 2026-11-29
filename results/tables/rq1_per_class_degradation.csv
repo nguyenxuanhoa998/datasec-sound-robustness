@@ -1,0 +1,1189 @@
+model,perturbation,severity,cls,f1,f1_clean,delta
+small_cnn,white_noise,1,Bells,0.5882,0.9091,0.3209
+small_cnn,white_noise,1,Birds,0.3774,0.8182,0.4408
+small_cnn,white_noise,1,Cat fights and moans,0.75,0.9231,0.1731
+small_cnn,white_noise,1,Chicken coop,0.0,0.5,0.5
+small_cnn,white_noise,1,Cicadas and crickets,0.7619,0.8421,0.0802
+small_cnn,white_noise,1,Crows seagulls and magpies,0.6471,0.9032,0.2562
+small_cnn,white_noise,1,Dog barkings and howlings,0.2667,0.6154,0.3487
+small_cnn,white_noise,1,Glass breaking,0.9412,0.9143,-0.0269
+small_cnn,white_noise,1,Horn,0.4,0.7692,0.3692
+small_cnn,white_noise,1,Jet aircrafts,0.0,0.6923,0.6923
+small_cnn,white_noise,1,Lawn mower brush cutter and olive shaker,0.2162,0.7778,0.5616
+small_cnn,white_noise,1,Music,0.9796,0.9934,0.0138
+small_cnn,white_noise,1,Propeller aircrafts,0.0,0.8333,0.8333
+small_cnn,white_noise,1,Sirens and alarms,0.5217,0.8235,0.3018
+small_cnn,white_noise,1,Thunder fireworks and gunshot,0.7385,0.9577,0.2193
+small_cnn,white_noise,1,Train,0.4242,0.6364,0.2121
+small_cnn,white_noise,1,Vacuum cleaner fan and hairdryer,0.4211,0.6897,0.2686
+small_cnn,white_noise,1,Vehicle idling,0.3692,0.6486,0.2794
+small_cnn,white_noise,1,Vehicle pass-by,0.3673,0.6667,0.2993
+small_cnn,white_noise,1,Voices,0.7794,0.9948,0.2153
+small_cnn,white_noise,1,Wind turbine,0.0,0.9677,0.9677
+small_cnn,white_noise,1,Workshop,0.7595,0.8788,0.1193
+mobilenetv3_small,white_noise,1,Bells,0.7368,1.0,0.2632
+mobilenetv3_small,white_noise,1,Birds,0.9091,0.8421,-0.067
+mobilenetv3_small,white_noise,1,Cat fights and moans,0.75,1.0,0.25
+mobilenetv3_small,white_noise,1,Chicken coop,0.0,1.0,1.0
+mobilenetv3_small,white_noise,1,Cicadas and crickets,1.0,0.9565,-0.0435
+mobilenetv3_small,white_noise,1,Crows seagulls and magpies,0.8,0.9697,0.1697
+mobilenetv3_small,white_noise,1,Dog barkings and howlings,0.4375,0.9524,0.5149
+mobilenetv3_small,white_noise,1,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,white_noise,1,Horn,0.7143,0.8571,0.1429
+mobilenetv3_small,white_noise,1,Jet aircrafts,0.3158,0.9032,0.5874
+mobilenetv3_small,white_noise,1,Lawn mower brush cutter and olive shaker,0.7556,0.8182,0.0626
+mobilenetv3_small,white_noise,1,Music,0.9737,0.99,0.0163
+mobilenetv3_small,white_noise,1,Propeller aircrafts,0.6316,0.9375,0.3059
+mobilenetv3_small,white_noise,1,Sirens and alarms,0.6667,0.9375,0.2708
+mobilenetv3_small,white_noise,1,Thunder fireworks and gunshot,0.8788,0.973,0.0942
+mobilenetv3_small,white_noise,1,Train,0.4615,0.9524,0.4908
+mobilenetv3_small,white_noise,1,Vacuum cleaner fan and hairdryer,0.4681,0.7333,0.2652
+mobilenetv3_small,white_noise,1,Vehicle idling,0.5306,0.7429,0.2122
+mobilenetv3_small,white_noise,1,Vehicle pass-by,0.6,0.8525,0.2525
+mobilenetv3_small,white_noise,1,Voices,0.9929,1.0,0.0071
+mobilenetv3_small,white_noise,1,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,white_noise,1,Workshop,0.8852,0.9206,0.0354
+crnn,white_noise,1,Bells,0.7778,0.9,0.1222
+crnn,white_noise,1,Birds,0.9474,0.7778,-0.1696
+crnn,white_noise,1,Cat fights and moans,0.8,0.9231,0.1231
+crnn,white_noise,1,Chicken coop,0.2222,0.9333,0.7111
+crnn,white_noise,1,Cicadas and crickets,0.9524,0.9,-0.0524
+crnn,white_noise,1,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,white_noise,1,Dog barkings and howlings,0.6957,0.8696,0.1739
+crnn,white_noise,1,Glass breaking,0.9375,0.9412,0.0037
+crnn,white_noise,1,Horn,0.8,0.8571,0.0571
+crnn,white_noise,1,Jet aircrafts,0.1176,0.8276,0.7099
+crnn,white_noise,1,Lawn mower brush cutter and olive shaker,0.2857,0.8095,0.5238
+crnn,white_noise,1,Music,0.973,0.9933,0.0203
+crnn,white_noise,1,Propeller aircrafts,0.1111,0.7879,0.6768
+crnn,white_noise,1,Sirens and alarms,0.8,0.9375,0.1375
+crnn,white_noise,1,Thunder fireworks and gunshot,0.7901,0.9211,0.1309
+crnn,white_noise,1,Train,0.5,0.5926,0.0926
+crnn,white_noise,1,Vacuum cleaner fan and hairdryer,0.4324,0.6207,0.1883
+crnn,white_noise,1,Vehicle idling,0.3273,0.4865,0.1592
+crnn,white_noise,1,Vehicle pass-by,0.4255,0.7302,0.3046
+crnn,white_noise,1,Voices,0.9021,0.9965,0.0944
+crnn,white_noise,1,Wind turbine,0.6957,0.9655,0.2699
+crnn,white_noise,1,Workshop,0.807,0.8475,0.0404
+small_cnn,white_noise,2,Bells,0.4615,0.9091,0.4476
+small_cnn,white_noise,2,Birds,0.3158,0.8182,0.5024
+small_cnn,white_noise,2,Cat fights and moans,0.25,0.9231,0.6731
+small_cnn,white_noise,2,Chicken coop,0.0,0.5,0.5
+small_cnn,white_noise,2,Cicadas and crickets,0.8,0.8421,0.0421
+small_cnn,white_noise,2,Crows seagulls and magpies,0.5625,0.9032,0.3407
+small_cnn,white_noise,2,Dog barkings and howlings,0.0,0.6154,0.6154
+small_cnn,white_noise,2,Glass breaking,0.9412,0.9143,-0.0269
+small_cnn,white_noise,2,Horn,0.0,0.7692,0.7692
+small_cnn,white_noise,2,Jet aircrafts,0.0,0.6923,0.6923
+small_cnn,white_noise,2,Lawn mower brush cutter and olive shaker,0.106,0.7778,0.6718
+small_cnn,white_noise,2,Music,0.7838,0.9934,0.2096
+small_cnn,white_noise,2,Propeller aircrafts,0.0,0.8333,0.8333
+small_cnn,white_noise,2,Sirens and alarms,0.2105,0.8235,0.613
+small_cnn,white_noise,2,Thunder fireworks and gunshot,0.0541,0.9577,0.9037
+small_cnn,white_noise,2,Train,0.3333,0.6364,0.303
+small_cnn,white_noise,2,Vacuum cleaner fan and hairdryer,0.2597,0.6897,0.4299
+small_cnn,white_noise,2,Vehicle idling,0.25,0.6486,0.3986
+small_cnn,white_noise,2,Vehicle pass-by,0.1622,0.6667,0.5045
+small_cnn,white_noise,2,Voices,0.1373,0.9948,0.8575
+small_cnn,white_noise,2,Wind turbine,0.0,0.9677,0.9677
+small_cnn,white_noise,2,Workshop,0.6207,0.8788,0.2581
+mobilenetv3_small,white_noise,2,Bells,0.5333,1.0,0.4667
+mobilenetv3_small,white_noise,2,Birds,0.7692,0.8421,0.0729
+mobilenetv3_small,white_noise,2,Cat fights and moans,0.7059,1.0,0.2941
+mobilenetv3_small,white_noise,2,Chicken coop,0.0,1.0,1.0
+mobilenetv3_small,white_noise,2,Cicadas and crickets,0.9524,0.9565,0.0041
+mobilenetv3_small,white_noise,2,Crows seagulls and magpies,0.6667,0.9697,0.303
+mobilenetv3_small,white_noise,2,Dog barkings and howlings,0.2564,0.9524,0.696
+mobilenetv3_small,white_noise,2,Glass breaking,0.7857,0.9697,0.184
+mobilenetv3_small,white_noise,2,Horn,0.7143,0.8571,0.1429
+mobilenetv3_small,white_noise,2,Jet aircrafts,0.0,0.9032,0.9032
+mobilenetv3_small,white_noise,2,Lawn mower brush cutter and olive shaker,0.6122,0.8182,0.2059
+mobilenetv3_small,white_noise,2,Music,0.9456,0.99,0.0445
+mobilenetv3_small,white_noise,2,Propeller aircrafts,0.3636,0.9375,0.5739
+mobilenetv3_small,white_noise,2,Sirens and alarms,0.1905,0.9375,0.747
+mobilenetv3_small,white_noise,2,Thunder fireworks and gunshot,0.549,0.973,0.424
+mobilenetv3_small,white_noise,2,Train,0.25,0.9524,0.7024
+mobilenetv3_small,white_noise,2,Vacuum cleaner fan and hairdryer,0.274,0.7333,0.4594
+mobilenetv3_small,white_noise,2,Vehicle idling,0.4,0.7429,0.3429
+mobilenetv3_small,white_noise,2,Vehicle pass-by,0.2162,0.8525,0.6362
+mobilenetv3_small,white_noise,2,Voices,0.9717,1.0,0.0283
+mobilenetv3_small,white_noise,2,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,white_noise,2,Workshop,0.68,0.9206,0.2406
+crnn,white_noise,2,Bells,0.7059,0.9,0.1941
+crnn,white_noise,2,Birds,0.8421,0.7778,-0.0643
+crnn,white_noise,2,Cat fights and moans,0.75,0.9231,0.1731
+crnn,white_noise,2,Chicken coop,0.0,0.9333,0.9333
+crnn,white_noise,2,Cicadas and crickets,0.8421,0.9,0.0579
+crnn,white_noise,2,Crows seagulls and magpies,0.9412,0.9697,0.0285
+crnn,white_noise,2,Dog barkings and howlings,0.5882,0.8696,0.2813
+crnn,white_noise,2,Glass breaking,0.9375,0.9412,0.0037
+crnn,white_noise,2,Horn,0.5,0.8571,0.3571
+crnn,white_noise,2,Jet aircrafts,0.0,0.8276,0.8276
+crnn,white_noise,2,Lawn mower brush cutter and olive shaker,0.1546,0.8095,0.6549
+crnn,white_noise,2,Music,0.9444,0.9933,0.0488
+crnn,white_noise,2,Propeller aircrafts,0.0,0.7879,0.7879
+crnn,white_noise,2,Sirens and alarms,0.6923,0.9375,0.2452
+crnn,white_noise,2,Thunder fireworks and gunshot,0.6,0.9211,0.3211
+crnn,white_noise,2,Train,0.2963,0.5926,0.2963
+crnn,white_noise,2,Vacuum cleaner fan and hairdryer,0.2308,0.6207,0.3899
+crnn,white_noise,2,Vehicle idling,0.2812,0.4865,0.2052
+crnn,white_noise,2,Vehicle pass-by,0.381,0.7302,0.3492
+crnn,white_noise,2,Voices,0.7333,0.9965,0.2632
+crnn,white_noise,2,Wind turbine,0.0,0.9655,0.9655
+crnn,white_noise,2,Workshop,0.717,0.8475,0.1305
+small_cnn,white_noise,3,Bells,0.0,0.9091,0.9091
+small_cnn,white_noise,3,Birds,0.4,0.8182,0.4182
+small_cnn,white_noise,3,Cat fights and moans,0.0,0.9231,0.9231
+small_cnn,white_noise,3,Chicken coop,0.0,0.5,0.5
+small_cnn,white_noise,3,Cicadas and crickets,0.0,0.8421,0.8421
+small_cnn,white_noise,3,Crows seagulls and magpies,0.0,0.9032,0.9032
+small_cnn,white_noise,3,Dog barkings and howlings,0.0,0.6154,0.6154
+small_cnn,white_noise,3,Glass breaking,0.64,0.9143,0.2743
+small_cnn,white_noise,3,Horn,0.0,0.7692,0.7692
+small_cnn,white_noise,3,Jet aircrafts,0.0,0.6923,0.6923
+small_cnn,white_noise,3,Lawn mower brush cutter and olive shaker,0.0909,0.7778,0.6869
+small_cnn,white_noise,3,Music,0.213,0.9934,0.7804
+small_cnn,white_noise,3,Propeller aircrafts,0.0,0.8333,0.8333
+small_cnn,white_noise,3,Sirens and alarms,0.0,0.8235,0.8235
+small_cnn,white_noise,3,Thunder fireworks and gunshot,0.0,0.9577,0.9577
+small_cnn,white_noise,3,Train,0.0,0.6364,0.6364
+small_cnn,white_noise,3,Vacuum cleaner fan and hairdryer,0.0936,0.6897,0.596
+small_cnn,white_noise,3,Vehicle idling,0.1493,0.6486,0.4994
+small_cnn,white_noise,3,Vehicle pass-by,0.0,0.6667,0.6667
+small_cnn,white_noise,3,Voices,0.0,0.9948,0.9948
+small_cnn,white_noise,3,Wind turbine,0.0,0.9677,0.9677
+small_cnn,white_noise,3,Workshop,0.3619,0.8788,0.5169
+mobilenetv3_small,white_noise,3,Bells,0.0,1.0,1.0
+mobilenetv3_small,white_noise,3,Birds,0.5143,0.8421,0.3278
+mobilenetv3_small,white_noise,3,Cat fights and moans,0.5714,1.0,0.4286
+mobilenetv3_small,white_noise,3,Chicken coop,0.0,1.0,1.0
+mobilenetv3_small,white_noise,3,Cicadas and crickets,0.8421,0.9565,0.1144
+mobilenetv3_small,white_noise,3,Crows seagulls and magpies,0.4151,0.9697,0.5546
+mobilenetv3_small,white_noise,3,Dog barkings and howlings,0.1538,0.9524,0.7985
+mobilenetv3_small,white_noise,3,Glass breaking,0.1111,0.9697,0.8586
+mobilenetv3_small,white_noise,3,Horn,0.3636,0.8571,0.4935
+mobilenetv3_small,white_noise,3,Jet aircrafts,0.0,0.9032,0.9032
+mobilenetv3_small,white_noise,3,Lawn mower brush cutter and olive shaker,0.2917,0.8182,0.5265
+mobilenetv3_small,white_noise,3,Music,0.8496,0.99,0.1404
+mobilenetv3_small,white_noise,3,Propeller aircrafts,0.087,0.9375,0.8505
+mobilenetv3_small,white_noise,3,Sirens and alarms,0.0,0.9375,0.9375
+mobilenetv3_small,white_noise,3,Thunder fireworks and gunshot,0.3256,0.973,0.6474
+mobilenetv3_small,white_noise,3,Train,0.0588,0.9524,0.8936
+mobilenetv3_small,white_noise,3,Vacuum cleaner fan and hairdryer,0.1283,0.7333,0.605
+mobilenetv3_small,white_noise,3,Vehicle idling,0.2895,0.7429,0.4534
+mobilenetv3_small,white_noise,3,Vehicle pass-by,0.1143,0.8525,0.7382
+mobilenetv3_small,white_noise,3,Voices,0.8526,1.0,0.1474
+mobilenetv3_small,white_noise,3,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,white_noise,3,Workshop,0.4255,0.9206,0.4951
+crnn,white_noise,3,Bells,0.1429,0.9,0.7571
+crnn,white_noise,3,Birds,0.1818,0.7778,0.596
+crnn,white_noise,3,Cat fights and moans,0.0,0.9231,0.9231
+crnn,white_noise,3,Chicken coop,0.0,0.9333,0.9333
+crnn,white_noise,3,Cicadas and crickets,0.6667,0.9,0.2333
+crnn,white_noise,3,Crows seagulls and magpies,0.1111,0.9697,0.8586
+crnn,white_noise,3,Dog barkings and howlings,0.0,0.8696,0.8696
+crnn,white_noise,3,Glass breaking,0.2105,0.9412,0.7307
+crnn,white_noise,3,Horn,0.0,0.8571,0.8571
+crnn,white_noise,3,Jet aircrafts,0.0,0.8276,0.8276
+crnn,white_noise,3,Lawn mower brush cutter and olive shaker,0.0623,0.8095,0.7473
+crnn,white_noise,3,Music,0.2143,0.9933,0.779
+crnn,white_noise,3,Propeller aircrafts,0.0,0.7879,0.7879
+crnn,white_noise,3,Sirens and alarms,0.0,0.9375,0.9375
+crnn,white_noise,3,Thunder fireworks and gunshot,0.0541,0.9211,0.867
+crnn,white_noise,3,Train,0.0,0.5926,0.5926
+crnn,white_noise,3,Vacuum cleaner fan and hairdryer,0.1549,0.6207,0.4658
+crnn,white_noise,3,Vehicle idling,0.1493,0.4865,0.3372
+crnn,white_noise,3,Vehicle pass-by,0.0,0.7302,0.7302
+crnn,white_noise,3,Voices,0.007,0.9965,0.9895
+crnn,white_noise,3,Wind turbine,0.0,0.9655,0.9655
+crnn,white_noise,3,Workshop,0.48,0.8475,0.3675
+small_cnn,gain,1,Bells,0.9091,0.9091,0.0
+small_cnn,gain,1,Birds,0.8182,0.8182,0.0
+small_cnn,gain,1,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,gain,1,Chicken coop,0.5,0.5,0.0
+small_cnn,gain,1,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,gain,1,Crows seagulls and magpies,0.9032,0.9032,0.0
+small_cnn,gain,1,Dog barkings and howlings,0.6154,0.6154,0.0
+small_cnn,gain,1,Glass breaking,0.9143,0.9143,0.0
+small_cnn,gain,1,Horn,0.7692,0.7692,0.0
+small_cnn,gain,1,Jet aircrafts,0.6923,0.6923,0.0
+small_cnn,gain,1,Lawn mower brush cutter and olive shaker,0.7778,0.7778,0.0
+small_cnn,gain,1,Music,0.9934,0.9934,0.0
+small_cnn,gain,1,Propeller aircrafts,0.8333,0.8333,0.0
+small_cnn,gain,1,Sirens and alarms,0.8235,0.8235,0.0
+small_cnn,gain,1,Thunder fireworks and gunshot,0.9577,0.9577,0.0
+small_cnn,gain,1,Train,0.6364,0.6364,0.0
+small_cnn,gain,1,Vacuum cleaner fan and hairdryer,0.7143,0.6897,-0.0246
+small_cnn,gain,1,Vehicle idling,0.6486,0.6486,0.0
+small_cnn,gain,1,Vehicle pass-by,0.6667,0.6667,0.0
+small_cnn,gain,1,Voices,0.9948,0.9948,0.0
+small_cnn,gain,1,Wind turbine,0.9677,0.9677,0.0
+small_cnn,gain,1,Workshop,0.8657,0.8788,0.0131
+mobilenetv3_small,gain,1,Bells,1.0,1.0,0.0
+mobilenetv3_small,gain,1,Birds,0.8421,0.8421,0.0
+mobilenetv3_small,gain,1,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,gain,1,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,gain,1,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,gain,1,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,gain,1,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,gain,1,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,gain,1,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,gain,1,Jet aircrafts,0.9032,0.9032,0.0
+mobilenetv3_small,gain,1,Lawn mower brush cutter and olive shaker,0.8182,0.8182,0.0
+mobilenetv3_small,gain,1,Music,0.99,0.99,0.0
+mobilenetv3_small,gain,1,Propeller aircrafts,0.9375,0.9375,0.0
+mobilenetv3_small,gain,1,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,gain,1,Thunder fireworks and gunshot,0.973,0.973,0.0
+mobilenetv3_small,gain,1,Train,0.9524,0.9524,0.0
+mobilenetv3_small,gain,1,Vacuum cleaner fan and hairdryer,0.7333,0.7333,0.0
+mobilenetv3_small,gain,1,Vehicle idling,0.7429,0.7429,0.0
+mobilenetv3_small,gain,1,Vehicle pass-by,0.8525,0.8525,0.0
+mobilenetv3_small,gain,1,Voices,1.0,1.0,0.0
+mobilenetv3_small,gain,1,Wind turbine,0.9655,0.9655,0.0
+mobilenetv3_small,gain,1,Workshop,0.9206,0.9206,0.0
+crnn,gain,1,Bells,0.9,0.9,0.0
+crnn,gain,1,Birds,0.7778,0.7778,0.0
+crnn,gain,1,Cat fights and moans,0.9231,0.9231,0.0
+crnn,gain,1,Chicken coop,0.9333,0.9333,0.0
+crnn,gain,1,Cicadas and crickets,0.9,0.9,0.0
+crnn,gain,1,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,gain,1,Dog barkings and howlings,0.8696,0.8696,0.0
+crnn,gain,1,Glass breaking,0.9412,0.9412,0.0
+crnn,gain,1,Horn,0.8571,0.8571,0.0
+crnn,gain,1,Jet aircrafts,0.8276,0.8276,0.0
+crnn,gain,1,Lawn mower brush cutter and olive shaker,0.8095,0.8095,0.0
+crnn,gain,1,Music,0.9933,0.9933,0.0
+crnn,gain,1,Propeller aircrafts,0.7879,0.7879,0.0
+crnn,gain,1,Sirens and alarms,0.9375,0.9375,0.0
+crnn,gain,1,Thunder fireworks and gunshot,0.9211,0.9211,0.0
+crnn,gain,1,Train,0.5926,0.5926,0.0
+crnn,gain,1,Vacuum cleaner fan and hairdryer,0.6207,0.6207,0.0
+crnn,gain,1,Vehicle idling,0.4865,0.4865,0.0
+crnn,gain,1,Vehicle pass-by,0.7302,0.7302,0.0
+crnn,gain,1,Voices,0.9965,0.9965,0.0
+crnn,gain,1,Wind turbine,0.9655,0.9655,0.0
+crnn,gain,1,Workshop,0.8475,0.8475,0.0
+small_cnn,gain,2,Bells,0.9091,0.9091,0.0
+small_cnn,gain,2,Birds,0.8182,0.8182,0.0
+small_cnn,gain,2,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,gain,2,Chicken coop,0.5,0.5,0.0
+small_cnn,gain,2,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,gain,2,Crows seagulls and magpies,0.9032,0.9032,0.0
+small_cnn,gain,2,Dog barkings and howlings,0.6154,0.6154,0.0
+small_cnn,gain,2,Glass breaking,0.9143,0.9143,0.0
+small_cnn,gain,2,Horn,0.7692,0.7692,0.0
+small_cnn,gain,2,Jet aircrafts,0.6923,0.6923,0.0
+small_cnn,gain,2,Lawn mower brush cutter and olive shaker,0.7778,0.7778,0.0
+small_cnn,gain,2,Music,0.9934,0.9934,0.0
+small_cnn,gain,2,Propeller aircrafts,0.8333,0.8333,0.0
+small_cnn,gain,2,Sirens and alarms,0.8235,0.8235,0.0
+small_cnn,gain,2,Thunder fireworks and gunshot,0.9577,0.9577,0.0
+small_cnn,gain,2,Train,0.6364,0.6364,0.0
+small_cnn,gain,2,Vacuum cleaner fan and hairdryer,0.6897,0.6897,0.0
+small_cnn,gain,2,Vehicle idling,0.6486,0.6486,0.0
+small_cnn,gain,2,Vehicle pass-by,0.6667,0.6667,0.0
+small_cnn,gain,2,Voices,0.9948,0.9948,0.0
+small_cnn,gain,2,Wind turbine,0.9677,0.9677,0.0
+small_cnn,gain,2,Workshop,0.8788,0.8788,0.0
+mobilenetv3_small,gain,2,Bells,1.0,1.0,0.0
+mobilenetv3_small,gain,2,Birds,0.8421,0.8421,0.0
+mobilenetv3_small,gain,2,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,gain,2,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,gain,2,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,gain,2,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,gain,2,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,gain,2,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,gain,2,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,gain,2,Jet aircrafts,0.9032,0.9032,0.0
+mobilenetv3_small,gain,2,Lawn mower brush cutter and olive shaker,0.8182,0.8182,0.0
+mobilenetv3_small,gain,2,Music,0.99,0.99,0.0
+mobilenetv3_small,gain,2,Propeller aircrafts,0.9375,0.9375,0.0
+mobilenetv3_small,gain,2,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,gain,2,Thunder fireworks and gunshot,0.973,0.973,0.0
+mobilenetv3_small,gain,2,Train,0.9524,0.9524,0.0
+mobilenetv3_small,gain,2,Vacuum cleaner fan and hairdryer,0.7333,0.7333,0.0
+mobilenetv3_small,gain,2,Vehicle idling,0.7429,0.7429,0.0
+mobilenetv3_small,gain,2,Vehicle pass-by,0.8525,0.8525,0.0
+mobilenetv3_small,gain,2,Voices,1.0,1.0,0.0
+mobilenetv3_small,gain,2,Wind turbine,0.9655,0.9655,0.0
+mobilenetv3_small,gain,2,Workshop,0.9206,0.9206,0.0
+crnn,gain,2,Bells,0.9,0.9,0.0
+crnn,gain,2,Birds,0.7778,0.7778,0.0
+crnn,gain,2,Cat fights and moans,0.9231,0.9231,0.0
+crnn,gain,2,Chicken coop,0.9333,0.9333,0.0
+crnn,gain,2,Cicadas and crickets,0.9,0.9,0.0
+crnn,gain,2,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,gain,2,Dog barkings and howlings,0.8696,0.8696,0.0
+crnn,gain,2,Glass breaking,0.9412,0.9412,0.0
+crnn,gain,2,Horn,0.8571,0.8571,0.0
+crnn,gain,2,Jet aircrafts,0.8276,0.8276,0.0
+crnn,gain,2,Lawn mower brush cutter and olive shaker,0.8095,0.8095,0.0
+crnn,gain,2,Music,0.9933,0.9933,0.0
+crnn,gain,2,Propeller aircrafts,0.7879,0.7879,0.0
+crnn,gain,2,Sirens and alarms,0.9375,0.9375,0.0
+crnn,gain,2,Thunder fireworks and gunshot,0.9211,0.9211,0.0
+crnn,gain,2,Train,0.5926,0.5926,0.0
+crnn,gain,2,Vacuum cleaner fan and hairdryer,0.6207,0.6207,0.0
+crnn,gain,2,Vehicle idling,0.4865,0.4865,0.0
+crnn,gain,2,Vehicle pass-by,0.7302,0.7302,0.0
+crnn,gain,2,Voices,0.9965,0.9965,0.0
+crnn,gain,2,Wind turbine,0.9655,0.9655,0.0
+crnn,gain,2,Workshop,0.8475,0.8475,0.0
+small_cnn,gain,3,Bells,0.9091,0.9091,0.0
+small_cnn,gain,3,Birds,0.8182,0.8182,0.0
+small_cnn,gain,3,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,gain,3,Chicken coop,0.5,0.5,0.0
+small_cnn,gain,3,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,gain,3,Crows seagulls and magpies,0.9032,0.9032,0.0
+small_cnn,gain,3,Dog barkings and howlings,0.6154,0.6154,0.0
+small_cnn,gain,3,Glass breaking,0.9143,0.9143,0.0
+small_cnn,gain,3,Horn,0.7692,0.7692,0.0
+small_cnn,gain,3,Jet aircrafts,0.6923,0.6923,0.0
+small_cnn,gain,3,Lawn mower brush cutter and olive shaker,0.7778,0.7778,0.0
+small_cnn,gain,3,Music,0.9934,0.9934,0.0
+small_cnn,gain,3,Propeller aircrafts,0.8333,0.8333,0.0
+small_cnn,gain,3,Sirens and alarms,0.8235,0.8235,0.0
+small_cnn,gain,3,Thunder fireworks and gunshot,0.9577,0.9577,0.0
+small_cnn,gain,3,Train,0.6364,0.6364,0.0
+small_cnn,gain,3,Vacuum cleaner fan and hairdryer,0.6897,0.6897,0.0
+small_cnn,gain,3,Vehicle idling,0.6486,0.6486,0.0
+small_cnn,gain,3,Vehicle pass-by,0.6667,0.6667,0.0
+small_cnn,gain,3,Voices,0.9948,0.9948,0.0
+small_cnn,gain,3,Wind turbine,0.9677,0.9677,0.0
+small_cnn,gain,3,Workshop,0.8788,0.8788,0.0
+mobilenetv3_small,gain,3,Bells,1.0,1.0,0.0
+mobilenetv3_small,gain,3,Birds,0.8421,0.8421,0.0
+mobilenetv3_small,gain,3,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,gain,3,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,gain,3,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,gain,3,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,gain,3,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,gain,3,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,gain,3,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,gain,3,Jet aircrafts,0.9032,0.9032,0.0
+mobilenetv3_small,gain,3,Lawn mower brush cutter and olive shaker,0.8182,0.8182,0.0
+mobilenetv3_small,gain,3,Music,0.99,0.99,0.0
+mobilenetv3_small,gain,3,Propeller aircrafts,0.9375,0.9375,0.0
+mobilenetv3_small,gain,3,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,gain,3,Thunder fireworks and gunshot,0.973,0.973,0.0
+mobilenetv3_small,gain,3,Train,0.9524,0.9524,0.0
+mobilenetv3_small,gain,3,Vacuum cleaner fan and hairdryer,0.7333,0.7333,0.0
+mobilenetv3_small,gain,3,Vehicle idling,0.7429,0.7429,0.0
+mobilenetv3_small,gain,3,Vehicle pass-by,0.8525,0.8525,0.0
+mobilenetv3_small,gain,3,Voices,1.0,1.0,0.0
+mobilenetv3_small,gain,3,Wind turbine,0.9655,0.9655,0.0
+mobilenetv3_small,gain,3,Workshop,0.9206,0.9206,0.0
+crnn,gain,3,Bells,0.9,0.9,0.0
+crnn,gain,3,Birds,0.7778,0.7778,0.0
+crnn,gain,3,Cat fights and moans,0.9231,0.9231,0.0
+crnn,gain,3,Chicken coop,0.9333,0.9333,0.0
+crnn,gain,3,Cicadas and crickets,0.9,0.9,0.0
+crnn,gain,3,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,gain,3,Dog barkings and howlings,0.8696,0.8696,0.0
+crnn,gain,3,Glass breaking,0.9412,0.9412,0.0
+crnn,gain,3,Horn,0.8571,0.8571,0.0
+crnn,gain,3,Jet aircrafts,0.8276,0.8276,0.0
+crnn,gain,3,Lawn mower brush cutter and olive shaker,0.8095,0.8095,0.0
+crnn,gain,3,Music,0.9933,0.9933,0.0
+crnn,gain,3,Propeller aircrafts,0.7879,0.7879,0.0
+crnn,gain,3,Sirens and alarms,0.9375,0.9375,0.0
+crnn,gain,3,Thunder fireworks and gunshot,0.9211,0.9211,0.0
+crnn,gain,3,Train,0.5926,0.5926,0.0
+crnn,gain,3,Vacuum cleaner fan and hairdryer,0.6207,0.6207,0.0
+crnn,gain,3,Vehicle idling,0.4865,0.4865,0.0
+crnn,gain,3,Vehicle pass-by,0.7302,0.7302,0.0
+crnn,gain,3,Voices,0.9965,0.9965,0.0
+crnn,gain,3,Wind turbine,0.9655,0.9655,0.0
+crnn,gain,3,Workshop,0.8475,0.8475,0.0
+small_cnn,time_shift,1,Bells,0.9091,0.9091,0.0
+small_cnn,time_shift,1,Birds,0.75,0.8182,0.0682
+small_cnn,time_shift,1,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,time_shift,1,Chicken coop,0.5,0.5,0.0
+small_cnn,time_shift,1,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,time_shift,1,Crows seagulls and magpies,0.8387,0.9032,0.0645
+small_cnn,time_shift,1,Dog barkings and howlings,0.6667,0.6154,-0.0513
+small_cnn,time_shift,1,Glass breaking,0.9412,0.9143,-0.0269
+small_cnn,time_shift,1,Horn,0.7692,0.7692,0.0
+small_cnn,time_shift,1,Jet aircrafts,0.7407,0.6923,-0.0484
+small_cnn,time_shift,1,Lawn mower brush cutter and olive shaker,0.8,0.7778,-0.0222
+small_cnn,time_shift,1,Music,0.9934,0.9934,0.0
+small_cnn,time_shift,1,Propeller aircrafts,0.8649,0.8333,-0.0315
+small_cnn,time_shift,1,Sirens and alarms,0.8485,0.8235,-0.025
+small_cnn,time_shift,1,Thunder fireworks and gunshot,0.9167,0.9577,0.0411
+small_cnn,time_shift,1,Train,0.6087,0.6364,0.0277
+small_cnn,time_shift,1,Vacuum cleaner fan and hairdryer,0.6429,0.6897,0.0468
+small_cnn,time_shift,1,Vehicle idling,0.7179,0.6486,-0.0693
+small_cnn,time_shift,1,Vehicle pass-by,0.6545,0.6667,0.0121
+small_cnn,time_shift,1,Voices,0.993,0.9948,0.0018
+small_cnn,time_shift,1,Wind turbine,0.9677,0.9677,0.0
+small_cnn,time_shift,1,Workshop,0.8657,0.8788,0.0131
+mobilenetv3_small,time_shift,1,Bells,1.0,1.0,0.0
+mobilenetv3_small,time_shift,1,Birds,0.7778,0.8421,0.0643
+mobilenetv3_small,time_shift,1,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,time_shift,1,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,time_shift,1,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,time_shift,1,Crows seagulls and magpies,0.9412,0.9697,0.0285
+mobilenetv3_small,time_shift,1,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,time_shift,1,Glass breaking,1.0,0.9697,-0.0303
+mobilenetv3_small,time_shift,1,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,time_shift,1,Jet aircrafts,0.8387,0.9032,0.0645
+mobilenetv3_small,time_shift,1,Lawn mower brush cutter and olive shaker,0.8837,0.8182,-0.0655
+mobilenetv3_small,time_shift,1,Music,0.977,0.99,0.013
+mobilenetv3_small,time_shift,1,Propeller aircrafts,0.8667,0.9375,0.0708
+mobilenetv3_small,time_shift,1,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,time_shift,1,Thunder fireworks and gunshot,1.0,0.973,-0.027
+mobilenetv3_small,time_shift,1,Train,0.9091,0.9524,0.0433
+mobilenetv3_small,time_shift,1,Vacuum cleaner fan and hairdryer,0.7143,0.7333,0.019
+mobilenetv3_small,time_shift,1,Vehicle idling,0.7692,0.7429,-0.0264
+mobilenetv3_small,time_shift,1,Vehicle pass-by,0.8421,0.8525,0.0104
+mobilenetv3_small,time_shift,1,Voices,1.0,1.0,0.0
+mobilenetv3_small,time_shift,1,Wind turbine,0.8966,0.9655,0.069
+mobilenetv3_small,time_shift,1,Workshop,0.9062,0.9206,0.0144
+crnn,time_shift,1,Bells,0.9,0.9,0.0
+crnn,time_shift,1,Birds,0.7778,0.7778,0.0
+crnn,time_shift,1,Cat fights and moans,0.9231,0.9231,0.0
+crnn,time_shift,1,Chicken coop,0.8235,0.9333,0.1098
+crnn,time_shift,1,Cicadas and crickets,0.9,0.9,0.0
+crnn,time_shift,1,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,time_shift,1,Dog barkings and howlings,0.9091,0.8696,-0.0395
+crnn,time_shift,1,Glass breaking,0.9412,0.9412,0.0
+crnn,time_shift,1,Horn,0.8571,0.8571,0.0
+crnn,time_shift,1,Jet aircrafts,0.7407,0.8276,0.0868
+crnn,time_shift,1,Lawn mower brush cutter and olive shaker,0.8095,0.8095,0.0
+crnn,time_shift,1,Music,0.9933,0.9933,0.0
+crnn,time_shift,1,Propeller aircrafts,0.75,0.7879,0.0379
+crnn,time_shift,1,Sirens and alarms,0.9032,0.9375,0.0343
+crnn,time_shift,1,Thunder fireworks and gunshot,0.9067,0.9211,0.0144
+crnn,time_shift,1,Train,0.5926,0.5926,0.0
+crnn,time_shift,1,Vacuum cleaner fan and hairdryer,0.6,0.6207,0.0207
+crnn,time_shift,1,Vehicle idling,0.4737,0.4865,0.0128
+crnn,time_shift,1,Vehicle pass-by,0.7097,0.7302,0.0205
+crnn,time_shift,1,Voices,0.993,0.9965,0.0035
+crnn,time_shift,1,Wind turbine,0.9655,0.9655,0.0
+crnn,time_shift,1,Workshop,0.8333,0.8475,0.0141
+small_cnn,time_shift,2,Bells,0.9091,0.9091,0.0
+small_cnn,time_shift,2,Birds,0.7826,0.8182,0.0356
+small_cnn,time_shift,2,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,time_shift,2,Chicken coop,0.6667,0.5,-0.1667
+small_cnn,time_shift,2,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,time_shift,2,Crows seagulls and magpies,0.9032,0.9032,0.0
+small_cnn,time_shift,2,Dog barkings and howlings,0.6667,0.6154,-0.0513
+small_cnn,time_shift,2,Glass breaking,0.9412,0.9143,-0.0269
+small_cnn,time_shift,2,Horn,0.7143,0.7692,0.0549
+small_cnn,time_shift,2,Jet aircrafts,0.6923,0.6923,0.0
+small_cnn,time_shift,2,Lawn mower brush cutter and olive shaker,0.7778,0.7778,0.0
+small_cnn,time_shift,2,Music,0.9901,0.9934,0.0033
+small_cnn,time_shift,2,Propeller aircrafts,0.8649,0.8333,-0.0315
+small_cnn,time_shift,2,Sirens and alarms,0.8485,0.8235,-0.025
+small_cnn,time_shift,2,Thunder fireworks and gunshot,0.9315,0.9577,0.0262
+small_cnn,time_shift,2,Train,0.6667,0.6364,-0.0303
+small_cnn,time_shift,2,Vacuum cleaner fan and hairdryer,0.6429,0.6897,0.0468
+small_cnn,time_shift,2,Vehicle idling,0.6667,0.6486,-0.018
+small_cnn,time_shift,2,Vehicle pass-by,0.6316,0.6667,0.0351
+small_cnn,time_shift,2,Voices,0.9947,0.9948,0.0
+small_cnn,time_shift,2,Wind turbine,0.9333,0.9677,0.0344
+small_cnn,time_shift,2,Workshop,0.8657,0.8788,0.0131
+mobilenetv3_small,time_shift,2,Bells,1.0,1.0,0.0
+mobilenetv3_small,time_shift,2,Birds,0.8421,0.8421,0.0
+mobilenetv3_small,time_shift,2,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,time_shift,2,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,time_shift,2,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,time_shift,2,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,time_shift,2,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,time_shift,2,Glass breaking,1.0,0.9697,-0.0303
+mobilenetv3_small,time_shift,2,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,time_shift,2,Jet aircrafts,0.875,0.9032,0.0282
+mobilenetv3_small,time_shift,2,Lawn mower brush cutter and olive shaker,0.8636,0.8182,-0.0455
+mobilenetv3_small,time_shift,2,Music,0.977,0.99,0.013
+mobilenetv3_small,time_shift,2,Propeller aircrafts,0.7857,0.9375,0.1518
+mobilenetv3_small,time_shift,2,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,time_shift,2,Thunder fireworks and gunshot,0.973,0.973,0.0
+mobilenetv3_small,time_shift,2,Train,0.9524,0.9524,0.0
+mobilenetv3_small,time_shift,2,Vacuum cleaner fan and hairdryer,0.6667,0.7333,0.0667
+mobilenetv3_small,time_shift,2,Vehicle idling,0.7222,0.7429,0.0206
+mobilenetv3_small,time_shift,2,Vehicle pass-by,0.8475,0.8525,0.005
+mobilenetv3_small,time_shift,2,Voices,1.0,1.0,0.0
+mobilenetv3_small,time_shift,2,Wind turbine,0.8889,0.9655,0.0766
+mobilenetv3_small,time_shift,2,Workshop,0.9062,0.9206,0.0144
+crnn,time_shift,2,Bells,0.8421,0.9,0.0579
+crnn,time_shift,2,Birds,0.7778,0.7778,0.0
+crnn,time_shift,2,Cat fights and moans,0.9231,0.9231,0.0
+crnn,time_shift,2,Chicken coop,0.8235,0.9333,0.1098
+crnn,time_shift,2,Cicadas and crickets,0.9,0.9,0.0
+crnn,time_shift,2,Crows seagulls and magpies,0.9697,0.9697,0.0
+crnn,time_shift,2,Dog barkings and howlings,0.8696,0.8696,0.0
+crnn,time_shift,2,Glass breaking,0.9412,0.9412,0.0
+crnn,time_shift,2,Horn,0.8571,0.8571,0.0
+crnn,time_shift,2,Jet aircrafts,0.7407,0.8276,0.0868
+crnn,time_shift,2,Lawn mower brush cutter and olive shaker,0.7907,0.8095,0.0188
+crnn,time_shift,2,Music,0.99,0.9933,0.0033
+crnn,time_shift,2,Propeller aircrafts,0.7879,0.7879,0.0
+crnn,time_shift,2,Sirens and alarms,0.9032,0.9375,0.0343
+crnn,time_shift,2,Thunder fireworks and gunshot,0.9067,0.9211,0.0144
+crnn,time_shift,2,Train,0.5926,0.5926,0.0
+crnn,time_shift,2,Vacuum cleaner fan and hairdryer,0.5714,0.6207,0.0493
+crnn,time_shift,2,Vehicle idling,0.4737,0.4865,0.0128
+crnn,time_shift,2,Vehicle pass-by,0.7097,0.7302,0.0205
+crnn,time_shift,2,Voices,0.9948,0.9965,0.0017
+crnn,time_shift,2,Wind turbine,0.9655,0.9655,0.0
+crnn,time_shift,2,Workshop,0.8333,0.8475,0.0141
+small_cnn,time_shift,3,Bells,0.9091,0.9091,0.0
+small_cnn,time_shift,3,Birds,0.7826,0.8182,0.0356
+small_cnn,time_shift,3,Cat fights and moans,0.9231,0.9231,0.0
+small_cnn,time_shift,3,Chicken coop,0.6154,0.5,-0.1154
+small_cnn,time_shift,3,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,time_shift,3,Crows seagulls and magpies,0.8667,0.9032,0.0366
+small_cnn,time_shift,3,Dog barkings and howlings,0.6923,0.6154,-0.0769
+small_cnn,time_shift,3,Glass breaking,0.9412,0.9143,-0.0269
+small_cnn,time_shift,3,Horn,0.7692,0.7692,0.0
+small_cnn,time_shift,3,Jet aircrafts,0.6923,0.6923,0.0
+small_cnn,time_shift,3,Lawn mower brush cutter and olive shaker,0.8,0.7778,-0.0222
+small_cnn,time_shift,3,Music,0.9901,0.9934,0.0033
+small_cnn,time_shift,3,Propeller aircrafts,0.8649,0.8333,-0.0315
+small_cnn,time_shift,3,Sirens and alarms,0.8485,0.8235,-0.025
+small_cnn,time_shift,3,Thunder fireworks and gunshot,0.9315,0.9577,0.0262
+small_cnn,time_shift,3,Train,0.6667,0.6364,-0.0303
+small_cnn,time_shift,3,Vacuum cleaner fan and hairdryer,0.6429,0.6897,0.0468
+small_cnn,time_shift,3,Vehicle idling,0.7,0.6486,-0.0514
+small_cnn,time_shift,3,Vehicle pass-by,0.6316,0.6667,0.0351
+small_cnn,time_shift,3,Voices,0.9948,0.9948,0.0
+small_cnn,time_shift,3,Wind turbine,1.0,0.9677,-0.0323
+small_cnn,time_shift,3,Workshop,0.8657,0.8788,0.0131
+mobilenetv3_small,time_shift,3,Bells,1.0,1.0,0.0
+mobilenetv3_small,time_shift,3,Birds,0.7778,0.8421,0.0643
+mobilenetv3_small,time_shift,3,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,time_shift,3,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,time_shift,3,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,time_shift,3,Crows seagulls and magpies,0.9412,0.9697,0.0285
+mobilenetv3_small,time_shift,3,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,time_shift,3,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,time_shift,3,Horn,0.8571,0.8571,0.0
+mobilenetv3_small,time_shift,3,Jet aircrafts,0.9333,0.9032,-0.0301
+mobilenetv3_small,time_shift,3,Lawn mower brush cutter and olive shaker,0.8571,0.8182,-0.039
+mobilenetv3_small,time_shift,3,Music,0.9803,0.99,0.0098
+mobilenetv3_small,time_shift,3,Propeller aircrafts,0.8667,0.9375,0.0708
+mobilenetv3_small,time_shift,3,Sirens and alarms,0.9375,0.9375,0.0
+mobilenetv3_small,time_shift,3,Thunder fireworks and gunshot,0.973,0.973,0.0
+mobilenetv3_small,time_shift,3,Train,0.9524,0.9524,0.0
+mobilenetv3_small,time_shift,3,Vacuum cleaner fan and hairdryer,0.7143,0.7333,0.019
+mobilenetv3_small,time_shift,3,Vehicle idling,0.7,0.7429,0.0429
+mobilenetv3_small,time_shift,3,Vehicle pass-by,0.8421,0.8525,0.0104
+mobilenetv3_small,time_shift,3,Voices,1.0,1.0,0.0
+mobilenetv3_small,time_shift,3,Wind turbine,1.0,0.9655,-0.0345
+mobilenetv3_small,time_shift,3,Workshop,0.8923,0.9206,0.0283
+crnn,time_shift,3,Bells,0.8421,0.9,0.0579
+crnn,time_shift,3,Birds,0.7778,0.7778,0.0
+crnn,time_shift,3,Cat fights and moans,0.8,0.9231,0.1231
+crnn,time_shift,3,Chicken coop,0.8235,0.9333,0.1098
+crnn,time_shift,3,Cicadas and crickets,0.9,0.9,0.0
+crnn,time_shift,3,Crows seagulls and magpies,0.9375,0.9697,0.0322
+crnn,time_shift,3,Dog barkings and howlings,0.8182,0.8696,0.0514
+crnn,time_shift,3,Glass breaking,0.9714,0.9412,-0.0303
+crnn,time_shift,3,Horn,0.8571,0.8571,0.0
+crnn,time_shift,3,Jet aircrafts,0.7857,0.8276,0.0419
+crnn,time_shift,3,Lawn mower brush cutter and olive shaker,0.7907,0.8095,0.0188
+crnn,time_shift,3,Music,0.99,0.9933,0.0033
+crnn,time_shift,3,Propeller aircrafts,0.75,0.7879,0.0379
+crnn,time_shift,3,Sirens and alarms,0.9032,0.9375,0.0343
+crnn,time_shift,3,Thunder fireworks and gunshot,0.9189,0.9211,0.0021
+crnn,time_shift,3,Train,0.5714,0.5926,0.0212
+crnn,time_shift,3,Vacuum cleaner fan and hairdryer,0.5517,0.6207,0.069
+crnn,time_shift,3,Vehicle idling,0.5128,0.4865,-0.0263
+crnn,time_shift,3,Vehicle pass-by,0.7333,0.7302,-0.0032
+crnn,time_shift,3,Voices,0.9965,0.9965,0.0
+crnn,time_shift,3,Wind turbine,0.9655,0.9655,0.0
+crnn,time_shift,3,Workshop,0.8333,0.8475,0.0141
+small_cnn,time_mask,1,Bells,0.8,0.9091,0.1091
+small_cnn,time_mask,1,Birds,0.6154,0.8182,0.2028
+small_cnn,time_mask,1,Cat fights and moans,0.25,0.9231,0.6731
+small_cnn,time_mask,1,Chicken coop,0.6667,0.5,-0.1667
+small_cnn,time_mask,1,Cicadas and crickets,0.8421,0.8421,0.0
+small_cnn,time_mask,1,Crows seagulls and magpies,0.7407,0.9032,0.1625
+small_cnn,time_mask,1,Dog barkings and howlings,0.5806,0.6154,0.0347
+small_cnn,time_mask,1,Glass breaking,0.9143,0.9143,0.0
+small_cnn,time_mask,1,Horn,0.8235,0.7692,-0.0543
+small_cnn,time_mask,1,Jet aircrafts,0.5217,0.6923,0.1706
+small_cnn,time_mask,1,Lawn mower brush cutter and olive shaker,0.6429,0.7778,0.1349
+small_cnn,time_mask,1,Music,0.9615,0.9934,0.0318
+small_cnn,time_mask,1,Propeller aircrafts,0.6923,0.8333,0.141
+small_cnn,time_mask,1,Sirens and alarms,0.6923,0.8235,0.1312
+small_cnn,time_mask,1,Thunder fireworks and gunshot,0.8732,0.9577,0.0845
+small_cnn,time_mask,1,Train,0.1818,0.6364,0.4545
+small_cnn,time_mask,1,Vacuum cleaner fan and hairdryer,0.0,0.6897,0.6897
+small_cnn,time_mask,1,Vehicle idling,0.6667,0.6486,-0.018
+small_cnn,time_mask,1,Vehicle pass-by,0.6494,0.6667,0.0173
+small_cnn,time_mask,1,Voices,0.958,0.9948,0.0368
+small_cnn,time_mask,1,Wind turbine,0.3333,0.9677,0.6344
+small_cnn,time_mask,1,Workshop,0.6818,0.8788,0.197
+mobilenetv3_small,time_mask,1,Bells,0.8333,1.0,0.1667
+mobilenetv3_small,time_mask,1,Birds,0.8235,0.8421,0.0186
+mobilenetv3_small,time_mask,1,Cat fights and moans,1.0,1.0,0.0
+mobilenetv3_small,time_mask,1,Chicken coop,1.0,1.0,0.0
+mobilenetv3_small,time_mask,1,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,time_mask,1,Crows seagulls and magpies,0.9412,0.9697,0.0285
+mobilenetv3_small,time_mask,1,Dog barkings and howlings,0.9524,0.9524,0.0
+mobilenetv3_small,time_mask,1,Glass breaking,0.9697,0.9697,0.0
+mobilenetv3_small,time_mask,1,Horn,0.75,0.8571,0.1071
+mobilenetv3_small,time_mask,1,Jet aircrafts,0.3158,0.9032,0.5874
+mobilenetv3_small,time_mask,1,Lawn mower brush cutter and olive shaker,0.625,0.8182,0.1932
+mobilenetv3_small,time_mask,1,Music,0.9582,0.99,0.0318
+mobilenetv3_small,time_mask,1,Propeller aircrafts,0.5455,0.9375,0.392
+mobilenetv3_small,time_mask,1,Sirens and alarms,0.6923,0.9375,0.2452
+mobilenetv3_small,time_mask,1,Thunder fireworks and gunshot,0.7912,0.973,0.1818
+mobilenetv3_small,time_mask,1,Train,0.5,0.9524,0.4524
+mobilenetv3_small,time_mask,1,Vacuum cleaner fan and hairdryer,0.44,0.7333,0.2933
+mobilenetv3_small,time_mask,1,Vehicle idling,0.7647,0.7429,-0.0218
+mobilenetv3_small,time_mask,1,Vehicle pass-by,0.6538,0.8525,0.1986
+mobilenetv3_small,time_mask,1,Voices,1.0,1.0,0.0
+mobilenetv3_small,time_mask,1,Wind turbine,0.6087,0.9655,0.3568
+mobilenetv3_small,time_mask,1,Workshop,0.8056,0.9206,0.1151
+crnn,time_mask,1,Bells,0.8,0.9,0.1
+crnn,time_mask,1,Birds,0.7368,0.7778,0.0409
+crnn,time_mask,1,Cat fights and moans,0.9231,0.9231,0.0
+crnn,time_mask,1,Chicken coop,0.7778,0.9333,0.1556
+crnn,time_mask,1,Cicadas and crickets,0.9,0.9,0.0
+crnn,time_mask,1,Crows seagulls and magpies,0.9375,0.9697,0.0322
+crnn,time_mask,1,Dog barkings and howlings,0.8333,0.8696,0.0362
+crnn,time_mask,1,Glass breaking,0.8889,0.9412,0.0523
+crnn,time_mask,1,Horn,0.7143,0.8571,0.1429
+crnn,time_mask,1,Jet aircrafts,0.0,0.8276,0.8276
+crnn,time_mask,1,Lawn mower brush cutter and olive shaker,0.6897,0.8095,0.1199
+crnn,time_mask,1,Music,0.9202,0.9933,0.073
+crnn,time_mask,1,Propeller aircrafts,0.3158,0.7879,0.4721
+crnn,time_mask,1,Sirens and alarms,0.6667,0.9375,0.2708
+crnn,time_mask,1,Thunder fireworks and gunshot,0.7216,0.9211,0.1994
+crnn,time_mask,1,Train,0.5517,0.5926,0.0409
+crnn,time_mask,1,Vacuum cleaner fan and hairdryer,0.56,0.6207,0.0607
+crnn,time_mask,1,Vehicle idling,0.4375,0.4865,0.049
+crnn,time_mask,1,Vehicle pass-by,0.6038,0.7302,0.1264
+crnn,time_mask,1,Voices,0.9965,0.9965,0.0
+crnn,time_mask,1,Wind turbine,0.8966,0.9655,0.069
+crnn,time_mask,1,Workshop,0.8116,0.8475,0.0359
+small_cnn,time_mask,2,Bells,0.6667,0.9091,0.2424
+small_cnn,time_mask,2,Birds,0.4828,0.8182,0.3354
+small_cnn,time_mask,2,Cat fights and moans,0.25,0.9231,0.6731
+small_cnn,time_mask,2,Chicken coop,0.2667,0.5,0.2333
+small_cnn,time_mask,2,Cicadas and crickets,0.7059,0.8421,0.1362
+small_cnn,time_mask,2,Crows seagulls and magpies,0.5714,0.9032,0.3318
+small_cnn,time_mask,2,Dog barkings and howlings,0.4848,0.6154,0.1305
+small_cnn,time_mask,2,Glass breaking,0.6047,0.9143,0.3096
+small_cnn,time_mask,2,Horn,0.6364,0.7692,0.1329
+small_cnn,time_mask,2,Jet aircrafts,0.0,0.6923,0.6923
+small_cnn,time_mask,2,Lawn mower brush cutter and olive shaker,0.0,0.7778,0.7778
+small_cnn,time_mask,2,Music,0.8966,0.9934,0.0968
+small_cnn,time_mask,2,Propeller aircrafts,0.0,0.8333,0.8333
+small_cnn,time_mask,2,Sirens and alarms,0.1176,0.8235,0.7059
+small_cnn,time_mask,2,Thunder fireworks and gunshot,0.6136,0.9577,0.3441
+small_cnn,time_mask,2,Train,0.0,0.6364,0.6364
+small_cnn,time_mask,2,Vacuum cleaner fan and hairdryer,0.0,0.6897,0.6897
+small_cnn,time_mask,2,Vehicle idling,0.2,0.6486,0.4486
+small_cnn,time_mask,2,Vehicle pass-by,0.3704,0.6667,0.2963
+small_cnn,time_mask,2,Voices,0.844,0.9948,0.1508
+small_cnn,time_mask,2,Wind turbine,0.0,0.9677,0.9677
+small_cnn,time_mask,2,Workshop,0.6571,0.8788,0.2216
+mobilenetv3_small,time_mask,2,Bells,1.0,1.0,0.0
+mobilenetv3_small,time_mask,2,Birds,0.8889,0.8421,-0.0468
+mobilenetv3_small,time_mask,2,Cat fights and moans,0.9231,1.0,0.0769
+mobilenetv3_small,time_mask,2,Chicken coop,0.9412,1.0,0.0588
+mobilenetv3_small,time_mask,2,Cicadas and crickets,0.9565,0.9565,0.0
+mobilenetv3_small,time_mask,2,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,time_mask,2,Dog barkings and howlings,1.0,0.9524,-0.0476
+mobilenetv3_small,time_mask,2,Glass breaking,0.8,0.9697,0.1697
+mobilenetv3_small,time_mask,2,Horn,0.7368,0.8571,0.1203
+mobilenetv3_small,time_mask,2,Jet aircrafts,0.5455,0.9032,0.3578
+mobilenetv3_small,time_mask,2,Lawn mower brush cutter and olive shaker,0.3478,0.8182,0.4704
+mobilenetv3_small,time_mask,2,Music,0.9312,0.99,0.0588
+mobilenetv3_small,time_mask,2,Propeller aircrafts,0.5833,0.9375,0.3542
+mobilenetv3_small,time_mask,2,Sirens and alarms,0.8966,0.9375,0.0409
+mobilenetv3_small,time_mask,2,Thunder fireworks and gunshot,0.6667,0.973,0.3063
+mobilenetv3_small,time_mask,2,Train,0.5714,0.9524,0.381
+mobilenetv3_small,time_mask,2,Vacuum cleaner fan and hairdryer,0.3846,0.7333,0.3487
+mobilenetv3_small,time_mask,2,Vehicle idling,0.6897,0.7429,0.0532
+mobilenetv3_small,time_mask,2,Vehicle pass-by,0.5769,0.8525,0.2755
+mobilenetv3_small,time_mask,2,Voices,0.9842,1.0,0.0158
+mobilenetv3_small,time_mask,2,Wind turbine,0.2353,0.9655,0.7302
+mobilenetv3_small,time_mask,2,Workshop,0.725,0.9206,0.1956
+crnn,time_mask,2,Bells,0.75,0.9,0.15
+crnn,time_mask,2,Birds,0.6667,0.7778,0.1111
+crnn,time_mask,2,Cat fights and moans,0.8571,0.9231,0.0659
+crnn,time_mask,2,Chicken coop,0.7368,0.9333,0.1965
+crnn,time_mask,2,Cicadas and crickets,0.8421,0.9,0.0579
+crnn,time_mask,2,Crows seagulls and magpies,0.8824,0.9697,0.0873
+crnn,time_mask,2,Dog barkings and howlings,0.7143,0.8696,0.1553
+crnn,time_mask,2,Glass breaking,0.7391,0.9412,0.202
+crnn,time_mask,2,Horn,0.7368,0.8571,0.1203
+crnn,time_mask,2,Jet aircrafts,0.0,0.8276,0.8276
+crnn,time_mask,2,Lawn mower brush cutter and olive shaker,0.1905,0.8095,0.619
+crnn,time_mask,2,Music,0.9551,0.9933,0.0382
+crnn,time_mask,2,Propeller aircrafts,0.0,0.7879,0.7879
+crnn,time_mask,2,Sirens and alarms,0.3158,0.9375,0.6217
+crnn,time_mask,2,Thunder fireworks and gunshot,0.5,0.9211,0.4211
+crnn,time_mask,2,Train,0.0,0.5926,0.5926
+crnn,time_mask,2,Vacuum cleaner fan and hairdryer,0.2222,0.6207,0.3985
+crnn,time_mask,2,Vehicle idling,0.1053,0.4865,0.3812
+crnn,time_mask,2,Vehicle pass-by,0.3529,0.7302,0.3772
+crnn,time_mask,2,Voices,0.9826,0.9965,0.0139
+crnn,time_mask,2,Wind turbine,0.5714,0.9655,0.3941
+crnn,time_mask,2,Workshop,0.6667,0.8475,0.1808
+small_cnn,time_mask,3,Bells,0.6667,0.9091,0.2424
+small_cnn,time_mask,3,Birds,0.4167,0.8182,0.4015
+small_cnn,time_mask,3,Cat fights and moans,0.0,0.9231,0.9231
+small_cnn,time_mask,3,Chicken coop,0.375,0.5,0.125
+small_cnn,time_mask,3,Cicadas and crickets,0.625,0.8421,0.2171
+small_cnn,time_mask,3,Crows seagulls and magpies,0.1111,0.9032,0.7921
+small_cnn,time_mask,3,Dog barkings and howlings,0.3571,0.6154,0.2582
+small_cnn,time_mask,3,Glass breaking,0.7568,0.9143,0.1575
+small_cnn,time_mask,3,Horn,0.5,0.7692,0.2692
+small_cnn,time_mask,3,Jet aircrafts,0.0,0.6923,0.6923
+small_cnn,time_mask,3,Lawn mower brush cutter and olive shaker,0.0,0.7778,0.7778
+small_cnn,time_mask,3,Music,0.6752,0.9934,0.3182
+small_cnn,time_mask,3,Propeller aircrafts,0.0,0.8333,0.8333
+small_cnn,time_mask,3,Sirens and alarms,0.2105,0.8235,0.613
+small_cnn,time_mask,3,Thunder fireworks and gunshot,0.3519,0.9577,0.6059
+small_cnn,time_mask,3,Train,0.0,0.6364,0.6364
+small_cnn,time_mask,3,Vacuum cleaner fan and hairdryer,0.0,0.6897,0.6897
+small_cnn,time_mask,3,Vehicle idling,0.1111,0.6486,0.5375
+small_cnn,time_mask,3,Vehicle pass-by,0.1778,0.6667,0.4889
+small_cnn,time_mask,3,Voices,0.7563,0.9948,0.2384
+small_cnn,time_mask,3,Wind turbine,0.3333,0.9677,0.6344
+small_cnn,time_mask,3,Workshop,0.6441,0.8788,0.2347
+mobilenetv3_small,time_mask,3,Bells,0.8696,1.0,0.1304
+mobilenetv3_small,time_mask,3,Birds,0.8571,0.8421,-0.015
+mobilenetv3_small,time_mask,3,Cat fights and moans,0.8333,1.0,0.1667
+mobilenetv3_small,time_mask,3,Chicken coop,0.7778,1.0,0.2222
+mobilenetv3_small,time_mask,3,Cicadas and crickets,0.9,0.9565,0.0565
+mobilenetv3_small,time_mask,3,Crows seagulls and magpies,0.9697,0.9697,0.0
+mobilenetv3_small,time_mask,3,Dog barkings and howlings,0.72,0.9524,0.2324
+mobilenetv3_small,time_mask,3,Glass breaking,0.7111,0.9697,0.2586
+mobilenetv3_small,time_mask,3,Horn,0.6,0.8571,0.2571
+mobilenetv3_small,time_mask,3,Jet aircrafts,0.1176,0.9032,0.7856
+mobilenetv3_small,time_mask,3,Lawn mower brush cutter and olive shaker,0.3478,0.8182,0.4704
+mobilenetv3_small,time_mask,3,Music,0.9329,0.99,0.0571
+mobilenetv3_small,time_mask,3,Propeller aircrafts,0.6087,0.9375,0.3288
+mobilenetv3_small,time_mask,3,Sirens and alarms,0.64,0.9375,0.2975
+mobilenetv3_small,time_mask,3,Thunder fireworks and gunshot,0.6261,0.973,0.3469
+mobilenetv3_small,time_mask,3,Train,0.3077,0.9524,0.6447
+mobilenetv3_small,time_mask,3,Vacuum cleaner fan and hairdryer,0.4375,0.7333,0.2958
+mobilenetv3_small,time_mask,3,Vehicle idling,0.7647,0.7429,-0.0218
+mobilenetv3_small,time_mask,3,Vehicle pass-by,0.3913,0.8525,0.4612
+mobilenetv3_small,time_mask,3,Voices,0.9767,1.0,0.0233
+mobilenetv3_small,time_mask,3,Wind turbine,0.6957,0.9655,0.2699
+mobilenetv3_small,time_mask,3,Workshop,0.7895,0.9206,0.1312
+crnn,time_mask,3,Bells,0.6667,0.9,0.2333
+crnn,time_mask,3,Birds,0.6364,0.7778,0.1414
+crnn,time_mask,3,Cat fights and moans,0.8571,0.9231,0.0659
+crnn,time_mask,3,Chicken coop,0.5882,0.9333,0.3451
+crnn,time_mask,3,Cicadas and crickets,0.5333,0.9,0.3667
+crnn,time_mask,3,Crows seagulls and magpies,0.8,0.9697,0.1697
+crnn,time_mask,3,Dog barkings and howlings,0.5625,0.8696,0.3071
+crnn,time_mask,3,Glass breaking,0.6977,0.9412,0.2435
+crnn,time_mask,3,Horn,0.5385,0.8571,0.3187
+crnn,time_mask,3,Jet aircrafts,0.0,0.8276,0.8276
+crnn,time_mask,3,Lawn mower brush cutter and olive shaker,0.0,0.8095,0.8095
+crnn,time_mask,3,Music,0.9375,0.9933,0.0558
+crnn,time_mask,3,Propeller aircrafts,0.0,0.7879,0.7879
+crnn,time_mask,3,Sirens and alarms,0.1176,0.9375,0.8199
+crnn,time_mask,3,Thunder fireworks and gunshot,0.3464,0.9211,0.5747
+crnn,time_mask,3,Train,0.0,0.5926,0.5926
+crnn,time_mask,3,Vacuum cleaner fan and hairdryer,0.0,0.6207,0.6207
+crnn,time_mask,3,Vehicle idling,0.0,0.4865,0.4865
+crnn,time_mask,3,Vehicle pass-by,0.186,0.7302,0.5441
+crnn,time_mask,3,Voices,0.9622,0.9965,0.0343
+crnn,time_mask,3,Wind turbine,0.3333,0.9655,0.6322
+crnn,time_mask,3,Workshop,0.7089,0.8475,0.1386
+small_cnn,freq_mask,1,Bells,0.5625,0.9091,0.3466
+small_cnn,freq_mask,1,Birds,0.5161,0.8182,0.3021
+small_cnn,freq_mask,1,Cat fights and moans,0.25,0.9231,0.6731
+small_cnn,freq_mask,1,Chicken coop,0.4348,0.5,0.0652
+small_cnn,freq_mask,1,Cicadas and crickets,0.625,0.8421,0.2171
+small_cnn,freq_mask,1,Crows seagulls and magpies,0.4,0.9032,0.5032
+small_cnn,freq_mask,1,Dog barkings and howlings,0.4615,0.6154,0.1538
+small_cnn,freq_mask,1,Glass breaking,0.7879,0.9143,0.1264
+small_cnn,freq_mask,1,Horn,0.25,0.7692,0.5192
+small_cnn,freq_mask,1,Jet aircrafts,0.2222,0.6923,0.4701
+small_cnn,freq_mask,1,Lawn mower brush cutter and olive shaker,0.5185,0.7778,0.2593
+small_cnn,freq_mask,1,Music,0.8657,0.9934,0.1277
+small_cnn,freq_mask,1,Propeller aircrafts,0.16,0.8333,0.6733
+small_cnn,freq_mask,1,Sirens and alarms,0.4375,0.8235,0.386
+small_cnn,freq_mask,1,Thunder fireworks and gunshot,0.5,0.9577,0.4577
+small_cnn,freq_mask,1,Train,0.4615,0.6364,0.1748
+small_cnn,freq_mask,1,Vacuum cleaner fan and hairdryer,0.2609,0.6897,0.4288
+small_cnn,freq_mask,1,Vehicle idling,0.6667,0.6486,-0.018
+small_cnn,freq_mask,1,Vehicle pass-by,0.3415,0.6667,0.3252
+small_cnn,freq_mask,1,Voices,0.9122,0.9948,0.0826
+small_cnn,freq_mask,1,Wind turbine,0.9333,0.9677,0.0344
+small_cnn,freq_mask,1,Workshop,0.5688,0.8788,0.31
+mobilenetv3_small,freq_mask,1,Bells,0.5714,1.0,0.4286
+mobilenetv3_small,freq_mask,1,Birds,0.7778,0.8421,0.0643
+mobilenetv3_small,freq_mask,1,Cat fights and moans,0.8571,1.0,0.1429
+mobilenetv3_small,freq_mask,1,Chicken coop,0.7692,1.0,0.2308
+mobilenetv3_small,freq_mask,1,Cicadas and crickets,0.8333,0.9565,0.1232
+mobilenetv3_small,freq_mask,1,Crows seagulls and magpies,0.9143,0.9697,0.0554
+mobilenetv3_small,freq_mask,1,Dog barkings and howlings,0.7273,0.9524,0.2251
+mobilenetv3_small,freq_mask,1,Glass breaking,0.8276,0.9697,0.1421
+mobilenetv3_small,freq_mask,1,Horn,0.5714,0.8571,0.2857
+mobilenetv3_small,freq_mask,1,Jet aircrafts,0.64,0.9032,0.2632
+mobilenetv3_small,freq_mask,1,Lawn mower brush cutter and olive shaker,0.7179,0.8182,0.1002
+mobilenetv3_small,freq_mask,1,Music,0.9085,0.99,0.0815
+mobilenetv3_small,freq_mask,1,Propeller aircrafts,0.5882,0.9375,0.3493
+mobilenetv3_small,freq_mask,1,Sirens and alarms,0.8485,0.9375,0.089
+mobilenetv3_small,freq_mask,1,Thunder fireworks and gunshot,0.6545,0.973,0.3184
+mobilenetv3_small,freq_mask,1,Train,0.5333,0.9524,0.419
+mobilenetv3_small,freq_mask,1,Vacuum cleaner fan and hairdryer,0.4138,0.7333,0.3195
+mobilenetv3_small,freq_mask,1,Vehicle idling,0.6154,0.7429,0.1275
+mobilenetv3_small,freq_mask,1,Vehicle pass-by,0.7333,0.8525,0.1191
+mobilenetv3_small,freq_mask,1,Voices,0.9675,1.0,0.0325
+mobilenetv3_small,freq_mask,1,Wind turbine,0.4762,0.9655,0.4893
+mobilenetv3_small,freq_mask,1,Workshop,0.725,0.9206,0.1956
+crnn,freq_mask,1,Bells,0.5,0.9,0.4
+crnn,freq_mask,1,Birds,0.7368,0.7778,0.0409
+crnn,freq_mask,1,Cat fights and moans,0.7059,0.9231,0.2172
+crnn,freq_mask,1,Chicken coop,0.9333,0.9333,0.0
+crnn,freq_mask,1,Cicadas and crickets,0.7778,0.9,0.1222
+crnn,freq_mask,1,Crows seagulls and magpies,0.9375,0.9697,0.0322
+crnn,freq_mask,1,Dog barkings and howlings,0.5556,0.8696,0.314
+crnn,freq_mask,1,Glass breaking,0.7778,0.9412,0.1634
+crnn,freq_mask,1,Horn,0.8,0.8571,0.0571
+crnn,freq_mask,1,Jet aircrafts,0.1818,0.8276,0.6458
+crnn,freq_mask,1,Lawn mower brush cutter and olive shaker,0.7429,0.8095,0.0667
+crnn,freq_mask,1,Music,0.9159,0.9933,0.0774
+crnn,freq_mask,1,Propeller aircrafts,0.3571,0.7879,0.4307
+crnn,freq_mask,1,Sirens and alarms,0.8235,0.9375,0.114
+crnn,freq_mask,1,Thunder fireworks and gunshot,0.1053,0.9211,0.8158
+crnn,freq_mask,1,Train,0.375,0.5926,0.2176
+crnn,freq_mask,1,Vacuum cleaner fan and hairdryer,0.4348,0.6207,0.1859
+crnn,freq_mask,1,Vehicle idling,0.5263,0.4865,-0.0398
+crnn,freq_mask,1,Vehicle pass-by,0.642,0.7302,0.0882
+crnn,freq_mask,1,Voices,0.9551,0.9965,0.0414
+crnn,freq_mask,1,Wind turbine,0.6364,0.9655,0.3292
+crnn,freq_mask,1,Workshop,0.75,0.8475,0.0975
+small_cnn,freq_mask,2,Bells,0.45,0.9091,0.4591
+small_cnn,freq_mask,2,Birds,0.3902,0.8182,0.4279
+small_cnn,freq_mask,2,Cat fights and moans,0.25,0.9231,0.6731
+small_cnn,freq_mask,2,Chicken coop,0.3478,0.5,0.1522
+small_cnn,freq_mask,2,Cicadas and crickets,0.4286,0.8421,0.4135
+small_cnn,freq_mask,2,Crows seagulls and magpies,0.2105,0.9032,0.6927
+small_cnn,freq_mask,2,Dog barkings and howlings,0.2564,0.6154,0.359
+small_cnn,freq_mask,2,Glass breaking,0.56,0.9143,0.3543
+small_cnn,freq_mask,2,Horn,0.1951,0.7692,0.5741
+small_cnn,freq_mask,2,Jet aircrafts,0.1111,0.6923,0.5812
+small_cnn,freq_mask,2,Lawn mower brush cutter and olive shaker,0.4615,0.7778,0.3162
+small_cnn,freq_mask,2,Music,0.7819,0.9934,0.2115
+small_cnn,freq_mask,2,Propeller aircrafts,0.3,0.8333,0.5333
+small_cnn,freq_mask,2,Sirens and alarms,0.3059,0.8235,0.5176
+small_cnn,freq_mask,2,Thunder fireworks and gunshot,0.3636,0.9577,0.5941
+small_cnn,freq_mask,2,Train,0.0,0.6364,0.6364
+small_cnn,freq_mask,2,Vacuum cleaner fan and hairdryer,0.3571,0.6897,0.3325
+small_cnn,freq_mask,2,Vehicle idling,0.48,0.6486,0.1686
+small_cnn,freq_mask,2,Vehicle pass-by,0.15,0.6667,0.5167
+small_cnn,freq_mask,2,Voices,0.7932,0.9948,0.2015
+small_cnn,freq_mask,2,Wind turbine,1.0,0.9677,-0.0323
+small_cnn,freq_mask,2,Workshop,0.6667,0.8788,0.2121
+mobilenetv3_small,freq_mask,2,Bells,0.5143,1.0,0.4857
+mobilenetv3_small,freq_mask,2,Birds,0.72,0.8421,0.1221
+mobilenetv3_small,freq_mask,2,Cat fights and moans,0.7143,1.0,0.2857
+mobilenetv3_small,freq_mask,2,Chicken coop,0.5,1.0,0.5
+mobilenetv3_small,freq_mask,2,Cicadas and crickets,0.6429,0.9565,0.3137
+mobilenetv3_small,freq_mask,2,Crows seagulls and magpies,0.875,0.9697,0.0947
+mobilenetv3_small,freq_mask,2,Dog barkings and howlings,0.6667,0.9524,0.2857
+mobilenetv3_small,freq_mask,2,Glass breaking,0.1111,0.9697,0.8586
+mobilenetv3_small,freq_mask,2,Horn,0.6154,0.8571,0.2418
+mobilenetv3_small,freq_mask,2,Jet aircrafts,0.3636,0.9032,0.5396
+mobilenetv3_small,freq_mask,2,Lawn mower brush cutter and olive shaker,0.6286,0.8182,0.1896
+mobilenetv3_small,freq_mask,2,Music,0.8197,0.99,0.1704
+mobilenetv3_small,freq_mask,2,Propeller aircrafts,0.5714,0.9375,0.3661
+mobilenetv3_small,freq_mask,2,Sirens and alarms,0.6897,0.9375,0.2478
+mobilenetv3_small,freq_mask,2,Thunder fireworks and gunshot,0.7143,0.973,0.2587
+mobilenetv3_small,freq_mask,2,Train,0.4211,0.9524,0.5313
+mobilenetv3_small,freq_mask,2,Vacuum cleaner fan and hairdryer,0.5,0.7333,0.2333
+mobilenetv3_small,freq_mask,2,Vehicle idling,0.6452,0.7429,0.0977
+mobilenetv3_small,freq_mask,2,Vehicle pass-by,0.5556,0.8525,0.2969
+mobilenetv3_small,freq_mask,2,Voices,0.9196,1.0,0.0804
+mobilenetv3_small,freq_mask,2,Wind turbine,0.3333,0.9655,0.6322
+mobilenetv3_small,freq_mask,2,Workshop,0.6522,0.9206,0.2685
+crnn,freq_mask,2,Bells,0.3902,0.9,0.5098
+crnn,freq_mask,2,Birds,0.625,0.7778,0.1528
+crnn,freq_mask,2,Cat fights and moans,0.6667,0.9231,0.2564
+crnn,freq_mask,2,Chicken coop,0.4,0.9333,0.5333
+crnn,freq_mask,2,Cicadas and crickets,0.5,0.9,0.4
+crnn,freq_mask,2,Crows seagulls and magpies,0.9333,0.9697,0.0364
+crnn,freq_mask,2,Dog barkings and howlings,0.5556,0.8696,0.314
+crnn,freq_mask,2,Glass breaking,0.6875,0.9412,0.2537
+crnn,freq_mask,2,Horn,0.3636,0.8571,0.4935
+crnn,freq_mask,2,Jet aircrafts,0.2222,0.8276,0.6054
+crnn,freq_mask,2,Lawn mower brush cutter and olive shaker,0.5455,0.8095,0.2641
+crnn,freq_mask,2,Music,0.8033,0.9933,0.19
+crnn,freq_mask,2,Propeller aircrafts,0.4167,0.7879,0.3712
+crnn,freq_mask,2,Sirens and alarms,0.5455,0.9375,0.392
+crnn,freq_mask,2,Thunder fireworks and gunshot,0.2439,0.9211,0.6772
+crnn,freq_mask,2,Train,0.2667,0.5926,0.3259
+crnn,freq_mask,2,Vacuum cleaner fan and hairdryer,0.4348,0.6207,0.1859
+crnn,freq_mask,2,Vehicle idling,0.4118,0.4865,0.0747
+crnn,freq_mask,2,Vehicle pass-by,0.4337,0.7302,0.2964
+crnn,freq_mask,2,Voices,0.894,0.9965,0.1025
+crnn,freq_mask,2,Wind turbine,0.5,0.9655,0.4655
+crnn,freq_mask,2,Workshop,0.6,0.8475,0.2475
+small_cnn,freq_mask,3,Bells,0.3158,0.9091,0.5933
+small_cnn,freq_mask,3,Birds,0.3636,0.8182,0.4545
+small_cnn,freq_mask,3,Cat fights and moans,0.0,0.9231,0.9231
+small_cnn,freq_mask,3,Chicken coop,0.2222,0.5,0.2778
+small_cnn,freq_mask,3,Cicadas and crickets,0.5333,0.8421,0.3088
+small_cnn,freq_mask,3,Crows seagulls and magpies,0.1111,0.9032,0.7921
+small_cnn,freq_mask,3,Dog barkings and howlings,0.3333,0.6154,0.2821
+small_cnn,freq_mask,3,Glass breaking,0.56,0.9143,0.3543
+small_cnn,freq_mask,3,Horn,0.1778,0.7692,0.5915
+small_cnn,freq_mask,3,Jet aircrafts,0.1176,0.6923,0.5747
+small_cnn,freq_mask,3,Lawn mower brush cutter and olive shaker,0.4,0.7778,0.3778
+small_cnn,freq_mask,3,Music,0.772,0.9934,0.2214
+small_cnn,freq_mask,3,Propeller aircrafts,0.1905,0.8333,0.6429
+small_cnn,freq_mask,3,Sirens and alarms,0.1951,0.8235,0.6284
+small_cnn,freq_mask,3,Thunder fireworks and gunshot,0.1538,0.9577,0.8039
+small_cnn,freq_mask,3,Train,0.0,0.6364,0.6364
+small_cnn,freq_mask,3,Vacuum cleaner fan and hairdryer,0.2941,0.6897,0.3955
+small_cnn,freq_mask,3,Vehicle idling,0.2727,0.6486,0.3759
+small_cnn,freq_mask,3,Vehicle pass-by,0.2381,0.6667,0.4286
+small_cnn,freq_mask,3,Voices,0.7958,0.9948,0.199
+small_cnn,freq_mask,3,Wind turbine,0.9091,0.9677,0.0587
+small_cnn,freq_mask,3,Workshop,0.5814,0.8788,0.2974
+mobilenetv3_small,freq_mask,3,Bells,0.2667,1.0,0.7333
+mobilenetv3_small,freq_mask,3,Birds,0.2414,0.8421,0.6007
+mobilenetv3_small,freq_mask,3,Cat fights and moans,0.8333,1.0,0.1667
+mobilenetv3_small,freq_mask,3,Chicken coop,0.1538,1.0,0.8462
+mobilenetv3_small,freq_mask,3,Cicadas and crickets,0.6923,0.9565,0.2642
+mobilenetv3_small,freq_mask,3,Crows seagulls and magpies,0.6923,0.9697,0.2774
+mobilenetv3_small,freq_mask,3,Dog barkings and howlings,0.3333,0.9524,0.619
+mobilenetv3_small,freq_mask,3,Glass breaking,0.1111,0.9697,0.8586
+mobilenetv3_small,freq_mask,3,Horn,0.3529,0.8571,0.5042
+mobilenetv3_small,freq_mask,3,Jet aircrafts,0.1111,0.9032,0.7921
+mobilenetv3_small,freq_mask,3,Lawn mower brush cutter and olive shaker,0.7568,0.8182,0.0614
+mobilenetv3_small,freq_mask,3,Music,0.6407,0.99,0.3493
+mobilenetv3_small,freq_mask,3,Propeller aircrafts,0.5455,0.9375,0.392
+mobilenetv3_small,freq_mask,3,Sirens and alarms,0.4865,0.9375,0.451
+mobilenetv3_small,freq_mask,3,Thunder fireworks and gunshot,0.3636,0.973,0.6093
+mobilenetv3_small,freq_mask,3,Train,0.1429,0.9524,0.8095
+mobilenetv3_small,freq_mask,3,Vacuum cleaner fan and hairdryer,0.08,0.7333,0.6533
+mobilenetv3_small,freq_mask,3,Vehicle idling,0.4,0.7429,0.3429
+mobilenetv3_small,freq_mask,3,Vehicle pass-by,0.52,0.8525,0.3325
+mobilenetv3_small,freq_mask,3,Voices,0.682,1.0,0.318
+mobilenetv3_small,freq_mask,3,Wind turbine,0.5,0.9655,0.4655
+mobilenetv3_small,freq_mask,3,Workshop,0.5778,0.9206,0.3429
+crnn,freq_mask,3,Bells,0.3478,0.9,0.5522
+crnn,freq_mask,3,Birds,0.5333,0.7778,0.2444
+crnn,freq_mask,3,Cat fights and moans,0.25,0.9231,0.6731
+crnn,freq_mask,3,Chicken coop,0.0,0.9333,0.9333
+crnn,freq_mask,3,Cicadas and crickets,0.7059,0.9,0.1941
+crnn,freq_mask,3,Crows seagulls and magpies,0.5455,0.9697,0.4242
+crnn,freq_mask,3,Dog barkings and howlings,0.3529,0.8696,0.5166
+crnn,freq_mask,3,Glass breaking,0.3077,0.9412,0.6335
+crnn,freq_mask,3,Horn,0.3529,0.8571,0.5042
+crnn,freq_mask,3,Jet aircrafts,0.1818,0.8276,0.6458
+crnn,freq_mask,3,Lawn mower brush cutter and olive shaker,0.3478,0.8095,0.4617
+crnn,freq_mask,3,Music,0.6255,0.9933,0.3678
+crnn,freq_mask,3,Propeller aircrafts,0.2727,0.7879,0.5152
+crnn,freq_mask,3,Sirens and alarms,0.3333,0.9375,0.6042
+crnn,freq_mask,3,Thunder fireworks and gunshot,0.1538,0.9211,0.7672
+crnn,freq_mask,3,Train,0.1429,0.5926,0.4497
+crnn,freq_mask,3,Vacuum cleaner fan and hairdryer,0.4571,0.6207,0.1635
+crnn,freq_mask,3,Vehicle idling,0.3243,0.4865,0.1622
+crnn,freq_mask,3,Vehicle pass-by,0.3409,0.7302,0.3892
+crnn,freq_mask,3,Voices,0.7261,0.9965,0.2704
+crnn,freq_mask,3,Wind turbine,0.8148,0.9655,0.1507
+crnn,freq_mask,3,Workshop,0.6753,0.8475,0.1721
+small_cnn,mix_other,1,Bells,0.5185,0.9091,0.3906
+small_cnn,mix_other,1,Birds,0.5,0.8182,0.3182
+small_cnn,mix_other,1,Cat fights and moans,0.1818,0.9231,0.7413
+small_cnn,mix_other,1,Chicken coop,0.5333,0.5,-0.0333
+small_cnn,mix_other,1,Cicadas and crickets,0.6316,0.8421,0.2105
+small_cnn,mix_other,1,Crows seagulls and magpies,0.7222,0.9032,0.181
+small_cnn,mix_other,1,Dog barkings and howlings,0.0952,0.6154,0.5201
+small_cnn,mix_other,1,Glass breaking,0.7222,0.9143,0.1921
+small_cnn,mix_other,1,Horn,0.2222,0.7692,0.547
+small_cnn,mix_other,1,Jet aircrafts,0.5217,0.6923,0.1706
+small_cnn,mix_other,1,Lawn mower brush cutter and olive shaker,0.5957,0.7778,0.182
+small_cnn,mix_other,1,Music,0.6504,0.9934,0.3429
+small_cnn,mix_other,1,Propeller aircrafts,0.5185,0.8333,0.3148
+small_cnn,mix_other,1,Sirens and alarms,0.6154,0.8235,0.2081
+small_cnn,mix_other,1,Thunder fireworks and gunshot,0.4918,0.9577,0.4659
+small_cnn,mix_other,1,Train,0.5161,0.6364,0.1202
+small_cnn,mix_other,1,Vacuum cleaner fan and hairdryer,0.6207,0.6897,0.069
+small_cnn,mix_other,1,Vehicle idling,0.5333,0.6486,0.1153
+small_cnn,mix_other,1,Vehicle pass-by,0.5091,0.6667,0.1576
+small_cnn,mix_other,1,Voices,0.5343,0.9948,0.4605
+small_cnn,mix_other,1,Wind turbine,0.2353,0.9677,0.7324
+small_cnn,mix_other,1,Workshop,0.725,0.8788,0.1538
+mobilenetv3_small,mix_other,1,Bells,0.4762,1.0,0.5238
+mobilenetv3_small,mix_other,1,Birds,0.7368,0.8421,0.1053
+mobilenetv3_small,mix_other,1,Cat fights and moans,0.5,1.0,0.5
+mobilenetv3_small,mix_other,1,Chicken coop,0.625,1.0,0.375
+mobilenetv3_small,mix_other,1,Cicadas and crickets,0.7619,0.9565,0.1946
+mobilenetv3_small,mix_other,1,Crows seagulls and magpies,0.7273,0.9697,0.2424
+mobilenetv3_small,mix_other,1,Dog barkings and howlings,0.4,0.9524,0.5524
+mobilenetv3_small,mix_other,1,Glass breaking,0.6857,0.9697,0.284
+mobilenetv3_small,mix_other,1,Horn,0.3636,0.8571,0.4935
+mobilenetv3_small,mix_other,1,Jet aircrafts,0.6,0.9032,0.3032
+mobilenetv3_small,mix_other,1,Lawn mower brush cutter and olive shaker,0.72,0.8182,0.0982
+mobilenetv3_small,mix_other,1,Music,0.7064,0.99,0.2836
+mobilenetv3_small,mix_other,1,Propeller aircrafts,0.7742,0.9375,0.1633
+mobilenetv3_small,mix_other,1,Sirens and alarms,0.5882,0.9375,0.3493
+mobilenetv3_small,mix_other,1,Thunder fireworks and gunshot,0.5333,0.973,0.4396
+mobilenetv3_small,mix_other,1,Train,0.6667,0.9524,0.2857
+mobilenetv3_small,mix_other,1,Vacuum cleaner fan and hairdryer,0.4667,0.7333,0.2667
+mobilenetv3_small,mix_other,1,Vehicle idling,0.6047,0.7429,0.1382
+mobilenetv3_small,mix_other,1,Vehicle pass-by,0.5714,0.8525,0.281
+mobilenetv3_small,mix_other,1,Voices,0.721,1.0,0.279
+mobilenetv3_small,mix_other,1,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,mix_other,1,Workshop,0.8358,0.9206,0.0848
+crnn,mix_other,1,Bells,0.4545,0.9,0.4455
+crnn,mix_other,1,Birds,0.7368,0.7778,0.0409
+crnn,mix_other,1,Cat fights and moans,0.5,0.9231,0.4231
+crnn,mix_other,1,Chicken coop,0.75,0.9333,0.1833
+crnn,mix_other,1,Cicadas and crickets,0.8,0.9,0.1
+crnn,mix_other,1,Crows seagulls and magpies,0.75,0.9697,0.2197
+crnn,mix_other,1,Dog barkings and howlings,0.3333,0.8696,0.5362
+crnn,mix_other,1,Glass breaking,0.5333,0.9412,0.4078
+crnn,mix_other,1,Horn,0.4,0.8571,0.4571
+crnn,mix_other,1,Jet aircrafts,0.6207,0.8276,0.2069
+crnn,mix_other,1,Lawn mower brush cutter and olive shaker,0.6071,0.8095,0.2024
+crnn,mix_other,1,Music,0.7277,0.9933,0.2656
+crnn,mix_other,1,Propeller aircrafts,0.6429,0.7879,0.145
+crnn,mix_other,1,Sirens and alarms,0.5294,0.9375,0.4081
+crnn,mix_other,1,Thunder fireworks and gunshot,0.4912,0.9211,0.4298
+crnn,mix_other,1,Train,0.3636,0.5926,0.229
+crnn,mix_other,1,Vacuum cleaner fan and hairdryer,0.5161,0.6207,0.1046
+crnn,mix_other,1,Vehicle idling,0.439,0.4865,0.0475
+crnn,mix_other,1,Vehicle pass-by,0.5397,0.7302,0.1905
+crnn,mix_other,1,Voices,0.6667,0.9965,0.3298
+crnn,mix_other,1,Wind turbine,0.125,0.9655,0.8405
+crnn,mix_other,1,Workshop,0.7246,0.8475,0.1228
+small_cnn,mix_other,2,Bells,0.5455,0.9091,0.3636
+small_cnn,mix_other,2,Birds,0.5,0.8182,0.3182
+small_cnn,mix_other,2,Cat fights and moans,0.3636,0.9231,0.5594
+small_cnn,mix_other,2,Chicken coop,0.4286,0.5,0.0714
+small_cnn,mix_other,2,Cicadas and crickets,0.4444,0.8421,0.3977
+small_cnn,mix_other,2,Crows seagulls and magpies,0.625,0.9032,0.2782
+small_cnn,mix_other,2,Dog barkings and howlings,0.1333,0.6154,0.4821
+small_cnn,mix_other,2,Glass breaking,0.3448,0.9143,0.5695
+small_cnn,mix_other,2,Horn,0.3636,0.7692,0.4056
+small_cnn,mix_other,2,Jet aircrafts,0.3478,0.6923,0.3445
+small_cnn,mix_other,2,Lawn mower brush cutter and olive shaker,0.5714,0.7778,0.2063
+small_cnn,mix_other,2,Music,0.6053,0.9934,0.3881
+small_cnn,mix_other,2,Propeller aircrafts,0.5625,0.8333,0.2708
+small_cnn,mix_other,2,Sirens and alarms,0.4211,0.8235,0.4025
+small_cnn,mix_other,2,Thunder fireworks and gunshot,0.4407,0.9577,0.5171
+small_cnn,mix_other,2,Train,0.3889,0.6364,0.2475
+small_cnn,mix_other,2,Vacuum cleaner fan and hairdryer,0.5926,0.6897,0.0971
+small_cnn,mix_other,2,Vehicle idling,0.381,0.6486,0.2677
+small_cnn,mix_other,2,Vehicle pass-by,0.375,0.6667,0.2917
+small_cnn,mix_other,2,Voices,0.4395,0.9948,0.5553
+small_cnn,mix_other,2,Wind turbine,0.1111,0.9677,0.8566
+small_cnn,mix_other,2,Workshop,0.6667,0.8788,0.2121
+mobilenetv3_small,mix_other,2,Bells,0.4762,1.0,0.5238
+mobilenetv3_small,mix_other,2,Birds,0.7273,0.8421,0.1148
+mobilenetv3_small,mix_other,2,Cat fights and moans,0.3636,1.0,0.6364
+mobilenetv3_small,mix_other,2,Chicken coop,0.7059,1.0,0.2941
+mobilenetv3_small,mix_other,2,Cicadas and crickets,0.6667,0.9565,0.2899
+mobilenetv3_small,mix_other,2,Crows seagulls and magpies,0.7692,0.9697,0.2005
+mobilenetv3_small,mix_other,2,Dog barkings and howlings,0.3333,0.9524,0.619
+mobilenetv3_small,mix_other,2,Glass breaking,0.4828,0.9697,0.4869
+mobilenetv3_small,mix_other,2,Horn,0.5,0.8571,0.3571
+mobilenetv3_small,mix_other,2,Jet aircrafts,0.5333,0.9032,0.3699
+mobilenetv3_small,mix_other,2,Lawn mower brush cutter and olive shaker,0.5854,0.8182,0.2328
+mobilenetv3_small,mix_other,2,Music,0.6263,0.99,0.3637
+mobilenetv3_small,mix_other,2,Propeller aircrafts,0.8,0.9375,0.1375
+mobilenetv3_small,mix_other,2,Sirens and alarms,0.4375,0.9375,0.5
+mobilenetv3_small,mix_other,2,Thunder fireworks and gunshot,0.5172,0.973,0.4557
+mobilenetv3_small,mix_other,2,Train,0.6154,0.9524,0.337
+mobilenetv3_small,mix_other,2,Vacuum cleaner fan and hairdryer,0.4571,0.7333,0.2762
+mobilenetv3_small,mix_other,2,Vehicle idling,0.4651,0.7429,0.2777
+mobilenetv3_small,mix_other,2,Vehicle pass-by,0.4681,0.8525,0.3844
+mobilenetv3_small,mix_other,2,Voices,0.5187,1.0,0.4813
+mobilenetv3_small,mix_other,2,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,mix_other,2,Workshop,0.6849,0.9206,0.2357
+crnn,mix_other,2,Bells,0.2105,0.9,0.6895
+crnn,mix_other,2,Birds,0.5882,0.7778,0.1895
+crnn,mix_other,2,Cat fights and moans,0.5,0.9231,0.4231
+crnn,mix_other,2,Chicken coop,0.4615,0.9333,0.4718
+crnn,mix_other,2,Cicadas and crickets,0.5,0.9,0.4
+crnn,mix_other,2,Crows seagulls and magpies,0.5366,0.9697,0.4331
+crnn,mix_other,2,Dog barkings and howlings,0.3077,0.8696,0.5619
+crnn,mix_other,2,Glass breaking,0.25,0.9412,0.6912
+crnn,mix_other,2,Horn,0.4615,0.8571,0.3956
+crnn,mix_other,2,Jet aircrafts,0.4828,0.8276,0.3448
+crnn,mix_other,2,Lawn mower brush cutter and olive shaker,0.5333,0.8095,0.2762
+crnn,mix_other,2,Music,0.6233,0.9933,0.37
+crnn,mix_other,2,Propeller aircrafts,0.4444,0.7879,0.3434
+crnn,mix_other,2,Sirens and alarms,0.3571,0.9375,0.5804
+crnn,mix_other,2,Thunder fireworks and gunshot,0.4667,0.9211,0.4544
+crnn,mix_other,2,Train,0.2642,0.5926,0.3284
+crnn,mix_other,2,Vacuum cleaner fan and hairdryer,0.3333,0.6207,0.2874
+crnn,mix_other,2,Vehicle idling,0.35,0.4865,0.1365
+crnn,mix_other,2,Vehicle pass-by,0.4127,0.7302,0.3175
+crnn,mix_other,2,Voices,0.4896,0.9965,0.5069
+crnn,mix_other,2,Wind turbine,0.0,0.9655,0.9655
+crnn,mix_other,2,Workshop,0.6216,0.8475,0.2258
+small_cnn,mix_other,3,Bells,0.1481,0.9091,0.7609
+small_cnn,mix_other,3,Birds,0.2286,0.8182,0.5896
+small_cnn,mix_other,3,Cat fights and moans,0.0,0.9231,0.9231
+small_cnn,mix_other,3,Chicken coop,0.1176,0.5,0.3824
+small_cnn,mix_other,3,Cicadas and crickets,0.2,0.8421,0.6421
+small_cnn,mix_other,3,Crows seagulls and magpies,0.4,0.9032,0.5032
+small_cnn,mix_other,3,Dog barkings and howlings,0.0,0.6154,0.6154
+small_cnn,mix_other,3,Glass breaking,0.3784,0.9143,0.5359
+small_cnn,mix_other,3,Horn,0.0,0.7692,0.7692
+small_cnn,mix_other,3,Jet aircrafts,0.3448,0.6923,0.3475
+small_cnn,mix_other,3,Lawn mower brush cutter and olive shaker,0.2553,0.7778,0.5225
+small_cnn,mix_other,3,Music,0.5535,0.9934,0.4398
+small_cnn,mix_other,3,Propeller aircrafts,0.6667,0.8333,0.1667
+small_cnn,mix_other,3,Sirens and alarms,0.3571,0.8235,0.4664
+small_cnn,mix_other,3,Thunder fireworks and gunshot,0.2963,0.9577,0.6615
+small_cnn,mix_other,3,Train,0.2632,0.6364,0.3732
+small_cnn,mix_other,3,Vacuum cleaner fan and hairdryer,0.2667,0.6897,0.423
+small_cnn,mix_other,3,Vehicle idling,0.15,0.6486,0.4986
+small_cnn,mix_other,3,Vehicle pass-by,0.3137,0.6667,0.3529
+small_cnn,mix_other,3,Voices,0.2241,0.9948,0.7707
+small_cnn,mix_other,3,Wind turbine,0.0,0.9677,0.9677
+small_cnn,mix_other,3,Workshop,0.4894,0.8788,0.3894
+mobilenetv3_small,mix_other,3,Bells,0.3636,1.0,0.6364
+mobilenetv3_small,mix_other,3,Birds,0.32,0.8421,0.5221
+mobilenetv3_small,mix_other,3,Cat fights and moans,0.5,1.0,0.5
+mobilenetv3_small,mix_other,3,Chicken coop,0.2222,1.0,0.7778
+mobilenetv3_small,mix_other,3,Cicadas and crickets,0.3636,0.9565,0.5929
+mobilenetv3_small,mix_other,3,Crows seagulls and magpies,0.55,0.9697,0.4197
+mobilenetv3_small,mix_other,3,Dog barkings and howlings,0.1176,0.9524,0.8347
+mobilenetv3_small,mix_other,3,Glass breaking,0.4737,0.9697,0.496
+mobilenetv3_small,mix_other,3,Horn,0.2857,0.8571,0.5714
+mobilenetv3_small,mix_other,3,Jet aircrafts,0.2857,0.9032,0.6175
+mobilenetv3_small,mix_other,3,Lawn mower brush cutter and olive shaker,0.3571,0.8182,0.461
+mobilenetv3_small,mix_other,3,Music,0.5613,0.99,0.4287
+mobilenetv3_small,mix_other,3,Propeller aircrafts,0.4615,0.9375,0.476
+mobilenetv3_small,mix_other,3,Sirens and alarms,0.2963,0.9375,0.6412
+mobilenetv3_small,mix_other,3,Thunder fireworks and gunshot,0.3158,0.973,0.6572
+mobilenetv3_small,mix_other,3,Train,0.5185,0.9524,0.4339
+mobilenetv3_small,mix_other,3,Vacuum cleaner fan and hairdryer,0.1714,0.7333,0.5619
+mobilenetv3_small,mix_other,3,Vehicle idling,0.2667,0.7429,0.4762
+mobilenetv3_small,mix_other,3,Vehicle pass-by,0.05,0.8525,0.8025
+mobilenetv3_small,mix_other,3,Voices,0.2474,1.0,0.7526
+mobilenetv3_small,mix_other,3,Wind turbine,0.0,0.9655,0.9655
+mobilenetv3_small,mix_other,3,Workshop,0.4167,0.9206,0.504
+crnn,mix_other,3,Bells,0.4,0.9,0.5
+crnn,mix_other,3,Birds,0.2857,0.7778,0.4921
+crnn,mix_other,3,Cat fights and moans,0.4286,0.9231,0.4945
+crnn,mix_other,3,Chicken coop,0.1111,0.9333,0.8222
+crnn,mix_other,3,Cicadas and crickets,0.2727,0.9,0.6273
+crnn,mix_other,3,Crows seagulls and magpies,0.5405,0.9697,0.4292
+crnn,mix_other,3,Dog barkings and howlings,0.0,0.8696,0.8696
+crnn,mix_other,3,Glass breaking,0.1538,0.9412,0.7873
+crnn,mix_other,3,Horn,0.0,0.8571,0.8571
+crnn,mix_other,3,Jet aircrafts,0.2759,0.8276,0.5517
+crnn,mix_other,3,Lawn mower brush cutter and olive shaker,0.4242,0.8095,0.3853
+crnn,mix_other,3,Music,0.5702,0.9933,0.4231
+crnn,mix_other,3,Propeller aircrafts,0.4444,0.7879,0.3434
+crnn,mix_other,3,Sirens and alarms,0.3571,0.9375,0.5804
+crnn,mix_other,3,Thunder fireworks and gunshot,0.2909,0.9211,0.6301
+crnn,mix_other,3,Train,0.3077,0.5926,0.2849
+crnn,mix_other,3,Vacuum cleaner fan and hairdryer,0.2581,0.6207,0.3626
+crnn,mix_other,3,Vehicle idling,0.1739,0.4865,0.3126
+crnn,mix_other,3,Vehicle pass-by,0.3279,0.7302,0.4023
+crnn,mix_other,3,Voices,0.3096,0.9965,0.6869
+crnn,mix_other,3,Wind turbine,0.0,0.9655,0.9655
+crnn,mix_other,3,Workshop,0.5366,0.8475,0.3109
