@@ -29,7 +29,7 @@ notebooks 02 and 03 run in under 10 minutes (03 needs a GPU for speed but works 
   All 5,048 files are used. Unzip so that the class folders are in `<DATA>/DATASEC/<class>/`.
 - Set the location with `DATASEC_ROOT` (folder that holds the 22 class folders), e.g. `export DATASEC_ROOT=/content/DataSEC/DATASEC`.
 - Model checkpoints (`{small_cnn,mobilenetv3_small,crnn}_seed{42,43,44}.pt` plus `mobilenetv3_small_undersample_seed42.pt`, 10 files, ~42 MB together) are not in the zip.
-  Download link: **TODO – paste the Google Drive link here** and put the files in `checkpoints_local/` (or set `CKPT_DIR`).
+  Download link: https://drive.google.com/drive/folders/1e4ao-EbQu7q3E3MHsQ7OW4CQkI1JOCLm?usp=sharing – put the files in `checkpoints_local/` (or set `CKPT_DIR`).
   Alternatively retrain them: notebook 01 trains seed 42 (Colab); `python src/train_seeds.py 43 44` trains seeds 43 and 44
   (needs `DATASEC_ROOT`; caches the resampled audio once; about 10 minutes on an RTX 3050).
 
